@@ -1,6 +1,11 @@
 
 # ThermoCast V2
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B)](https://thermocast-v2.streamlit.app/)
+
+**Live Application:** [ThermoCast V2](https://thermocast-v2.streamlit.app/)
+
+
 ### One-day-ahead temperature forecasting for London
 
 An end-to-end machine learning application that forecasts London's
@@ -707,3 +712,4 @@ Machine Learning and Data Science Project
 [GitHub Profile](https://github.com/Devansh23-maker)
 
 [Original London Temperature Prediction Project](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction)
+
