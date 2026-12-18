@@ -161,4 +161,3 @@ def temperature_chart(
         chart,
         use_container_width=True
     )
-

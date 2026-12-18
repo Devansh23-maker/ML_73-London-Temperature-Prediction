@@ -39,4 +39,3 @@ def display_evaluation_metrics(champion, prefix):
         "MAE improvement",
         f"{champion['Improvement_Percent']:.2f}%"
     )
-

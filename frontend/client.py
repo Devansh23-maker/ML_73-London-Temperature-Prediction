@@ -64,4 +64,3 @@ def generate_prediction(history, target, *, bundle, model_name, api_url):
         )
 
     return result
-
