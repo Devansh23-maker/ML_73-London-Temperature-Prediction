@@ -1,0 +1,64 @@
+services:
+
+  train:
+    build: .
+
+    profiles:
+      - training
+
+    command:
+      - python
+      - -m
+      - thermocast.train
+      - --advanced
+      - --no-benchmark
+      - --output
+      - artifacts/reproduction
+
+    volumes:
+      - ./artifacts:/app/artifacts
+
+  api:
+    build: .
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    environment:
+      THERMOCAST_RUN: artifacts/advanced_gb_v2
+      THERMOCAST_DATA: data/london_temperature.csv
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import json, urllib.request; data = json.load(urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)); assert data['status'] == 'ready' and data['model'] == 'Ridge alpha=100.0'"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 15s
+
+  dashboard:
+    build: .
+
+    command:
+      - python
+      - -m
+      - streamlit
+      - run
+      - app.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+
+    ports:
+      - "127.0.0.1:8501:8501"
+
+    depends_on:
+      api:
+        condition: service_healthy
+
+    environment:
+      THERMOCAST_API_URL: http://api:8000
+      THERMOCAST_RUN: artifacts/advanced_gb_v2
+      THERMOCAST_DATA: data/london_temperature.csv
