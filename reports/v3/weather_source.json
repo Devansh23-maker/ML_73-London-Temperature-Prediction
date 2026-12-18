@@ -1,7 +1,7 @@
 {
   "latitude": 51.493847,
   "longitude": -0.1630249,
-  "generationtime_ms": 305.0374984741211,
+  "generationtime_ms": 774.046778678894,
   "utc_offset_seconds": 0,
   "timezone": "Europe/London",
   "timezone_abbreviation": "GMT",
@@ -15,14 +15,15 @@
     "shortwave_radiation_sum": "MJ/m\u00b2",
     "temperature_2m_mean": "\u00b0C",
     "temperature_2m_min": "\u00b0C",
-    "temperature_2m_max": "\u00b0C"
+    "temperature_2m_max": "\u00b0C",
+    "wind_direction_10m_dominant": "\u00b0"
   },
   "source": "Open-Meteo Historical Weather API",
-  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5072&longitude=-0.1276&start_date=2010-01-01&end_date=2022-12-31&timezone=Europe%2FLondon&daily=pressure_msl_mean%2Cwind_speed_10m_mean%2Cprecipitation_sum%2Ccloud_cover_mean%2Cshortwave_radiation_sum%2Ctemperature_2m_mean%2Ctemperature_2m_min%2Ctemperature_2m_max",
-  "retrieved_utc": "2026-12-18T18:13:07.229728+00:00",
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=51.5072&longitude=-0.1276&start_date=2010-01-01&end_date=2022-12-31&timezone=Europe%2FLondon&daily=pressure_msl_mean%2Cwind_speed_10m_mean%2Cprecipitation_sum%2Ccloud_cover_mean%2Cshortwave_radiation_sum%2Ctemperature_2m_mean%2Ctemperature_2m_min%2Ctemperature_2m_max%2Cwind_direction_10m_dominant",
+  "retrieved_utc": "2026-12-18T18:15:56.713990+00:00",
   "terms": "https://open-meteo.com/en/terms",
   "license_status": "Verify before sharing",
-  "raw_sha256": "86156288112c9849e8185029896a21439d829796eaac775042f9f53904f0b028",
+  "raw_sha256": "28c3269f8dc35885008d5d4746e563bcc2f7d5e6bc18ee49a15654f3c74b14e9",
   "reference_sha256": "4eadd74fa63dd898fdc3da1a7ab3feec9141a9bd2155f9cab6fb0877a7db4668",
   "audit": {
     "rows": 4748,

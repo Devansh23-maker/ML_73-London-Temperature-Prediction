@@ -1,3 +1,17 @@
+FROM scratch AS application
+WORKDIR /app
+COPY thermocast ./thermocast
+COPY backend ./backend
+COPY frontend ./frontend
+COPY reports/v3 ./reports/v3
+COPY app.py ./
+COPY .streamlit/config.toml ./.streamlit/config.toml
+
+COPY data/london_temperature.csv ./data/london_temperature.csv
+
+COPY artifacts/advanced_gb_v2 ./artifacts/advanced_gb_v2
+COPY artifacts/retrospective_2026 ./artifacts/retrospective_2026
+
 FROM python:3.13-slim
 
 WORKDIR /app
@@ -8,18 +22,11 @@ ENV PYTHONUNBUFFERED=1 \
     THERMOCAST_DATA=data/london_temperature.csv
 
 COPY requirements-core.txt requirements.txt ./
-RUN python -m pip install -r requirements.txt
+RUN --mount=type=secret,id=ca \
+    if [ -f /run/secrets/ca ]; then export PIP_CERT=/run/secrets/ca; fi && \
+    python -m pip install -r requirements.txt
 
-COPY thermocast ./thermocast
-COPY backend ./backend
-COPY frontend ./frontend
-COPY app.py ./
-COPY .streamlit/config.toml ./.streamlit/config.toml
-
-COPY data/london_temperature.csv ./data/london_temperature.csv
-
-COPY artifacts/advanced_gb_v2 ./artifacts/advanced_gb_v2
-COPY artifacts/retrospective_2026 ./artifacts/retrospective_2026
+COPY --from=application /app/ ./
 
 EXPOSE 8000 8501
 

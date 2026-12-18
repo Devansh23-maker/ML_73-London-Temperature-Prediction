@@ -20,7 +20,7 @@ GROUPS = {
     "cyclic_lags": FEATURES[5:],
     "compact": ["year_sin", "year_cos", "lag_1", "lag_2", "rolling_mean_7"],
 }
-GRID = list(product(GROUPS, [False, True], [0.01, 0.1, 1, 10, 100, 300, 1000, 10000]))
+GRID = list(product(GROUPS, [False, True], [0.001, 0.01, 0.1, 1, 10, 100, 300, 1000]))
 REFERENCE = ("full", False, 100)
 
 

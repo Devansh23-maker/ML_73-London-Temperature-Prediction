@@ -1,0 +1,38 @@
+"""Read-only V3 results, separate from the serving model."""
+import pandas as pd
+import streamlit as st
+
+from thermocast.research import REPORT
+
+
+def render():
+    st.subheader("V3 research")
+    st.caption("London · 2013–2022 development folds · historical simulation only")
+    seasonal = pd.read_csv(REPORT / "seasonal.csv")
+    overall = seasonal[seasonal.season == "all"].set_index("model")
+    columns = st.columns(3)
+    for col, key, label in zip(columns, ["persistence", "reference", "selected"],
+                               ["Persistence", "V2 Ridge replay", "Nested selection"]):
+        col.metric(label, f"{overall.loc[key, 'mae']:.3f} °C")
+    st.caption("Mean absolute error across 3,650 days. Lower is better.")
+    tests = pd.read_csv(REPORT / "bootstrap.csv")
+    gain = tests.query("block == 14 and baseline == 'persistence' and model == 'selected'").iloc[0]
+    st.write(f"Nested selection reduced MAE by {gain.gain:.3f} °C versus persistence "
+             f"(95% block bootstrap interval {gain.low:.3f} to {gain.high:.3f} °C). "
+             "It beat V2 in two of five folds. V2 still serves the Forecast page.")
+    st.markdown("#### Seasonal MAE (°C)")
+    chart = seasonal[seasonal.season != "all"].pivot(index="season", columns="model", values="mae")
+    st.bar_chart(chart.reindex(["DJF", "MAM", "JJA", "SON"]), stack=False, sort=False)
+    st.caption("DJF is winter, MAM spring, JJA summer and SON autumn. Reference is V2.")
+    st.markdown("#### Direct forecasts and 90% intervals")
+    st.write("Separate fixed Ridge models reserve a year for calibration. "
+             "Leads count days from the last observed daily mean.")
+    results = pd.read_csv(REPORT / "horizons.csv")
+    results.coverage *= 100
+    results.columns = ["Days", "MAE (°C)", "Persistence MAE (°C)", "Coverage (%)", "Width (°C)"]
+    st.dataframe(results.round(2), hide_index=True, width="stretch")
+    lead = st.select_slider("Days ahead", options=[1, 3, 7])
+    daily = pd.read_csv(REPORT / "direct.csv", parse_dates=["target"])
+    sample = daily[daily.horizon == lead].tail(60).set_index("target")
+    st.line_chart(sample[["actual", "prediction", "lower", "upper"]], y_label="°C")
+    st.caption("Final 60 validation days. Coverage can change across seasons and future periods.")

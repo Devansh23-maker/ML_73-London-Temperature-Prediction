@@ -118,6 +118,7 @@ def test_dashboard_forecast(monkeypatch, mode):
         ("Model Evaluation", "Walk-forward validation"),
         ("Feature Importance", "Permutation feature importance"),
         ("Methodology", "Project methodology"),
+        ("V3 research", "V3 research"),
     ]
 )
 def test_dashboard_navigation(monkeypatch, page, heading):
