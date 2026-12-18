@@ -11,7 +11,9 @@ COPY requirements-core.txt requirements.txt ./
 RUN python -m pip install -r requirements.txt
 
 COPY thermocast ./thermocast
-COPY api.py app.py ./
+COPY backend ./backend
+COPY frontend ./frontend
+COPY app.py ./
 COPY .streamlit/config.toml ./.streamlit/config.toml
 
 COPY data/london_temperature.csv ./data/london_temperature.csv
@@ -21,4 +23,4 @@ COPY artifacts/retrospective_2026 ./artifacts/retrospective_2026
 
 EXPOSE 8000 8501
 
-CMD ["python", "-m", "uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["python", "-m", "uvicorn", "backend.api:app", "--host", "0.0.0.0", "--port", "8000"]
