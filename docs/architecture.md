@@ -2,6 +2,8 @@
 
 ## Training Workflow
 
+The `thermocast/pipeline.py` module orchestrates the following workflow.
+
 ```mermaid
 flowchart TD
     A[Historical Dataset] --> B[Data Validation]
@@ -10,7 +12,11 @@ flowchart TD
     D --> E[Model Selection]
     E --> F[Fit Selected Model]
     F --> G[Locked Model Artifact]
-    G --> H[Retrospective Evaluation]
+    G --> H[Optional Historical Evaluation]
+    G --> I[Skip Historical Evaluation]
+    H --> J[Artifact Verification]
+    I --> J
+    J --> K[Verified Training Run]
 ```
 
 ## Inference Workflow
@@ -36,7 +42,11 @@ flowchart TD
 | app.py | Application entry point |
 | frontend/ | Dashboard, charts, components and API client |
 | backend/ | API endpoints and request validation |
-| thermocast/ | Training, evaluation and inference |
+| thermocast/pipeline.py | Central training orchestration and verification |
+| thermocast/train.py | Backward-compatible training entry point |
+| thermocast/data.py | Data validation and temporal feature engineering |
+| thermocast/evaluation.py | Chronological evaluation and model selection |
+| thermocast/predict.py | Artifact loading and prediction |
 | scripts/ | Benchmarking and maintenance utilities |
 | data/ | Historical weather observations |
 | artifacts/ | Locked model and evaluation reports |
@@ -45,7 +55,8 @@ flowchart TD
 
 ## Verification
 
-- 17 automated tests passed locally.
+- 21 automated tests passed locally.
+- Advanced training pipeline reproduced the original validation and historical benchmark metrics within numerical tolerance.
 - Both direct and API inference modes tested.
 - All four dashboard pages tested.
 - Separate local API and dashboard interaction checked.

@@ -58,7 +58,7 @@ Evaluation of the locked Ridge model on 334 daily observations from January to N
 | Forecasting methods compared | 11 |
 | Walk-forward validation folds | 5 |
 | Selected model | Ridge Regression (alpha = 100) |
-| Automated tests | 17/17 passed locally |
+| Automated tests | 21/21 passed locally |
 
 ---
 
@@ -436,6 +436,7 @@ ThermoCast-V2/
 |
 |-- thermocast/
 |   |-- data.py
+|   |-- pipeline.py
 |   |-- train.py
 |   |-- evaluation.py
 |   |-- predict.py
@@ -454,6 +455,7 @@ ThermoCast-V2/
 |-- tests/
 |   |-- test_thermocast.py
 |   |-- test_frontend.py
+|   |-- test_pipeline.py
 |
 |-- docs/
 |   |-- architecture.md
@@ -595,12 +597,34 @@ on the day before the requested forecast date.
 
 ---
 
+## ML Training Pipeline
+
+The dedicated pipeline orchestrates:
+
+1. Dataset integrity verification.
+2. Temporal feature engineering.
+3. Five-fold walk-forward validation.
+4. Baseline comparison and model selection.
+5. Selected model fitting and artifact generation.
+6. Optional historical benchmark evaluation.
+7. Model artifact and dataset fingerprint verification.
+
+The original training entry point remains backward compatible.
+
+Local reproduction matched the original validation and historical
+benchmark metrics within numerical tolerance, retaining Ridge
+Regression with alpha=100.
+
+See [Architecture](docs/architecture.md) for workflow diagrams.
+
+---
+
 ## Training Reproduction
 
 To reproduce advanced model selection in a new run directory:
 
 ```powershell
-.\.venv\Scripts\python.exe -m thermocast.train --advanced --no-benchmark --output artifacts/reproduction
+.\.venv\Scripts\python.exe -m thermocast.pipeline --advanced --no-benchmark --output artifacts/reproduction
 ```
 
 Use an empty output directory for every new training run.
@@ -642,6 +666,10 @@ Run:
 - Training artifact and forecast generation.
 - API functionality.
 - Tampered model detection.
+- Complete training pipeline execution.
+- Pipeline-to-inference integration.
+- Pipeline rejection of invalid datasets.
+- Pipeline output overwrite prevention.
 - Dashboard forecast in local inference mode.
 - Frontend-to-backend prediction integration.
 - Model Evaluation, Feature Importance and Methodology rendering.
@@ -649,7 +677,7 @@ Run:
 Latest local test result:
 
 ```text
-17 passed, 1 warning
+21 passed, 1 warning
 ```
 
 The warning concerns a dependency deprecation in the test client.
@@ -682,7 +710,7 @@ docker run --rm -p 127.0.0.1:8501:8501 thermocast:v2 python -m streamlit run app
 The container configuration includes pinned application dependencies,
 the selected Ridge model, historical dataset and evaluation reports.
 
-Docker image build and artifact verification have passed through GitHub Actions.
+Docker image build and artifact verification passed for the original V2 release. See GitHub Actions for the latest revision status.
 
 ---
 
@@ -698,7 +726,7 @@ A GitHub Actions workflow is configured to perform:
 - Docker image build.
 - Container model and dataset integrity verification.
 
-Remote CI execution, automated tests, Docker build and container artifact verification have passed.
+See GitHub Actions for current automated test, Docker build and container artifact verification results.
 
 ---
 
