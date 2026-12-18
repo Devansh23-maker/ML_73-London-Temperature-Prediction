@@ -53,6 +53,9 @@ jobs:
       - name: Build Docker image
         run: docker build -t thermocast:ci .
 
+      - name: Verify container pipeline entry point
+        run: docker run --rm thermocast:ci python -m thermocast.pipeline --help
+
       - name: Verify container model and dataset
         run: |
           docker run --rm thermocast:ci python -c "

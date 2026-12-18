@@ -9,7 +9,7 @@ services:
     command:
       - python
       - -m
-      - thermocast.train
+      - thermocast.pipeline
       - --advanced
       - --no-benchmark
       - --output
