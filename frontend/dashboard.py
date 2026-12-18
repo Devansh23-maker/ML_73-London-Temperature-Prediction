@@ -513,7 +513,7 @@ def main():
 
                             type="primary",
 
-                            use_container_width=True
+                            width="stretch"
                         )
 
                     with right:
@@ -662,7 +662,7 @@ def main():
 
                                 hide_index=True,
 
-                                use_container_width=True
+                                width="stretch"
                             )
 
                             st.caption(
@@ -802,7 +802,7 @@ def main():
 
                     hide_index=True,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             st.subheader("Improvement over persistence")
@@ -913,7 +913,7 @@ def main():
 
                     fold_chart,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             st.caption(
@@ -973,7 +973,7 @@ def main():
 
                     hide_index=True,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             predictions = read_report(
@@ -1096,7 +1096,7 @@ def main():
 
                         hide_index=True,
 
-                        use_container_width=True
+                        width="stretch"
                     )
 
                 fresh_predictions = read_report(
@@ -1323,7 +1323,7 @@ def main():
 
                     stage_chart,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
                 st.dataframe(
@@ -1338,7 +1338,7 @@ def main():
                         "2026"
                     ]).round(4),
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             st.caption(
@@ -1455,7 +1455,7 @@ def main():
 
                     hide_index=True,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             fold_importance = read_report(
@@ -1524,7 +1524,7 @@ def main():
 
                     chart,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             st.info(
@@ -1636,7 +1636,7 @@ before the target date.
 
             hide_index=True,
 
-            use_container_width=True
+            width="stretch"
         )
 
         st.markdown("""
