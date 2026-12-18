@@ -642,7 +642,7 @@ docker run --rm -p 127.0.0.1:8501:8501 thermocast:v2 python -m streamlit run app
 The container configuration includes pinned application dependencies,
 the selected Ridge model, historical dataset and evaluation reports.
 
-Docker build verification remains pending.
+Docker image build and artifact verification have passed through GitHub Actions.
 
 ---
 
@@ -658,7 +658,7 @@ A GitHub Actions workflow is configured to perform:
 - Docker image build.
 - Container model and dataset integrity verification.
 
-Remote CI execution and container verification are pending.
+Remote CI execution, automated tests, Docker build and container artifact verification have passed.
 
 ---
 
@@ -673,7 +673,9 @@ Remote CI execution and container verification are pending.
 - No statistical significance claim is made.
 - Forecasts do not include future atmospheric predictions.
 - Independent prospective evaluation remains pending.
-- Public deployment and operational monitoring are not yet verified.
+- The Streamlit dashboard is publicly deployed using direct model inference.
+- FastAPI is locally tested but is not independently deployed.
+- Operational monitoring remains pending.
 
 This application is a research and educational demonstration.
 
