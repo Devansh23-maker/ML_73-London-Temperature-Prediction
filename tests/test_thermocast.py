@@ -8,7 +8,7 @@ from thermocast.data import FEATURES, feature_frame, next_day_features, validate
 from thermocast.evaluation import walk_forward, summarize, select_champion, model_templates
 from thermocast.train import train_run
 from thermocast.predict import load_run, forecast
-from api import app, get_run
+from backend.api import app, get_run
 
 
 @pytest.fixture(scope='module')

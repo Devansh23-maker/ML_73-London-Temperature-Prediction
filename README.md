@@ -58,7 +58,7 @@ Evaluation of the locked Ridge model on 334 daily observations from January to N
 | Forecasting methods compared | 11 |
 | Walk-forward validation folds | 5 |
 | Selected model | Ridge Regression (alpha = 100) |
-| Automated tests | 12/12 passed locally |
+| Automated tests | 17/17 passed locally |
 
 ---
 
@@ -410,7 +410,7 @@ flowchart TD
 | Backend | FastAPI, Uvicorn, Pydantic |
 | Frontend | Streamlit |
 | Visualization | Altair |
-| Testing | Pytest, HTTPX |
+| Testing | Pytest, HTTPX, Streamlit AppTest |
 | Container configuration | Docker |
 | CI configuration | GitHub Actions |
 
@@ -423,56 +423,65 @@ Optional dependency configurations are maintained separately.
 
 ```text
 ThermoCast-V2/
-│
-├── thermocast/
-│   ├── data.py
-│   ├── evaluation.py
-│   ├── train.py
-│   ├── predict.py
-│   └── fresh.py
-│
-├── artifacts/
-│   ├── advanced_gb_v2/
-│   │   ├── model.joblib
-│   │   ├── selection.json
-│   │   ├── validation_summary.csv
-│   │   ├── fold_metrics.csv
-│   │   ├── historical_benchmark.csv
-│   │   └── permutation_importance.csv
-│   │
-│   └── retrospective_2026/
-│       ├── fresh_metrics.csv
-│       ├── fresh_predictions.csv
-│       └── fresh_record.json
-│
-├── data/
-│   ├── london_temperature.csv
-│   ├── london_temperature_2026.csv
-│   └── london_temperature_2026_source.json
-│
-├── tests/
-│   └── test_thermocast.py
-│
-├── .github/
-│   └── workflows/
-│       └── tests.yml
-│
-├── .streamlit/
-│   └── config.toml
-│
-├── api.py
-├── app.py
-├── benchmark_ridge.py
-├── explain_ridge.py
-├── download_2026.py
-├── benchmark_2026.py
-├── requirements-core.txt
-├── requirements.txt
-├── requirements-dev.txt
-├── requirements-advanced.txt
-├── Dockerfile
-└── README.md
+|
+|-- frontend/
+|   |-- dashboard.py
+|   |-- client.py
+|   |-- charts.py
+|   |-- components.py
+|
+|-- backend/
+|   |-- api.py
+|   |-- schemas.py
+|
+|-- thermocast/
+|   |-- data.py
+|   |-- train.py
+|   |-- evaluation.py
+|   |-- predict.py
+|   |-- explain.py
+|   |-- fresh.py
+|
+|-- scripts/
+|   |-- benchmark_ridge.py
+|   |-- benchmark_2026.py
+|   |-- download_2026.py
+|   |-- explain_ridge.py
+|   |-- check_api.py
+|
+|-- data/
+|-- artifacts/
+|-- tests/
+|   |-- test_thermocast.py
+|   |-- test_frontend.py
+|
+|-- docs/
+|   |-- architecture.md
+|   |-- screenshots/
+|
+|-- legacy/
+|   |-- ML.ipynb
+|   |-- models/
+|   |-- outputs/
+|
+|-- .github/workflows/
+|-- .streamlit/
+|-- app.py
+|-- Dockerfile
+|-- compose.yaml
+|-- requirements.txt
+|-- requirements-core.txt
+|-- requirements-dev.txt
+|-- requirements-advanced.txt
+`-- README.md
 ```
+
+See the [architecture documentation](docs/architecture.md)
+for training and inference workflow diagrams.
+
+The root app.py provides the stable Streamlit entry point.
+
+The original project is preserved in legacy/.
 
 ---
 
@@ -516,7 +525,7 @@ In PowerShell:
 ```powershell
 $env:THERMOCAST_RUN = "artifacts/advanced_gb_v2"
 
-.\.venv\Scripts\python.exe -m uvicorn api:app --port 8000
+.\.venv\Scripts\python.exe -m uvicorn backend.api:app --port 8000
 ```
 
 Open:
@@ -633,11 +642,14 @@ Run:
 - Training artifact and forecast generation.
 - API functionality.
 - Tampered model detection.
+- Dashboard forecast in local inference mode.
+- Frontend-to-backend prediction integration.
+- Model Evaluation, Feature Importance and Methodology rendering.
 
 Latest local test result:
 
 ```text
-12 passed, 1 warning
+17 passed, 1 warning
 ```
 
 The warning concerns a dependency deprecation in the test client.

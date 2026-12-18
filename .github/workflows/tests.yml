@@ -32,7 +32,7 @@ jobs:
         run: python -m pip check
 
       - name: Verify application syntax
-        run: python -m py_compile app.py api.py
+        run: python -m compileall -q app.py frontend backend scripts thermocast
 
       - name: Run automated tests
         run: python -m pytest tests/ -v

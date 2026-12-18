@@ -1,24 +1,14 @@
-"""FastAPI service. uvicorn api:app --port 8000"""
+"""FastAPI service. uvicorn backend.api:app --port 8000"""
 from datetime import date
 from pathlib import Path
 from functools import lru_cache
 import os
 import pandas as pd
 from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel, Field, FiniteFloat
+from backend.schemas import ForecastRequest
 from thermocast.predict import load_run, forecast
 
 app = FastAPI(title='ThermoCast V2', version='2.0.0', description='Conditional London daily mean temperature prediction; not live meteorology.')
-
-
-class Observation(BaseModel):
-    date: date
-    mean_temp: FiniteFloat
-
-
-class ForecastRequest(BaseModel):
-    forecast_date: date
-    history: list[Observation] = Field(min_length=365, max_length=3660)
 
 
 @lru_cache(maxsize=2)
