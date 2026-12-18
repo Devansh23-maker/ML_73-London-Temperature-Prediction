@@ -18,6 +18,34 @@ explainability, a prediction API and an interactive dashboard.
 
 ---
 
+## Application Preview
+
+### Temperature Forecast
+
+One-day-ahead temperature prediction with historical observations and baseline comparisons.
+
+![Temperature Forecast](docs/screenshots/dashboard.jpg)
+
+### Model Evaluation
+
+Comparison of eleven forecasting methods using five-fold walk-forward validation.
+
+![Model Evaluation](docs/screenshots/evaluation.jpg)
+
+### Feature Importance
+
+Permutation feature importance calculated using development-period validation data.
+
+![Feature Importance](docs/screenshots/explainability.jpg)
+
+### 2026 Retrospective Evaluation
+
+Evaluation of the locked Ridge model on 334 daily observations from January to November 2026, without retraining.
+
+![2026 Retrospective Evaluation](docs/screenshots/retrospective_2026.jpg)
+
+---
+
 ## Project Highlights
 
 | Metric | Result |
