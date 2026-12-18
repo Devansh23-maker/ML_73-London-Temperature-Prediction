@@ -1,0 +1,57 @@
+{
+  "model": "Ridge alpha=100.0",
+  "parameters": {
+    "alpha": 100.0,
+    "copy_X": true,
+    "fit_intercept": true,
+    "max_iter": null,
+    "positive": false,
+    "random_state": null,
+    "solver": "auto",
+    "tol": 0.0001
+  },
+  "features": [
+    "year",
+    "month",
+    "day",
+    "day_of_week",
+    "day_of_year",
+    "year_sin",
+    "year_cos",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_7",
+    "lag_14",
+    "lag_30",
+    "lag_365",
+    "rolling_mean_7",
+    "rolling_mean_30"
+  ],
+  "dataset_sha256": "4eadd74fa63dd898fdc3da1a7ab3feec9141a9bd2155f9cab6fb0877a7db4668",
+  "model_sha256": "9fe7762b9b9bac1bce0ab3ec5560f63053a08858472700c48e3e4ab3eee204c9",
+  "development_start": "2011-01-01",
+  "development_end": "2022-12-31",
+  "selection_rule": "Lowest mean fold MAE among ML candidates with positive overall improvement and >=3 fold wins vs persistence; otherwise persistence.",
+  "selection_metric": "Mean fold MAE",
+  "forecast_horizon_days": 1,
+  "folds": 5,
+  "validation_metrics": {
+    "Mean_MAE": 1.3784922902676053,
+    "Std_MAE": 0.059826940448123,
+    "Mean_RMSE": 1.793060004766399,
+    "Mean_R2": 0.895010379121719,
+    "Improvement_Percent": 4.08157580683316
+  },
+  "folds_beating_persistence": 5,
+  "advanced": true,
+  "benchmark_used_for_selection": false,
+  "forecast_contract": "Retrospective one-day-ahead; assumes observed t-1 daily mean is available. Availability in real time is not verified.",
+  "python": "3.13.15",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3"
+  }
+}

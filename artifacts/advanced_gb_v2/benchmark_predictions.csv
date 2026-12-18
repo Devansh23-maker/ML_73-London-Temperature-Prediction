@@ -1,0 +1,3289 @@
+Model,Date,Actual,Predicted
+Persistence,2023-01-01,10.2,12.2
+Persistence,2023-01-02,5.5,10.2
+Persistence,2023-01-03,8.3,5.5
+Persistence,2023-01-04,11.8,8.3
+Persistence,2023-01-05,10.5,11.8
+Persistence,2023-01-06,9.6,10.5
+Persistence,2023-01-07,10.1,9.6
+Persistence,2023-01-08,7.2,10.1
+Persistence,2023-01-09,5.7,7.2
+Persistence,2023-01-10,8.6,5.7
+Persistence,2023-01-11,8.6,8.6
+Persistence,2023-01-12,10.3,8.6
+Persistence,2023-01-13,7.4,10.3
+Persistence,2023-01-14,8.9,7.4
+Persistence,2023-01-15,4.6,8.9
+Persistence,2023-01-16,2.2,4.6
+Persistence,2023-01-17,-2.2,2.2
+Persistence,2023-01-18,-0.4,-2.2
+Persistence,2023-01-19,-0.4,-0.4
+Persistence,2023-01-20,1.7,-0.4
+Persistence,2023-01-21,1.1,1.7
+Persistence,2023-01-22,-1.9,1.1
+Persistence,2023-01-23,-1.0,-1.9
+Persistence,2023-01-24,1.6,-1.0
+Persistence,2023-01-25,0.9,1.6
+Persistence,2023-01-26,4.6,0.9
+Persistence,2023-01-27,3.8,4.6
+Persistence,2023-01-28,2.3,3.8
+Persistence,2023-01-29,4.4,2.3
+Persistence,2023-01-30,5.9,4.4
+Persistence,2023-01-31,6.3,5.9
+Persistence,2023-02-01,6.4,6.3
+Persistence,2023-02-02,7.7,6.4
+Persistence,2023-02-03,9.3,7.7
+Persistence,2023-02-04,7.5,9.3
+Persistence,2023-02-05,4.6,7.5
+Persistence,2023-02-06,2.3,4.6
+Persistence,2023-02-07,1.2,2.3
+Persistence,2023-02-08,0.4,1.2
+Persistence,2023-02-09,2.3,0.4
+Persistence,2023-02-10,2.6,2.3
+Persistence,2023-02-11,7.9,2.6
+Persistence,2023-02-12,7.2,7.9
+Persistence,2023-02-13,5.6,7.2
+Persistence,2023-02-14,5.1,5.6
+Persistence,2023-02-15,6.7,5.1
+Persistence,2023-02-16,9.7,6.7
+Persistence,2023-02-17,11.7,9.7
+Persistence,2023-02-18,10.9,11.7
+Persistence,2023-02-19,8.6,10.9
+Persistence,2023-02-20,9.3,8.6
+Persistence,2023-02-21,8.0,9.3
+Persistence,2023-02-22,5.9,8.0
+Persistence,2023-02-23,5.8,5.9
+Persistence,2023-02-24,4.0,5.8
+Persistence,2023-02-25,4.2,4.0
+Persistence,2023-02-26,4.0,4.2
+Persistence,2023-02-27,3.9,4.0
+Persistence,2023-02-28,4.5,3.9
+Persistence,2023-03-01,5.2,4.5
+Persistence,2023-03-02,4.0,5.2
+Persistence,2023-03-03,3.9,4.0
+Persistence,2023-03-04,5.0,3.9
+Persistence,2023-03-05,3.1,5.0
+Persistence,2023-03-06,3.8,3.1
+Persistence,2023-03-07,2.7,3.8
+Persistence,2023-03-08,1.4,2.7
+Persistence,2023-03-09,6.4,1.4
+Persistence,2023-03-10,3.9,6.4
+Persistence,2023-03-11,2.7,3.9
+Persistence,2023-03-12,10.1,2.7
+Persistence,2023-03-13,11.6,10.1
+Persistence,2023-03-14,6.2,11.6
+Persistence,2023-03-15,4.6,6.2
+Persistence,2023-03-16,10.4,4.6
+Persistence,2023-03-17,10.6,10.4
+Persistence,2023-03-18,10.0,10.6
+Persistence,2023-03-19,8.2,10.0
+Persistence,2023-03-20,9.8,8.2
+Persistence,2023-03-21,10.8,9.8
+Persistence,2023-03-22,11.3,10.8
+Persistence,2023-03-23,10.7,11.3
+Persistence,2023-03-24,9.7,10.7
+Persistence,2023-03-25,10.0,9.7
+Persistence,2023-03-26,7.3,10.0
+Persistence,2023-03-27,5.3,7.3
+Persistence,2023-03-28,7.2,5.3
+Persistence,2023-03-29,11.5,7.2
+Persistence,2023-03-30,12.0,11.5
+Persistence,2023-03-31,10.8,12.0
+Persistence,2023-04-01,9.6,10.8
+Persistence,2023-04-02,7.7,9.6
+Persistence,2023-04-03,5.4,7.7
+Persistence,2023-04-04,5.7,5.4
+Persistence,2023-04-05,6.8,5.7
+Persistence,2023-04-06,9.3,6.8
+Persistence,2023-04-07,8.0,9.3
+Persistence,2023-04-08,7.9,8.0
+Persistence,2023-04-09,9.6,7.9
+Persistence,2023-04-10,10.8,9.6
+Persistence,2023-04-11,8.8,10.8
+Persistence,2023-04-12,7.5,8.8
+Persistence,2023-04-13,8.2,7.5
+Persistence,2023-04-14,7.3,8.2
+Persistence,2023-04-15,9.6,7.3
+Persistence,2023-04-16,10.0,9.6
+Persistence,2023-04-17,10.5,10.0
+Persistence,2023-04-18,8.8,10.5
+Persistence,2023-04-19,10.1,8.8
+Persistence,2023-04-20,8.8,10.1
+Persistence,2023-04-21,7.2,8.8
+Persistence,2023-04-22,8.2,7.2
+Persistence,2023-04-23,10.2,8.2
+Persistence,2023-04-24,8.0,10.2
+Persistence,2023-04-25,6.5,8.0
+Persistence,2023-04-26,7.9,6.5
+Persistence,2023-04-27,9.4,7.9
+Persistence,2023-04-28,13.1,9.4
+Persistence,2023-04-29,10.9,13.1
+Persistence,2023-04-30,11.4,10.9
+Persistence,2023-05-01,12.0,11.4
+Persistence,2023-05-02,10.3,12.0
+Persistence,2023-05-03,9.4,10.3
+Persistence,2023-05-04,13.1,9.4
+Persistence,2023-05-05,13.6,13.1
+Persistence,2023-05-06,12.6,13.6
+Persistence,2023-05-07,14.9,12.6
+Persistence,2023-05-08,12.6,14.9
+Persistence,2023-05-09,13.8,12.6
+Persistence,2023-05-10,12.7,13.8
+Persistence,2023-05-11,12.3,12.7
+Persistence,2023-05-12,11.1,12.3
+Persistence,2023-05-13,11.6,11.1
+Persistence,2023-05-14,12.7,11.6
+Persistence,2023-05-15,11.8,12.7
+Persistence,2023-05-16,11.2,11.8
+Persistence,2023-05-17,12.0,11.2
+Persistence,2023-05-18,12.9,12.0
+Persistence,2023-05-19,12.0,12.9
+Persistence,2023-05-20,12.9,12.0
+Persistence,2023-05-21,13.0,12.9
+Persistence,2023-05-22,14.1,13.0
+Persistence,2023-05-23,12.9,14.1
+Persistence,2023-05-24,14.4,12.9
+Persistence,2023-05-25,13.4,14.4
+Persistence,2023-05-26,12.5,13.4
+Persistence,2023-05-27,12.9,12.5
+Persistence,2023-05-28,14.1,12.9
+Persistence,2023-05-29,12.4,14.1
+Persistence,2023-05-30,12.8,12.4
+Persistence,2023-05-31,13.9,12.8
+Persistence,2023-06-01,13.4,13.9
+Persistence,2023-06-02,13.1,13.4
+Persistence,2023-06-03,14.7,13.1
+Persistence,2023-06-04,14.9,14.7
+Persistence,2023-06-05,13.1,14.9
+Persistence,2023-06-06,13.1,13.1
+Persistence,2023-06-07,14.3,13.1
+Persistence,2023-06-08,14.9,14.3
+Persistence,2023-06-09,17.7,14.9
+Persistence,2023-06-10,21.4,17.7
+Persistence,2023-06-11,22.4,21.4
+Persistence,2023-06-12,21.3,22.4
+Persistence,2023-06-13,19.9,21.3
+Persistence,2023-06-14,19.0,19.9
+Persistence,2023-06-15,19.2,19.0
+Persistence,2023-06-16,19.2,19.2
+Persistence,2023-06-17,18.6,19.2
+Persistence,2023-06-18,19.0,18.6
+Persistence,2023-06-19,18.6,19.0
+Persistence,2023-06-20,19.0,18.6
+Persistence,2023-06-21,19.3,19.0
+Persistence,2023-06-22,20.2,19.3
+Persistence,2023-06-23,20.5,20.2
+Persistence,2023-06-24,21.3,20.5
+Persistence,2023-06-25,22.4,21.3
+Persistence,2023-06-26,18.4,22.4
+Persistence,2023-06-27,18.6,18.4
+Persistence,2023-06-28,20.3,18.6
+Persistence,2023-06-29,18.5,20.3
+Persistence,2023-06-30,16.4,18.5
+Persistence,2023-07-01,19.0,16.4
+Persistence,2023-07-02,16.4,19.0
+Persistence,2023-07-03,15.7,16.4
+Persistence,2023-07-04,15.0,15.7
+Persistence,2023-07-05,15.4,15.0
+Persistence,2023-07-06,16.2,15.4
+Persistence,2023-07-07,20.5,16.2
+Persistence,2023-07-08,21.4,20.5
+Persistence,2023-07-09,18.6,21.4
+Persistence,2023-07-10,18.7,18.6
+Persistence,2023-07-11,19.2,18.7
+Persistence,2023-07-12,17.5,19.2
+Persistence,2023-07-13,17.5,17.5
+Persistence,2023-07-14,16.8,17.5
+Persistence,2023-07-15,17.0,16.8
+Persistence,2023-07-16,16.9,17.0
+Persistence,2023-07-17,16.8,16.9
+Persistence,2023-07-18,17.1,16.8
+Persistence,2023-07-19,17.9,17.1
+Persistence,2023-07-20,17.3,17.9
+Persistence,2023-07-21,16.4,17.3
+Persistence,2023-07-22,15.4,16.4
+Persistence,2023-07-23,18.8,15.4
+Persistence,2023-07-24,15.6,18.8
+Persistence,2023-07-25,15.6,15.6
+Persistence,2023-07-26,15.8,15.6
+Persistence,2023-07-27,19.1,15.8
+Persistence,2023-07-28,18.6,19.1
+Persistence,2023-07-29,18.2,18.6
+Persistence,2023-07-30,17.0,18.2
+Persistence,2023-07-31,18.0,17.0
+Persistence,2023-08-01,17.6,18.0
+Persistence,2023-08-02,17.2,17.6
+Persistence,2023-08-03,16.8,17.2
+Persistence,2023-08-04,16.5,16.8
+Persistence,2023-08-05,15.1,16.5
+Persistence,2023-08-06,14.7,15.1
+Persistence,2023-08-07,15.5,14.7
+Persistence,2023-08-08,14.9,15.5
+Persistence,2023-08-09,17.5,14.9
+Persistence,2023-08-10,19.5,17.5
+Persistence,2023-08-11,20.0,19.5
+Persistence,2023-08-12,17.7,20.0
+Persistence,2023-08-13,18.0,17.7
+Persistence,2023-08-14,18.1,18.0
+Persistence,2023-08-15,17.9,18.1
+Persistence,2023-08-16,18.3,17.9
+Persistence,2023-08-17,18.5,18.3
+Persistence,2023-08-18,19.9,18.5
+Persistence,2023-08-19,19.9,19.9
+Persistence,2023-08-20,18.9,19.9
+Persistence,2023-08-21,18.3,18.9
+Persistence,2023-08-22,19.2,18.3
+Persistence,2023-08-23,19.3,19.2
+Persistence,2023-08-24,19.9,19.3
+Persistence,2023-08-25,16.7,19.9
+Persistence,2023-08-26,15.1,16.7
+Persistence,2023-08-27,15.2,15.1
+Persistence,2023-08-28,15.6,15.2
+Persistence,2023-08-29,15.6,15.6
+Persistence,2023-08-30,15.6,15.6
+Persistence,2023-08-31,14.1,15.6
+Persistence,2023-09-01,17.7,14.1
+Persistence,2023-09-02,18.6,17.7
+Persistence,2023-09-03,18.5,18.6
+Persistence,2023-09-04,20.0,18.5
+Persistence,2023-09-05,20.8,20.0
+Persistence,2023-09-06,21.9,20.8
+Persistence,2023-09-07,22.8,21.9
+Persistence,2023-09-08,23.4,22.8
+Persistence,2023-09-09,24.1,23.4
+Persistence,2023-09-10,23.1,24.1
+Persistence,2023-09-11,20.8,23.1
+Persistence,2023-09-12,18.8,20.8
+Persistence,2023-09-13,16.1,18.8
+Persistence,2023-09-14,17.0,16.1
+Persistence,2023-09-15,17.5,17.0
+Persistence,2023-09-16,18.7,17.5
+Persistence,2023-09-17,18.2,18.7
+Persistence,2023-09-18,16.8,18.2
+Persistence,2023-09-19,16.8,16.8
+Persistence,2023-09-20,17.8,16.8
+Persistence,2023-09-21,13.9,17.8
+Persistence,2023-09-22,12.4,13.9
+Persistence,2023-09-23,12.7,12.4
+Persistence,2023-09-24,17.0,12.7
+Persistence,2023-09-25,17.9,17.0
+Persistence,2023-09-26,17.2,17.9
+Persistence,2023-09-27,17.4,17.2
+Persistence,2023-09-28,16.7,17.4
+Persistence,2023-09-29,16.8,16.7
+Persistence,2023-09-30,14.7,16.8
+Persistence,2023-10-01,18.1,14.7
+Persistence,2023-10-02,17.7,18.1
+Persistence,2023-10-03,14.6,17.7
+Persistence,2023-10-04,13.8,14.6
+Persistence,2023-10-05,14.7,13.8
+Persistence,2023-10-06,16.5,14.7
+Persistence,2023-10-07,17.6,16.5
+Persistence,2023-10-08,16.7,17.6
+Persistence,2023-10-09,16.7,16.7
+Persistence,2023-10-10,16.5,16.7
+Persistence,2023-10-11,17.2,16.5
+Persistence,2023-10-12,15.0,17.2
+Persistence,2023-10-13,16.8,15.0
+Persistence,2023-10-14,9.6,16.8
+Persistence,2023-10-15,6.8,9.6
+Persistence,2023-10-16,7.7,6.8
+Persistence,2023-10-17,11.7,7.7
+Persistence,2023-10-18,13.0,11.7
+Persistence,2023-10-19,15.7,13.0
+Persistence,2023-10-20,14.1,15.7
+Persistence,2023-10-21,12.7,14.1
+Persistence,2023-10-22,9.9,12.7
+Persistence,2023-10-23,10.9,9.9
+Persistence,2023-10-24,10.3,10.9
+Persistence,2023-10-25,10.2,10.3
+Persistence,2023-10-26,11.1,10.2
+Persistence,2023-10-27,10.0,11.1
+Persistence,2023-10-28,11.8,10.0
+Persistence,2023-10-29,10.7,11.8
+Persistence,2023-10-30,10.7,10.7
+Persistence,2023-10-31,10.0,10.7
+Persistence,2023-11-01,12.0,10.0
+Persistence,2023-11-02,10.3,12.0
+Persistence,2023-11-03,9.4,10.3
+Persistence,2023-11-04,8.6,9.4
+Persistence,2023-11-05,8.9,8.6
+Persistence,2023-11-06,8.8,8.9
+Persistence,2023-11-07,7.8,8.8
+Persistence,2023-11-08,9.4,7.8
+Persistence,2023-11-09,8.0,9.4
+Persistence,2023-11-10,6.5,8.0
+Persistence,2023-11-11,5.3,6.5
+Persistence,2023-11-12,7.0,5.3
+Persistence,2023-11-13,12.2,7.0
+Persistence,2023-11-14,10.3,12.2
+Persistence,2023-11-15,8.5,10.3
+Persistence,2023-11-16,5.7,8.5
+Persistence,2023-11-17,6.2,5.7
+Persistence,2023-11-18,12.3,6.2
+Persistence,2023-11-19,11.9,12.3
+Persistence,2023-11-20,9.9,11.9
+Persistence,2023-11-21,9.2,9.9
+Persistence,2023-11-22,6.9,9.2
+Persistence,2023-11-23,10.6,6.9
+Persistence,2023-11-24,6.5,10.6
+Persistence,2023-11-25,1.5,6.5
+Persistence,2023-11-26,3.8,1.5
+Persistence,2023-11-27,7.7,3.8
+Persistence,2023-11-28,3.6,7.7
+Persistence,2023-11-29,1.2,3.6
+Persistence,2023-11-30,0.1,1.2
+Persistence,2023-12-01,-0.1,0.1
+Persistence,2023-12-02,-2.4,-0.1
+Persistence,2023-12-03,4.6,-2.4
+Persistence,2023-12-04,6.3,4.6
+Persistence,2023-12-05,5.2,6.3
+Persistence,2023-12-06,2.5,5.2
+Persistence,2023-12-07,6.5,2.5
+Persistence,2023-12-08,7.9,6.5
+Persistence,2023-12-09,9.6,7.9
+Persistence,2023-12-10,9.3,9.6
+Persistence,2023-12-11,8.3,9.3
+Persistence,2023-12-12,9.2,8.3
+Persistence,2023-12-13,7.0,9.2
+Persistence,2023-12-14,4.5,7.0
+Persistence,2023-12-15,5.0,4.5
+Persistence,2023-12-16,8.8,5.0
+Persistence,2023-12-17,8.9,8.8
+Persistence,2023-12-18,10.0,8.9
+Persistence,2023-12-19,9.8,10.0
+Persistence,2023-12-20,7.9,9.8
+Persistence,2023-12-21,11.0,7.9
+Persistence,2023-12-22,9.9,11.0
+Persistence,2023-12-23,9.5,9.9
+Persistence,2023-12-24,12.4,9.5
+Persistence,2023-12-25,12.2,12.4
+Persistence,2023-12-26,7.0,12.2
+Persistence,2023-12-27,10.1,7.0
+Persistence,2023-12-28,10.6,10.1
+Persistence,2023-12-29,8.5,10.6
+Persistence,2023-12-30,9.1,8.5
+Persistence,2023-12-31,8.2,9.1
+Persistence,2024-01-01,7.9,8.2
+Persistence,2024-01-02,10.9,7.9
+Persistence,2024-01-03,8.3,10.9
+Persistence,2024-01-04,6.8,8.3
+Persistence,2024-01-05,5.7,6.8
+Persistence,2024-01-06,4.7,5.7
+Persistence,2024-01-07,3.1,4.7
+Persistence,2024-01-08,1.9,3.1
+Persistence,2024-01-09,1.6,1.9
+Persistence,2024-01-10,1.9,1.6
+Persistence,2024-01-11,2.6,1.9
+Persistence,2024-01-12,5.1,2.6
+Persistence,2024-01-13,3.2,5.1
+Persistence,2024-01-14,3.6,3.2
+Persistence,2024-01-15,-0.8,3.6
+Persistence,2024-01-16,-1.5,-0.8
+Persistence,2024-01-17,0.1,-1.5
+Persistence,2024-01-18,-2.3,0.1
+Persistence,2024-01-19,-0.7,-2.3
+Persistence,2024-01-20,2.6,-0.7
+Persistence,2024-01-21,9.2,2.6
+Persistence,2024-01-22,9.3,9.2
+Persistence,2024-01-23,8.9,9.3
+Persistence,2024-01-24,9.4,8.9
+Persistence,2024-01-25,9.2,9.4
+Persistence,2024-01-26,7.6,9.2
+Persistence,2024-01-27,3.8,7.6
+Persistence,2024-01-28,5.9,3.8
+Persistence,2024-01-29,10.8,5.9
+Persistence,2024-01-30,8.3,10.8
+Persistence,2024-01-31,7.6,8.3
+Persistence,2024-02-01,5.9,7.6
+Persistence,2024-02-02,9.4,5.9
+Persistence,2024-02-03,11.3,9.4
+Persistence,2024-02-04,11.4,11.3
+Persistence,2024-02-05,9.6,11.4
+Persistence,2024-02-06,11.7,9.6
+Persistence,2024-02-07,5.8,11.7
+Persistence,2024-02-08,7.4,5.8
+Persistence,2024-02-09,10.5,7.4
+Persistence,2024-02-10,9.2,10.5
+Persistence,2024-02-11,7.1,9.2
+Persistence,2024-02-12,4.8,7.1
+Persistence,2024-02-13,8.0,4.8
+Persistence,2024-02-14,12.1,8.0
+Persistence,2024-02-15,12.9,12.1
+Persistence,2024-02-16,10.4,12.9
+Persistence,2024-02-17,10.0,10.4
+Persistence,2024-02-18,11.3,10.0
+Persistence,2024-02-19,9.0,11.3
+Persistence,2024-02-20,8.6,9.0
+Persistence,2024-02-21,10.0,8.6
+Persistence,2024-02-22,7.9,10.0
+Persistence,2024-02-23,4.7,7.9
+Persistence,2024-02-24,2.9,4.7
+Persistence,2024-02-25,4.6,2.9
+Persistence,2024-02-26,6.1,4.6
+Persistence,2024-02-27,4.8,6.1
+Persistence,2024-02-28,8.5,4.8
+Persistence,2024-02-29,9.1,8.5
+Persistence,2024-03-01,5.1,9.1
+Persistence,2024-03-02,5.0,5.1
+Persistence,2024-03-03,3.7,5.0
+Persistence,2024-03-04,5.3,3.7
+Persistence,2024-03-05,7.0,5.3
+Persistence,2024-03-06,5.5,7.0
+Persistence,2024-03-07,6.7,5.5
+Persistence,2024-03-08,6.7,6.7
+Persistence,2024-03-09,8.9,6.7
+Persistence,2024-03-10,8.0,8.9
+Persistence,2024-03-11,8.0,8.0
+Persistence,2024-03-12,10.1,8.0
+Persistence,2024-03-13,11.4,10.1
+Persistence,2024-03-14,11.6,11.4
+Persistence,2024-03-15,11.7,11.6
+Persistence,2024-03-16,9.2,11.7
+Persistence,2024-03-17,11.4,9.2
+Persistence,2024-03-18,10.7,11.4
+Persistence,2024-03-19,11.1,10.7
+Persistence,2024-03-20,12.0,11.1
+Persistence,2024-03-21,10.6,12.0
+Persistence,2024-03-22,9.5,10.6
+Persistence,2024-03-23,6.3,9.5
+Persistence,2024-03-24,7.8,6.3
+Persistence,2024-03-25,7.8,7.8
+Persistence,2024-03-26,9.2,7.8
+Persistence,2024-03-27,7.3,9.2
+Persistence,2024-03-28,8.0,7.3
+Persistence,2024-03-29,9.3,8.0
+Persistence,2024-03-30,8.7,9.3
+Persistence,2024-03-31,8.6,8.7
+Persistence,2024-04-01,9.6,8.6
+Persistence,2024-04-02,10.3,9.6
+Persistence,2024-04-03,11.4,10.3
+Persistence,2024-04-04,12.1,11.4
+Persistence,2024-04-05,13.7,12.1
+Persistence,2024-04-06,16.0,13.7
+Persistence,2024-04-07,12.6,16.0
+Persistence,2024-04-08,12.1,12.6
+Persistence,2024-04-09,9.3,12.1
+Persistence,2024-04-10,9.5,9.3
+Persistence,2024-04-11,14.5,9.5
+Persistence,2024-04-12,14.0,14.5
+Persistence,2024-04-13,14.1,14.0
+Persistence,2024-04-14,10.5,14.1
+Persistence,2024-04-15,8.5,10.5
+Persistence,2024-04-16,8.8,8.5
+Persistence,2024-04-17,7.3,8.8
+Persistence,2024-04-18,8.4,7.3
+Persistence,2024-04-19,10.0,8.4
+Persistence,2024-04-20,6.9,10.0
+Persistence,2024-04-21,7.3,6.9
+Persistence,2024-04-22,6.2,7.3
+Persistence,2024-04-23,7.6,6.2
+Persistence,2024-04-24,6.7,7.6
+Persistence,2024-04-25,7.2,6.7
+Persistence,2024-04-26,7.3,7.2
+Persistence,2024-04-27,9.0,7.3
+Persistence,2024-04-28,8.2,9.0
+Persistence,2024-04-29,10.4,8.2
+Persistence,2024-04-30,12.5,10.4
+Persistence,2024-05-01,14.0,12.5
+Persistence,2024-05-02,13.8,14.0
+Persistence,2024-05-03,10.6,13.8
+Persistence,2024-05-04,11.4,10.6
+Persistence,2024-05-05,11.5,11.4
+Persistence,2024-05-06,11.7,11.5
+Persistence,2024-05-07,13.6,11.7
+Persistence,2024-05-08,13.2,13.6
+Persistence,2024-05-09,15.3,13.2
+Persistence,2024-05-10,15.4,15.3
+Persistence,2024-05-11,15.2,15.4
+Persistence,2024-05-12,17.6,15.2
+Persistence,2024-05-13,15.2,17.6
+Persistence,2024-05-14,14.7,15.2
+Persistence,2024-05-15,14.9,14.7
+Persistence,2024-05-16,13.8,14.9
+Persistence,2024-05-17,15.2,13.8
+Persistence,2024-05-18,15.2,15.2
+Persistence,2024-05-19,15.2,15.2
+Persistence,2024-05-20,14.4,15.2
+Persistence,2024-05-21,13.2,14.4
+Persistence,2024-05-22,13.6,13.2
+Persistence,2024-05-23,14.0,13.6
+Persistence,2024-05-24,13.0,14.0
+Persistence,2024-05-25,14.7,13.0
+Persistence,2024-05-26,14.9,14.7
+Persistence,2024-05-27,12.9,14.9
+Persistence,2024-05-28,14.2,12.9
+Persistence,2024-05-29,15.4,14.2
+Persistence,2024-05-30,13.8,15.4
+Persistence,2024-05-31,13.2,13.8
+Persistence,2024-06-01,13.2,13.2
+Persistence,2024-06-02,15.4,13.2
+Persistence,2024-06-03,16.1,15.4
+Persistence,2024-06-04,15.6,16.1
+Persistence,2024-06-05,12.1,15.6
+Persistence,2024-06-06,13.0,12.1
+Persistence,2024-06-07,13.8,13.0
+Persistence,2024-06-08,13.8,13.8
+Persistence,2024-06-09,12.7,13.8
+Persistence,2024-06-10,11.7,12.7
+Persistence,2024-06-11,11.1,11.7
+Persistence,2024-06-12,12.1,11.1
+Persistence,2024-06-13,12.4,12.1
+Persistence,2024-06-14,14.8,12.4
+Persistence,2024-06-15,13.4,14.8
+Persistence,2024-06-16,15.0,13.4
+Persistence,2024-06-17,15.9,15.0
+Persistence,2024-06-18,16.4,15.9
+Persistence,2024-06-19,15.0,16.4
+Persistence,2024-06-20,15.4,15.0
+Persistence,2024-06-21,17.0,15.4
+Persistence,2024-06-22,17.4,17.0
+Persistence,2024-06-23,17.9,17.4
+Persistence,2024-06-24,20.4,17.9
+Persistence,2024-06-25,20.8,20.4
+Persistence,2024-06-26,21.7,20.8
+Persistence,2024-06-27,19.4,21.7
+Persistence,2024-06-28,16.8,19.4
+Persistence,2024-06-29,17.6,16.8
+Persistence,2024-06-30,17.0,17.6
+Persistence,2024-07-01,16.6,17.0
+Persistence,2024-07-02,15.2,16.6
+Persistence,2024-07-03,15.5,15.2
+Persistence,2024-07-04,15.9,15.5
+Persistence,2024-07-05,16.3,15.9
+Persistence,2024-07-06,14.5,16.3
+Persistence,2024-07-07,13.6,14.5
+Persistence,2024-07-08,14.7,13.6
+Persistence,2024-07-09,17.1,14.7
+Persistence,2024-07-10,17.6,17.1
+Persistence,2024-07-11,16.9,17.6
+Persistence,2024-07-12,14.9,16.9
+Persistence,2024-07-13,14.6,14.9
+Persistence,2024-07-14,16.0,14.6
+Persistence,2024-07-15,16.5,16.0
+Persistence,2024-07-16,17.4,16.5
+Persistence,2024-07-17,17.5,17.4
+Persistence,2024-07-18,19.4,17.5
+Persistence,2024-07-19,22.3,19.4
+Persistence,2024-07-20,19.9,22.3
+Persistence,2024-07-21,19.0,19.9
+Persistence,2024-07-22,18.4,19.0
+Persistence,2024-07-23,19.2,18.4
+Persistence,2024-07-24,18.7,19.2
+Persistence,2024-07-25,17.9,18.7
+Persistence,2024-07-26,17.8,17.9
+Persistence,2024-07-27,17.4,17.8
+Persistence,2024-07-28,18.4,17.4
+Persistence,2024-07-29,20.5,18.4
+Persistence,2024-07-30,22.3,20.5
+Persistence,2024-07-31,21.4,22.3
+Persistence,2024-08-01,21.5,21.4
+Persistence,2024-08-02,21.2,21.5
+Persistence,2024-08-03,20.0,21.2
+Persistence,2024-08-04,17.3,20.0
+Persistence,2024-08-05,19.2,17.3
+Persistence,2024-08-06,18.8,19.2
+Persistence,2024-08-07,17.1,18.8
+Persistence,2024-08-08,17.8,17.1
+Persistence,2024-08-09,20.3,17.8
+Persistence,2024-08-10,19.1,20.3
+Persistence,2024-08-11,21.0,19.1
+Persistence,2024-08-12,24.3,21.0
+Persistence,2024-08-13,19.6,24.3
+Persistence,2024-08-14,19.9,19.6
+Persistence,2024-08-15,18.8,19.9
+Persistence,2024-08-16,19.3,18.8
+Persistence,2024-08-17,17.2,19.3
+Persistence,2024-08-18,18.2,17.2
+Persistence,2024-08-19,17.0,18.2
+Persistence,2024-08-20,18.9,17.0
+Persistence,2024-08-21,16.2,18.9
+Persistence,2024-08-22,17.7,16.2
+Persistence,2024-08-23,18.7,17.7
+Persistence,2024-08-24,15.5,18.7
+Persistence,2024-08-25,15.1,15.5
+Persistence,2024-08-26,17.6,15.1
+Persistence,2024-08-27,18.5,17.6
+Persistence,2024-08-28,20.1,18.5
+Persistence,2024-08-29,17.0,20.1
+Persistence,2024-08-30,16.3,17.0
+Persistence,2024-08-31,17.2,16.3
+Persistence,2024-09-01,20.7,17.2
+Persistence,2024-09-02,19.5,20.7
+Persistence,2024-09-03,18.2,19.5
+Persistence,2024-09-04,16.2,18.2
+Persistence,2024-09-05,17.4,16.2
+Persistence,2024-09-06,18.0,17.4
+Persistence,2024-09-07,16.6,18.0
+Persistence,2024-09-08,16.1,16.6
+Persistence,2024-09-09,15.1,16.1
+Persistence,2024-09-10,14.2,15.1
+Persistence,2024-09-11,11.1,14.2
+Persistence,2024-09-12,9.7,11.1
+Persistence,2024-09-13,10.7,9.7
+Persistence,2024-09-14,11.8,10.7
+Persistence,2024-09-15,13.6,11.8
+Persistence,2024-09-16,15.0,13.6
+Persistence,2024-09-17,14.9,15.0
+Persistence,2024-09-18,17.5,14.9
+Persistence,2024-09-19,18.3,17.5
+Persistence,2024-09-20,17.5,18.3
+Persistence,2024-09-21,18.3,17.5
+Persistence,2024-09-22,17.3,18.3
+Persistence,2024-09-23,15.7,17.3
+Persistence,2024-09-24,14.5,15.7
+Persistence,2024-09-25,13.7,14.5
+Persistence,2024-09-26,13.7,13.7
+Persistence,2024-09-27,10.5,13.7
+Persistence,2024-09-28,9.3,10.5
+Persistence,2024-09-29,11.0,9.3
+Persistence,2024-09-30,13.9,11.0
+Persistence,2024-10-01,12.5,13.9
+Persistence,2024-10-02,13.7,12.5
+Persistence,2024-10-03,11.3,13.7
+Persistence,2024-10-04,10.2,11.3
+Persistence,2024-10-05,11.8,10.2
+Persistence,2024-10-06,13.8,11.8
+Persistence,2024-10-07,14.1,13.8
+Persistence,2024-10-08,14.1,14.1
+Persistence,2024-10-09,13.8,14.1
+Persistence,2024-10-10,9.2,13.8
+Persistence,2024-10-11,7.2,9.2
+Persistence,2024-10-12,10.6,7.2
+Persistence,2024-10-13,7.9,10.6
+Persistence,2024-10-14,10.3,7.9
+Persistence,2024-10-15,13.3,10.3
+Persistence,2024-10-16,17.3,13.3
+Persistence,2024-10-17,14.5,17.3
+Persistence,2024-10-18,11.5,14.5
+Persistence,2024-10-19,13.6,11.5
+Persistence,2024-10-20,14.0,13.6
+Persistence,2024-10-21,12.3,14.0
+Persistence,2024-10-22,11.2,12.3
+Persistence,2024-10-23,11.5,11.2
+Persistence,2024-10-24,12.6,11.5
+Persistence,2024-10-25,13.8,12.6
+Persistence,2024-10-26,11.6,13.8
+Persistence,2024-10-27,10.2,11.6
+Persistence,2024-10-28,13.6,10.2
+Persistence,2024-10-29,13.9,13.6
+Persistence,2024-10-30,10.5,13.9
+Persistence,2024-10-31,9.8,10.5
+Persistence,2024-11-01,10.1,9.8
+Persistence,2024-11-02,12.2,10.1
+Persistence,2024-11-03,11.9,12.2
+Persistence,2024-11-04,10.9,11.9
+Persistence,2024-11-05,10.8,10.9
+Persistence,2024-11-06,10.8,10.8
+Persistence,2024-11-07,10.9,10.8
+Persistence,2024-11-08,8.7,10.9
+Persistence,2024-11-09,7.8,8.7
+Persistence,2024-11-10,8.6,7.8
+Persistence,2024-11-11,8.8,8.6
+Persistence,2024-11-12,8.9,8.8
+Persistence,2024-11-13,8.6,8.9
+Persistence,2024-11-14,9.5,8.6
+Persistence,2024-11-15,8.1,9.5
+Persistence,2024-11-16,7.5,8.1
+Persistence,2024-11-17,8.2,7.5
+Persistence,2024-11-18,7.1,8.2
+Persistence,2024-11-19,4.2,7.1
+Persistence,2024-11-20,1.4,4.2
+Persistence,2024-11-21,0.5,1.4
+Persistence,2024-11-22,3.0,0.5
+Persistence,2024-11-23,8.7,3.0
+Persistence,2024-11-24,15.9,8.7
+Persistence,2024-11-25,10.0,15.9
+Persistence,2024-11-26,6.9,10.0
+Persistence,2024-11-27,5.9,6.9
+Persistence,2024-11-28,2.4,5.9
+Persistence,2024-11-29,6.3,2.4
+Persistence,2024-11-30,11.5,6.3
+Persistence,2024-12-01,11.7,11.5
+Persistence,2024-12-02,8.9,11.7
+Persistence,2024-12-03,5.6,8.9
+Persistence,2024-12-04,6.2,5.6
+Persistence,2024-12-05,11.8,6.2
+Persistence,2024-12-06,8.1,11.8
+Persistence,2024-12-07,8.0,8.1
+Persistence,2024-12-08,7.1,8.0
+Persistence,2024-12-09,7.3,7.1
+Persistence,2024-12-10,6.7,7.3
+Persistence,2024-12-11,6.2,6.7
+Persistence,2024-12-12,6.4,6.2
+Persistence,2024-12-13,5.1,6.4
+Persistence,2024-12-14,5.4,5.1
+Persistence,2024-12-15,9.1,5.4
+Persistence,2024-12-16,10.1,9.1
+Persistence,2024-12-17,8.5,10.1
+Persistence,2024-12-18,12.7,8.5
+Persistence,2024-12-19,6.5,12.7
+Persistence,2024-12-20,5.5,6.5
+Persistence,2024-12-21,8.2,5.5
+Persistence,2024-12-22,5.6,8.2
+Persistence,2024-12-23,5.2,5.6
+Persistence,2024-12-24,9.4,5.2
+Persistence,2024-12-25,9.3,9.4
+Persistence,2024-12-26,7.4,9.3
+Persistence,2024-12-27,6.5,7.4
+Persistence,2024-12-28,5.4,6.5
+Persistence,2024-12-29,5.8,5.4
+Persistence,2024-12-30,7.4,5.8
+Persistence,2024-12-31,9.5,7.4
+Persistence,2025-01-01,8.8,9.5
+Persistence,2025-01-02,1.9,8.8
+Persistence,2025-01-03,0.3,1.9
+Persistence,2025-01-04,0.8,0.3
+Persistence,2025-01-05,8.1,0.8
+Persistence,2025-01-06,6.9,8.1
+Persistence,2025-01-07,2.4,6.9
+Persistence,2025-01-08,0.6,2.4
+Persistence,2025-01-09,0.9,0.6
+Persistence,2025-01-10,-0.8,0.9
+Persistence,2025-01-11,-2.3,-0.8
+Persistence,2025-01-12,-0.5,-2.3
+Persistence,2025-01-13,3.3,-0.5
+Persistence,2025-01-14,5.4,3.3
+Persistence,2025-01-15,8.6,5.4
+Persistence,2025-01-16,7.4,8.6
+Persistence,2025-01-17,5.2,7.4
+Persistence,2025-01-18,2.5,5.2
+Persistence,2025-01-19,2.5,2.5
+Persistence,2025-01-20,3.6,2.5
+Persistence,2025-01-21,2.3,3.6
+Persistence,2025-01-22,3.3,2.3
+Persistence,2025-01-23,4.7,3.3
+Persistence,2025-01-24,9.0,4.7
+Persistence,2025-01-25,5.2,9.0
+Persistence,2025-01-26,5.0,5.2
+Persistence,2025-01-27,7.6,5.0
+Persistence,2025-01-28,8.3,7.6
+Persistence,2025-01-29,6.0,8.3
+Persistence,2025-01-30,4.5,6.0
+Persistence,2025-01-31,5.3,4.5
+Persistence,2025-02-01,5.0,5.3
+Persistence,2025-02-02,3.3,5.0
+Persistence,2025-02-03,4.3,3.3
+Persistence,2025-02-04,8.2,4.3
+Persistence,2025-02-05,5.7,8.2
+Persistence,2025-02-06,3.8,5.7
+Persistence,2025-02-07,3.5,3.8
+Persistence,2025-02-08,4.7,3.5
+Persistence,2025-02-09,3.4,4.7
+Persistence,2025-02-10,3.5,3.4
+Persistence,2025-02-11,3.8,3.5
+Persistence,2025-02-12,4.3,3.8
+Persistence,2025-02-13,3.4,4.3
+Persistence,2025-02-14,2.4,3.4
+Persistence,2025-02-15,3.2,2.4
+Persistence,2025-02-16,2.7,3.2
+Persistence,2025-02-17,1.7,2.7
+Persistence,2025-02-18,2.5,1.7
+Persistence,2025-02-19,4.8,2.5
+Persistence,2025-02-20,11.2,4.8
+Persistence,2025-02-21,12.7,11.2
+Persistence,2025-02-22,10.2,12.7
+Persistence,2025-02-23,9.1,10.2
+Persistence,2025-02-24,10.3,9.1
+Persistence,2025-02-25,8.0,10.3
+Persistence,2025-02-26,5.4,8.0
+Persistence,2025-02-27,5.6,5.4
+Persistence,2025-02-28,4.7,5.6
+Persistence,2025-03-01,4.0,4.7
+Persistence,2025-03-02,3.7,4.0
+Persistence,2025-03-03,4.3,3.7
+Persistence,2025-03-04,5.3,4.3
+Persistence,2025-03-05,6.5,5.3
+Persistence,2025-03-06,9.6,6.5
+Persistence,2025-03-07,12.2,9.6
+Persistence,2025-03-08,11.1,12.2
+Persistence,2025-03-09,10.9,11.1
+Persistence,2025-03-10,9.1,10.9
+Persistence,2025-03-11,6.3,9.1
+Persistence,2025-03-12,4.3,6.3
+Persistence,2025-03-13,3.7,4.3
+Persistence,2025-03-14,3.7,3.7
+Persistence,2025-03-15,3.9,3.7
+Persistence,2025-03-16,4.0,3.9
+Persistence,2025-03-17,5.8,4.0
+Persistence,2025-03-18,5.7,5.8
+Persistence,2025-03-19,8.7,5.7
+Persistence,2025-03-20,12.5,8.7
+Persistence,2025-03-21,13.1,12.5
+Persistence,2025-03-22,12.8,13.1
+Persistence,2025-03-23,10.8,12.8
+Persistence,2025-03-24,9.3,10.8
+Persistence,2025-03-25,10.2,9.3
+Persistence,2025-03-26,11.9,10.2
+Persistence,2025-03-27,10.0,11.9
+Persistence,2025-03-28,10.1,10.0
+Persistence,2025-03-29,8.8,10.1
+Persistence,2025-03-30,12.1,8.8
+Persistence,2025-03-31,10.5,12.1
+Persistence,2025-04-01,9.2,10.5
+Persistence,2025-04-02,11.2,9.2
+Persistence,2025-04-03,13.3,11.2
+Persistence,2025-04-04,14.8,13.3
+Persistence,2025-04-05,11.2,14.8
+Persistence,2025-04-06,9.8,11.2
+Persistence,2025-04-07,9.3,9.8
+Persistence,2025-04-08,9.9,9.3
+Persistence,2025-04-09,8.9,9.9
+Persistence,2025-04-10,10.8,8.9
+Persistence,2025-04-11,14.5,10.8
+Persistence,2025-04-12,15.4,14.5
+Persistence,2025-04-13,13.5,15.4
+Persistence,2025-04-14,11.4,13.5
+Persistence,2025-04-15,12.6,11.4
+Persistence,2025-04-16,11.0,12.6
+Persistence,2025-04-17,11.8,11.0
+Persistence,2025-04-18,13.1,11.8
+Persistence,2025-04-19,12.3,13.1
+Persistence,2025-04-20,10.2,12.3
+Persistence,2025-04-21,12.2,10.2
+Persistence,2025-04-22,11.9,12.2
+Persistence,2025-04-23,10.0,11.9
+Persistence,2025-04-24,11.0,10.0
+Persistence,2025-04-25,10.6,11.0
+Persistence,2025-04-26,12.5,10.6
+Persistence,2025-04-27,15.0,12.5
+Persistence,2025-04-28,17.2,15.0
+Persistence,2025-04-29,16.8,17.2
+Persistence,2025-04-30,17.9,16.8
+Persistence,2025-05-01,20.9,17.9
+Persistence,2025-05-02,19.5,20.9
+Persistence,2025-05-03,14.6,19.5
+Persistence,2025-05-04,10.2,14.6
+Persistence,2025-05-05,9.4,10.2
+Persistence,2025-05-06,10.1,9.4
+Persistence,2025-05-07,11.2,10.1
+Persistence,2025-05-08,11.9,11.2
+Persistence,2025-05-09,12.9,11.9
+Persistence,2025-05-10,15.9,12.9
+Persistence,2025-05-11,18.0,15.9
+Persistence,2025-05-12,18.0,18.0
+Persistence,2025-05-13,17.7,18.0
+Persistence,2025-05-14,15.7,17.7
+Persistence,2025-05-15,12.2,15.7
+Persistence,2025-05-16,13.2,12.2
+Persistence,2025-05-17,14.2,13.2
+Persistence,2025-05-18,13.4,14.2
+Persistence,2025-05-19,14.7,13.4
+Persistence,2025-05-20,16.2,14.7
+Persistence,2025-05-21,14.8,16.2
+Persistence,2025-05-22,11.8,14.8
+Persistence,2025-05-23,12.9,11.8
+Persistence,2025-05-24,16.6,12.9
+Persistence,2025-05-25,16.5,16.6
+Persistence,2025-05-26,14.7,16.5
+Persistence,2025-05-27,15.5,14.7
+Persistence,2025-05-28,17.0,15.5
+Persistence,2025-05-29,18.2,17.0
+Persistence,2025-05-30,19.1,18.2
+Persistence,2025-05-31,20.9,19.1
+Persistence,2025-06-01,17.4,20.9
+Persistence,2025-06-02,16.7,17.4
+Persistence,2025-06-03,14.4,16.7
+Persistence,2025-06-04,14.5,14.4
+Persistence,2025-06-05,14.0,14.5
+Persistence,2025-06-06,14.9,14.0
+Persistence,2025-06-07,13.3,14.9
+Persistence,2025-06-08,13.5,13.3
+Persistence,2025-06-09,15.3,13.5
+Persistence,2025-06-10,17.6,15.3
+Persistence,2025-06-11,17.5,17.6
+Persistence,2025-06-12,19.7,17.5
+Persistence,2025-06-13,22.9,19.7
+Persistence,2025-06-14,20.0,22.9
+Persistence,2025-06-15,18.3,20.0
+Persistence,2025-06-16,20.9,18.3
+Persistence,2025-06-17,21.4,20.9
+Persistence,2025-06-18,22.9,21.4
+Persistence,2025-06-19,25.3,22.9
+Persistence,2025-06-20,23.3,25.3
+Persistence,2025-06-21,25.7,23.3
+Persistence,2025-06-22,21.7,25.7
+Persistence,2025-06-23,18.8,21.7
+Persistence,2025-06-24,19.4,18.8
+Persistence,2025-06-25,21.5,19.4
+Persistence,2025-06-26,20.1,21.5
+Persistence,2025-06-27,20.0,20.1
+Persistence,2025-06-28,23.4,20.0
+Persistence,2025-06-29,23.6,23.4
+Persistence,2025-06-30,25.9,23.6
+Persistence,2025-07-01,28.2,25.9
+Persistence,2025-07-02,20.2,28.2
+Persistence,2025-07-03,18.7,20.2
+Persistence,2025-07-04,20.8,18.7
+Persistence,2025-07-05,19.4,20.8
+Persistence,2025-07-06,19.2,19.4
+Persistence,2025-07-07,16.4,19.2
+Persistence,2025-07-08,17.5,16.4
+Persistence,2025-07-09,20.0,17.5
+Persistence,2025-07-10,23.9,20.0
+Persistence,2025-07-11,25.5,23.9
+Persistence,2025-07-12,23.8,25.5
+Persistence,2025-07-13,22.2,23.8
+Persistence,2025-07-14,21.1,22.2
+Persistence,2025-07-15,18.5,21.1
+Persistence,2025-07-16,20.1,18.5
+Persistence,2025-07-17,22.0,20.1
+Persistence,2025-07-18,23.7,22.0
+Persistence,2025-07-19,20.0,23.7
+Persistence,2025-07-20,18.1,20.0
+Persistence,2025-07-21,18.1,18.1
+Persistence,2025-07-22,18.8,18.1
+Persistence,2025-07-23,18.6,18.8
+Persistence,2025-07-24,18.0,18.6
+Persistence,2025-07-25,20.7,18.0
+Persistence,2025-07-26,20.0,20.7
+Persistence,2025-07-27,18.5,20.0
+Persistence,2025-07-28,20.0,18.5
+Persistence,2025-07-29,18.3,20.0
+Persistence,2025-07-30,20.4,18.3
+Persistence,2025-07-31,18.6,20.4
+Persistence,2025-08-01,16.4,18.6
+Persistence,2025-08-02,16.7,16.4
+Persistence,2025-08-03,18.4,16.7
+Persistence,2025-08-04,19.1,18.4
+Persistence,2025-08-05,17.1,19.1
+Persistence,2025-08-06,17.2,17.1
+Persistence,2025-08-07,18.9,17.2
+Persistence,2025-08-08,20.3,18.9
+Persistence,2025-08-09,19.7,20.3
+Persistence,2025-08-10,20.8,19.7
+Persistence,2025-08-11,22.9,20.8
+Persistence,2025-08-12,24.8,22.9
+Persistence,2025-08-13,22.0,24.8
+Persistence,2025-08-14,21.9,22.0
+Persistence,2025-08-15,23.0,21.9
+Persistence,2025-08-16,19.3,23.0
+Persistence,2025-08-17,18.2,19.3
+Persistence,2025-08-18,18.8,18.2
+Persistence,2025-08-19,19.4,18.8
+Persistence,2025-08-20,17.2,19.4
+Persistence,2025-08-21,16.7,17.2
+Persistence,2025-08-22,17.5,16.7
+Persistence,2025-08-23,19.0,17.5
+Persistence,2025-08-24,19.3,19.0
+Persistence,2025-08-25,20.7,19.3
+Persistence,2025-08-26,21.0,20.7
+Persistence,2025-08-27,18.2,21.0
+Persistence,2025-08-28,17.0,18.2
+Persistence,2025-08-29,16.5,17.0
+Persistence,2025-08-30,16.9,16.5
+Persistence,2025-08-31,16.9,16.9
+Persistence,2025-09-01,16.4,16.9
+Persistence,2025-09-02,15.8,16.4
+Persistence,2025-09-03,17.7,15.8
+Persistence,2025-09-04,16.0,17.7
+Persistence,2025-09-05,15.9,16.0
+Persistence,2025-09-06,17.7,15.9
+Persistence,2025-09-07,19.3,17.7
+Persistence,2025-09-08,16.3,19.3
+Persistence,2025-09-09,15.7,16.3
+Persistence,2025-09-10,15.5,15.7
+Persistence,2025-09-11,14.3,15.5
+Persistence,2025-09-12,13.9,14.3
+Persistence,2025-09-13,14.0,13.9
+Persistence,2025-09-14,13.8,14.0
+Persistence,2025-09-15,15.6,13.8
+Persistence,2025-09-16,14.7,15.6
+Persistence,2025-09-17,16.2,14.7
+Persistence,2025-09-18,18.5,16.2
+Persistence,2025-09-19,18.9,18.5
+Persistence,2025-09-20,16.6,18.9
+Persistence,2025-09-21,12.5,16.6
+Persistence,2025-09-22,11.4,12.5
+Persistence,2025-09-23,11.6,11.4
+Persistence,2025-09-24,13.2,11.6
+Persistence,2025-09-25,13.4,13.2
+Persistence,2025-09-26,12.8,13.4
+Persistence,2025-09-27,13.7,12.8
+Persistence,2025-09-28,13.7,13.7
+Persistence,2025-09-29,13.2,13.7
+Persistence,2025-09-30,13.7,13.2
+Persistence,2025-10-01,13.1,13.7
+Persistence,2025-10-02,14.7,13.1
+Persistence,2025-10-03,16.2,14.7
+Persistence,2025-10-04,13.0,16.2
+Persistence,2025-10-05,12.7,13.0
+Persistence,2025-10-06,14.0,12.7
+Persistence,2025-10-07,14.1,14.0
+Persistence,2025-10-08,13.7,14.1
+Persistence,2025-10-09,12.3,13.7
+Persistence,2025-10-10,13.9,12.3
+Persistence,2025-10-11,12.6,13.9
+Persistence,2025-10-12,11.4,12.6
+Persistence,2025-10-13,13.7,11.4
+Persistence,2025-10-14,12.3,13.7
+Persistence,2025-10-15,11.6,12.3
+Persistence,2025-10-16,12.3,11.6
+Persistence,2025-10-17,12.8,12.3
+Persistence,2025-10-18,12.6,12.8
+Persistence,2025-10-19,13.6,12.6
+Persistence,2025-10-20,13.1,13.6
+Persistence,2025-10-21,12.8,13.1
+Persistence,2025-10-22,11.4,12.8
+Persistence,2025-10-23,9.6,11.4
+Persistence,2025-10-24,8.7,9.6
+Persistence,2025-10-25,9.0,8.7
+Persistence,2025-10-26,7.8,9.0
+Persistence,2025-10-27,11.1,7.8
+Persistence,2025-10-28,12.4,11.1
+Persistence,2025-10-29,10.9,12.4
+Persistence,2025-10-30,9.6,10.9
+Persistence,2025-10-31,14.6,9.6
+Persistence,2025-11-01,12.6,14.6
+Persistence,2025-11-02,9.3,12.6
+Persistence,2025-11-03,13.1,9.3
+Persistence,2025-11-04,14.5,13.1
+Persistence,2025-11-05,15.5,14.5
+Persistence,2025-11-06,15.0,15.5
+Persistence,2025-11-07,13.3,15.0
+Persistence,2025-11-08,12.0,13.3
+Persistence,2025-11-09,10.4,12.0
+Persistence,2025-11-10,11.7,10.4
+Persistence,2025-11-11,12.4,11.7
+Persistence,2025-11-12,14.4,12.4
+Persistence,2025-11-13,14.4,14.4
+Persistence,2025-11-14,13.0,14.4
+Persistence,2025-11-15,11.8,13.0
+Persistence,2025-11-16,9.0,11.8
+Persistence,2025-11-17,5.5,9.0
+Persistence,2025-11-18,3.3,5.5
+Persistence,2025-11-19,3.3,3.3
+Persistence,2025-11-20,1.3,3.3
+Persistence,2025-11-21,2.3,1.3
+Persistence,2025-11-22,5.6,2.3
+Persistence,2025-11-23,7.6,5.6
+Persistence,2025-11-24,5.6,7.6
+Persistence,2025-11-25,5.0,5.6
+Persistence,2025-11-26,3.7,5.0
+Persistence,2025-11-27,11.8,3.7
+Persistence,2025-11-28,10.5,11.8
+Persistence,2025-11-29,8.9,10.5
+Persistence,2025-11-30,5.3,8.9
+Persistence,2025-12-01,10.1,5.3
+Persistence,2025-12-02,8.6,10.1
+Persistence,2025-12-03,6.3,8.6
+Persistence,2025-12-04,6.4,6.3
+Persistence,2025-12-05,4.9,6.4
+Persistence,2025-12-06,10.1,4.9
+Persistence,2025-12-07,11.1,10.1
+Persistence,2025-12-08,12.1,11.1
+Persistence,2025-12-09,13.2,12.1
+Persistence,2025-12-10,10.7,13.2
+Persistence,2025-12-11,9.4,10.7
+Persistence,2025-12-12,10.1,9.4
+Persistence,2025-12-13,6.4,10.1
+Persistence,2025-12-14,8.3,6.4
+Persistence,2025-12-15,10.5,8.3
+Persistence,2025-12-16,9.5,10.5
+Persistence,2025-12-17,6.4,9.5
+Persistence,2025-12-18,11.1,6.4
+Persistence,2025-12-19,8.5,11.1
+Persistence,2025-12-20,6.6,8.5
+Persistence,2025-12-21,8.9,6.6
+Persistence,2025-12-22,9.1,8.9
+Persistence,2025-12-23,6.8,9.1
+Persistence,2025-12-24,4.9,6.8
+Persistence,2025-12-25,3.8,4.9
+Persistence,2025-12-26,4.2,3.8
+Persistence,2025-12-27,5.2,4.2
+Persistence,2025-12-28,6.4,5.2
+Persistence,2025-12-29,5.0,6.4
+Persistence,2025-12-30,4.3,5.0
+Persistence,2025-12-31,0.6,4.3
+Seasonal Naive,2023-01-01,10.2,13.0
+Seasonal Naive,2023-01-02,5.5,10.9
+Seasonal Naive,2023-01-03,8.3,8.6
+Seasonal Naive,2023-01-04,11.8,4.5
+Seasonal Naive,2023-01-05,10.5,1.9
+Seasonal Naive,2023-01-06,9.6,1.7
+Seasonal Naive,2023-01-07,10.1,3.6
+Seasonal Naive,2023-01-08,7.2,5.8
+Seasonal Naive,2023-01-09,5.7,3.0
+Seasonal Naive,2023-01-10,8.6,5.1
+Seasonal Naive,2023-01-11,8.6,8.5
+Seasonal Naive,2023-01-12,10.3,3.7
+Seasonal Naive,2023-01-13,7.4,1.6
+Seasonal Naive,2023-01-14,8.9,0.3
+Seasonal Naive,2023-01-15,4.6,1.7
+Seasonal Naive,2023-01-16,2.2,3.4
+Seasonal Naive,2023-01-17,-2.2,2.2
+Seasonal Naive,2023-01-18,-0.4,2.4
+Seasonal Naive,2023-01-19,-0.4,4.9
+Seasonal Naive,2023-01-20,1.7,1.6
+Seasonal Naive,2023-01-21,1.1,0.2
+Seasonal Naive,2023-01-22,-1.9,2.1
+Seasonal Naive,2023-01-23,-1.0,4.4
+Seasonal Naive,2023-01-24,1.6,3.3
+Seasonal Naive,2023-01-25,0.9,2.0
+Seasonal Naive,2023-01-26,4.6,3.6
+Seasonal Naive,2023-01-27,3.8,6.5
+Seasonal Naive,2023-01-28,2.3,4.4
+Seasonal Naive,2023-01-29,4.4,9.6
+Seasonal Naive,2023-01-30,5.9,4.0
+Seasonal Naive,2023-01-31,6.3,5.7
+Seasonal Naive,2023-02-01,6.4,9.4
+Seasonal Naive,2023-02-02,7.7,9.1
+Seasonal Naive,2023-02-03,9.3,8.2
+Seasonal Naive,2023-02-04,7.5,6.3
+Seasonal Naive,2023-02-05,4.6,6.2
+Seasonal Naive,2023-02-06,2.3,8.9
+Seasonal Naive,2023-02-07,1.2,6.6
+Seasonal Naive,2023-02-08,0.4,10.3
+Seasonal Naive,2023-02-09,2.3,9.4
+Seasonal Naive,2023-02-10,2.6,5.9
+Seasonal Naive,2023-02-11,7.9,3.3
+Seasonal Naive,2023-02-12,7.2,5.1
+Seasonal Naive,2023-02-13,5.6,8.0
+Seasonal Naive,2023-02-14,5.1,7.2
+Seasonal Naive,2023-02-15,6.7,6.6
+Seasonal Naive,2023-02-16,9.7,12.6
+Seasonal Naive,2023-02-17,11.7,8.6
+Seasonal Naive,2023-02-18,10.9,8.1
+Seasonal Naive,2023-02-19,8.6,5.4
+Seasonal Naive,2023-02-20,9.3,9.7
+Seasonal Naive,2023-02-21,8.0,7.0
+Seasonal Naive,2023-02-22,5.9,8.4
+Seasonal Naive,2023-02-23,5.8,6.5
+Seasonal Naive,2023-02-24,4.0,6.0
+Seasonal Naive,2023-02-25,4.2,5.6
+Seasonal Naive,2023-02-26,4.0,4.7
+Seasonal Naive,2023-02-27,3.9,5.2
+Seasonal Naive,2023-02-28,4.5,8.8
+Seasonal Naive,2023-03-01,5.2,8.0
+Seasonal Naive,2023-03-02,4.0,6.3
+Seasonal Naive,2023-03-03,3.9,8.6
+Seasonal Naive,2023-03-04,5.0,7.1
+Seasonal Naive,2023-03-05,3.1,5.8
+Seasonal Naive,2023-03-06,3.8,4.4
+Seasonal Naive,2023-03-07,2.7,4.2
+Seasonal Naive,2023-03-08,1.4,5.5
+Seasonal Naive,2023-03-09,6.4,9.3
+Seasonal Naive,2023-03-10,3.9,10.9
+Seasonal Naive,2023-03-11,2.7,9.9
+Seasonal Naive,2023-03-12,10.1,9.0
+Seasonal Naive,2023-03-13,11.6,8.3
+Seasonal Naive,2023-03-14,6.2,6.9
+Seasonal Naive,2023-03-15,4.6,8.6
+Seasonal Naive,2023-03-16,10.4,9.5
+Seasonal Naive,2023-03-17,10.6,7.0
+Seasonal Naive,2023-03-18,10.0,8.1
+Seasonal Naive,2023-03-19,8.2,9.1
+Seasonal Naive,2023-03-20,9.8,6.6
+Seasonal Naive,2023-03-21,10.8,7.5
+Seasonal Naive,2023-03-22,11.3,10.9
+Seasonal Naive,2023-03-23,10.7,10.7
+Seasonal Naive,2023-03-24,9.7,9.9
+Seasonal Naive,2023-03-25,10.0,8.8
+Seasonal Naive,2023-03-26,7.3,9.4
+Seasonal Naive,2023-03-27,5.3,8.1
+Seasonal Naive,2023-03-28,7.2,8.7
+Seasonal Naive,2023-03-29,11.5,9.3
+Seasonal Naive,2023-03-30,12.0,7.7
+Seasonal Naive,2023-03-31,10.8,3.7
+Seasonal Naive,2023-04-01,9.6,3.7
+Seasonal Naive,2023-04-02,7.7,3.2
+Seasonal Naive,2023-04-03,5.4,3.7
+Seasonal Naive,2023-04-04,5.7,9.1
+Seasonal Naive,2023-04-05,6.8,10.9
+Seasonal Naive,2023-04-06,9.3,10.5
+Seasonal Naive,2023-04-07,8.0,8.8
+Seasonal Naive,2023-04-08,7.9,6.0
+Seasonal Naive,2023-04-09,9.6,6.2
+Seasonal Naive,2023-04-10,10.8,7.4
+Seasonal Naive,2023-04-11,8.8,10.8
+Seasonal Naive,2023-04-12,7.5,12.7
+Seasonal Naive,2023-04-13,8.2,12.8
+Seasonal Naive,2023-04-14,7.3,12.3
+Seasonal Naive,2023-04-15,9.6,13.7
+Seasonal Naive,2023-04-16,10.0,12.0
+Seasonal Naive,2023-04-17,10.5,11.8
+Seasonal Naive,2023-04-18,8.8,10.9
+Seasonal Naive,2023-04-19,10.1,10.9
+Seasonal Naive,2023-04-20,8.8,11.3
+Seasonal Naive,2023-04-21,7.2,11.7
+Seasonal Naive,2023-04-22,8.2,11.6
+Seasonal Naive,2023-04-23,10.2,12.6
+Seasonal Naive,2023-04-24,8.0,12.5
+Seasonal Naive,2023-04-25,6.5,9.5
+Seasonal Naive,2023-04-26,7.9,10.0
+Seasonal Naive,2023-04-27,9.4,8.6
+Seasonal Naive,2023-04-28,13.1,9.5
+Seasonal Naive,2023-04-29,10.9,8.3
+Seasonal Naive,2023-04-30,11.4,10.4
+Seasonal Naive,2023-05-01,12.0,11.0
+Seasonal Naive,2023-05-02,10.3,11.9
+Seasonal Naive,2023-05-03,9.4,12.1
+Seasonal Naive,2023-05-04,13.1,12.5
+Seasonal Naive,2023-05-05,13.6,13.2
+Seasonal Naive,2023-05-06,12.6,14.8
+Seasonal Naive,2023-05-07,14.9,14.0
+Seasonal Naive,2023-05-08,12.6,12.2
+Seasonal Naive,2023-05-09,13.8,14.3
+Seasonal Naive,2023-05-10,12.7,15.4
+Seasonal Naive,2023-05-11,12.3,12.9
+Seasonal Naive,2023-05-12,11.1,12.6
+Seasonal Naive,2023-05-13,11.6,14.4
+Seasonal Naive,2023-05-14,12.7,14.4
+Seasonal Naive,2023-05-15,11.8,15.0
+Seasonal Naive,2023-05-16,11.2,16.2
+Seasonal Naive,2023-05-17,12.0,18.2
+Seasonal Naive,2023-05-18,12.9,16.6
+Seasonal Naive,2023-05-19,12.0,16.6
+Seasonal Naive,2023-05-20,12.9,13.5
+Seasonal Naive,2023-05-21,13.0,14.2
+Seasonal Naive,2023-05-22,14.1,15.5
+Seasonal Naive,2023-05-23,12.9,14.1
+Seasonal Naive,2023-05-24,14.4,12.7
+Seasonal Naive,2023-05-25,13.4,13.3
+Seasonal Naive,2023-05-26,12.5,15.7
+Seasonal Naive,2023-05-27,12.9,15.3
+Seasonal Naive,2023-05-28,14.1,12.7
+Seasonal Naive,2023-05-29,12.4,11.0
+Seasonal Naive,2023-05-30,12.8,10.9
+Seasonal Naive,2023-05-31,13.9,11.4
+Seasonal Naive,2023-06-01,13.4,12.3
+Seasonal Naive,2023-06-02,13.1,13.9
+Seasonal Naive,2023-06-03,14.7,16.3
+Seasonal Naive,2023-06-04,14.9,14.8
+Seasonal Naive,2023-06-05,13.1,13.8
+Seasonal Naive,2023-06-06,13.1,14.2
+Seasonal Naive,2023-06-07,14.3,15.5
+Seasonal Naive,2023-06-08,14.9,16.6
+Seasonal Naive,2023-06-09,17.7,15.4
+Seasonal Naive,2023-06-10,21.4,17.6
+Seasonal Naive,2023-06-11,22.4,16.5
+Seasonal Naive,2023-06-12,21.3,15.6
+Seasonal Naive,2023-06-13,19.9,15.3
+Seasonal Naive,2023-06-14,19.0,16.7
+Seasonal Naive,2023-06-15,19.2,18.7
+Seasonal Naive,2023-06-16,19.2,20.0
+Seasonal Naive,2023-06-17,18.6,23.4
+Seasonal Naive,2023-06-18,19.0,18.9
+Seasonal Naive,2023-06-19,18.6,14.5
+Seasonal Naive,2023-06-20,19.0,15.6
+Seasonal Naive,2023-06-21,19.3,16.5
+Seasonal Naive,2023-06-22,20.2,18.2
+Seasonal Naive,2023-06-23,20.5,18.2
+Seasonal Naive,2023-06-24,21.3,18.0
+Seasonal Naive,2023-06-25,22.4,15.9
+Seasonal Naive,2023-06-26,18.4,15.9
+Seasonal Naive,2023-06-27,18.6,15.3
+Seasonal Naive,2023-06-28,20.3,15.9
+Seasonal Naive,2023-06-29,18.5,16.2
+Seasonal Naive,2023-06-30,16.4,15.1
+Seasonal Naive,2023-07-01,19.0,15.4
+Seasonal Naive,2023-07-02,16.4,16.5
+Seasonal Naive,2023-07-03,15.7,16.2
+Seasonal Naive,2023-07-04,15.0,16.4
+Seasonal Naive,2023-07-05,15.4,16.6
+Seasonal Naive,2023-07-06,16.2,18.6
+Seasonal Naive,2023-07-07,20.5,19.7
+Seasonal Naive,2023-07-08,21.4,20.6
+Seasonal Naive,2023-07-09,18.6,20.3
+Seasonal Naive,2023-07-10,18.7,21.1
+Seasonal Naive,2023-07-11,19.2,23.3
+Seasonal Naive,2023-07-12,17.5,24.2
+Seasonal Naive,2023-07-13,17.5,22.9
+Seasonal Naive,2023-07-14,16.8,19.4
+Seasonal Naive,2023-07-15,17.0,19.3
+Seasonal Naive,2023-07-16,16.9,20.6
+Seasonal Naive,2023-07-17,16.8,22.7
+Seasonal Naive,2023-07-18,17.1,27.4
+Seasonal Naive,2023-07-19,17.9,29.1
+Seasonal Naive,2023-07-20,17.3,21.2
+Seasonal Naive,2023-07-21,16.4,20.4
+Seasonal Naive,2023-07-22,15.4,18.7
+Seasonal Naive,2023-07-23,18.8,19.5
+Seasonal Naive,2023-07-24,15.6,20.8
+Seasonal Naive,2023-07-25,15.6,19.9
+Seasonal Naive,2023-07-26,15.8,17.6
+Seasonal Naive,2023-07-27,19.1,17.5
+Seasonal Naive,2023-07-28,18.6,18.1
+Seasonal Naive,2023-07-29,18.2,19.9
+Seasonal Naive,2023-07-30,17.0,20.8
+Seasonal Naive,2023-07-31,18.0,21.2
+Seasonal Naive,2023-08-01,17.6,20.8
+Seasonal Naive,2023-08-02,17.2,21.0
+Seasonal Naive,2023-08-03,16.8,21.9
+Seasonal Naive,2023-08-04,16.5,19.9
+Seasonal Naive,2023-08-05,15.1,17.8
+Seasonal Naive,2023-08-06,14.7,17.5
+Seasonal Naive,2023-08-07,15.5,19.7
+Seasonal Naive,2023-08-08,14.9,20.8
+Seasonal Naive,2023-08-09,17.5,20.7
+Seasonal Naive,2023-08-10,19.5,21.5
+Seasonal Naive,2023-08-11,20.0,23.1
+Seasonal Naive,2023-08-12,17.7,24.2
+Seasonal Naive,2023-08-13,18.0,25.1
+Seasonal Naive,2023-08-14,18.1,25.2
+Seasonal Naive,2023-08-15,17.9,23.0
+Seasonal Naive,2023-08-16,18.3,19.7
+Seasonal Naive,2023-08-17,18.5,19.9
+Seasonal Naive,2023-08-18,19.9,19.9
+Seasonal Naive,2023-08-19,19.9,20.0
+Seasonal Naive,2023-08-20,18.9,18.2
+Seasonal Naive,2023-08-21,18.3,18.4
+Seasonal Naive,2023-08-22,19.2,18.1
+Seasonal Naive,2023-08-23,19.3,21.0
+Seasonal Naive,2023-08-24,19.9,22.2
+Seasonal Naive,2023-08-25,16.7,18.1
+Seasonal Naive,2023-08-26,15.1,18.1
+Seasonal Naive,2023-08-27,15.2,17.8
+Seasonal Naive,2023-08-28,15.6,17.5
+Seasonal Naive,2023-08-29,15.6,17.2
+Seasonal Naive,2023-08-30,15.6,18.3
+Seasonal Naive,2023-08-31,14.1,17.9
+Seasonal Naive,2023-09-01,17.7,19.0
+Seasonal Naive,2023-09-02,18.6,18.9
+Seasonal Naive,2023-09-03,18.5,18.8
+Seasonal Naive,2023-09-04,20.0,19.6
+Seasonal Naive,2023-09-05,20.8,19.6
+Seasonal Naive,2023-09-06,21.9,18.0
+Seasonal Naive,2023-09-07,22.8,17.2
+Seasonal Naive,2023-09-08,23.4,15.7
+Seasonal Naive,2023-09-09,24.1,16.2
+Seasonal Naive,2023-09-10,23.1,16.4
+Seasonal Naive,2023-09-11,20.8,17.2
+Seasonal Naive,2023-09-12,18.8,19.7
+Seasonal Naive,2023-09-13,16.1,17.3
+Seasonal Naive,2023-09-14,17.0,17.0
+Seasonal Naive,2023-09-15,17.5,15.0
+Seasonal Naive,2023-09-16,18.7,12.2
+Seasonal Naive,2023-09-17,18.2,11.3
+Seasonal Naive,2023-09-18,16.8,12.5
+Seasonal Naive,2023-09-19,16.8,13.4
+Seasonal Naive,2023-09-20,17.8,14.2
+Seasonal Naive,2023-09-21,13.9,14.9
+Seasonal Naive,2023-09-22,12.4,14.8
+Seasonal Naive,2023-09-23,12.7,15.0
+Seasonal Naive,2023-09-24,17.0,13.1
+Seasonal Naive,2023-09-25,17.9,12.3
+Seasonal Naive,2023-09-26,17.2,12.5
+Seasonal Naive,2023-09-27,17.4,10.9
+Seasonal Naive,2023-09-28,16.7,9.9
+Seasonal Naive,2023-09-29,16.8,10.4
+Seasonal Naive,2023-09-30,14.7,11.7
+Seasonal Naive,2023-10-01,18.1,14.9
+Seasonal Naive,2023-10-02,17.7,13.8
+Seasonal Naive,2023-10-03,14.6,12.4
+Seasonal Naive,2023-10-04,13.8,15.5
+Seasonal Naive,2023-10-05,14.7,15.5
+Seasonal Naive,2023-10-06,16.5,12.9
+Seasonal Naive,2023-10-07,17.6,14.4
+Seasonal Naive,2023-10-08,16.7,10.9
+Seasonal Naive,2023-10-09,16.7,11.5
+Seasonal Naive,2023-10-10,16.5,11.9
+Seasonal Naive,2023-10-11,17.2,9.3
+Seasonal Naive,2023-10-12,15.0,11.9
+Seasonal Naive,2023-10-13,16.8,13.3
+Seasonal Naive,2023-10-14,9.6,11.9
+Seasonal Naive,2023-10-15,6.8,12.4
+Seasonal Naive,2023-10-16,7.7,13.9
+Seasonal Naive,2023-10-17,11.7,15.0
+Seasonal Naive,2023-10-18,13.0,11.4
+Seasonal Naive,2023-10-19,15.7,14.1
+Seasonal Naive,2023-10-20,14.1,13.7
+Seasonal Naive,2023-10-21,12.7,14.9
+Seasonal Naive,2023-10-22,9.9,14.7
+Seasonal Naive,2023-10-23,10.9,15.3
+Seasonal Naive,2023-10-24,10.3,13.5
+Seasonal Naive,2023-10-25,10.2,13.7
+Seasonal Naive,2023-10-26,11.1,15.7
+Seasonal Naive,2023-10-27,10.0,16.4
+Seasonal Naive,2023-10-28,11.8,15.2
+Seasonal Naive,2023-10-29,10.7,16.5
+Seasonal Naive,2023-10-30,10.7,14.2
+Seasonal Naive,2023-10-31,10.0,14.2
+Seasonal Naive,2023-11-01,12.0,12.4
+Seasonal Naive,2023-11-02,10.3,12.1
+Seasonal Naive,2023-11-03,9.4,10.2
+Seasonal Naive,2023-11-04,8.6,8.4
+Seasonal Naive,2023-11-05,8.9,10.0
+Seasonal Naive,2023-11-06,8.8,12.6
+Seasonal Naive,2023-11-07,7.8,13.0
+Seasonal Naive,2023-11-08,9.4,12.9
+Seasonal Naive,2023-11-09,8.0,11.3
+Seasonal Naive,2023-11-10,6.5,13.0
+Seasonal Naive,2023-11-11,5.3,13.4
+Seasonal Naive,2023-11-12,7.0,11.7
+Seasonal Naive,2023-11-13,12.2,10.6
+Seasonal Naive,2023-11-14,10.3,10.9
+Seasonal Naive,2023-11-15,8.5,11.0
+Seasonal Naive,2023-11-16,5.7,9.8
+Seasonal Naive,2023-11-17,6.2,9.5
+Seasonal Naive,2023-11-18,12.3,8.3
+Seasonal Naive,2023-11-19,11.9,6.6
+Seasonal Naive,2023-11-20,9.9,7.2
+Seasonal Naive,2023-11-21,9.2,5.9
+Seasonal Naive,2023-11-22,6.9,5.6
+Seasonal Naive,2023-11-23,10.6,8.4
+Seasonal Naive,2023-11-24,6.5,9.0
+Seasonal Naive,2023-11-25,1.5,8.2
+Seasonal Naive,2023-11-26,3.8,9.9
+Seasonal Naive,2023-11-27,7.7,11.2
+Seasonal Naive,2023-11-28,3.6,7.2
+Seasonal Naive,2023-11-29,1.2,6.7
+Seasonal Naive,2023-11-30,0.1,6.4
+Seasonal Naive,2023-12-01,-0.1,4.8
+Seasonal Naive,2023-12-02,-2.4,5.0
+Seasonal Naive,2023-12-03,4.6,5.9
+Seasonal Naive,2023-12-04,6.3,5.0
+Seasonal Naive,2023-12-05,5.2,6.4
+Seasonal Naive,2023-12-06,2.5,4.5
+Seasonal Naive,2023-12-07,6.5,0.8
+Seasonal Naive,2023-12-08,7.9,-2.0
+Seasonal Naive,2023-12-09,9.6,-2.4
+Seasonal Naive,2023-12-10,9.3,-2.0
+Seasonal Naive,2023-12-11,8.3,-2.4
+Seasonal Naive,2023-12-12,9.2,-0.1
+Seasonal Naive,2023-12-13,7.0,-1.7
+Seasonal Naive,2023-12-14,4.5,-1.4
+Seasonal Naive,2023-12-15,5.0,-2.9
+Seasonal Naive,2023-12-16,8.8,-2.9
+Seasonal Naive,2023-12-17,8.9,-0.7
+Seasonal Naive,2023-12-18,10.0,2.1
+Seasonal Naive,2023-12-19,9.8,11.8
+Seasonal Naive,2023-12-20,7.9,9.0
+Seasonal Naive,2023-12-21,11.0,6.9
+Seasonal Naive,2023-12-22,9.9,8.3
+Seasonal Naive,2023-12-23,9.5,9.3
+Seasonal Naive,2023-12-24,12.4,8.5
+Seasonal Naive,2023-12-25,12.2,9.8
+Seasonal Naive,2023-12-26,7.0,5.9
+Seasonal Naive,2023-12-27,10.1,6.2
+Seasonal Naive,2023-12-28,10.6,10.5
+Seasonal Naive,2023-12-29,8.5,7.7
+Seasonal Naive,2023-12-30,9.1,9.6
+Seasonal Naive,2023-12-31,8.2,12.2
+Seasonal Naive,2024-01-01,7.9,10.2
+Seasonal Naive,2024-01-02,10.9,5.5
+Seasonal Naive,2024-01-03,8.3,8.3
+Seasonal Naive,2024-01-04,6.8,11.8
+Seasonal Naive,2024-01-05,5.7,10.5
+Seasonal Naive,2024-01-06,4.7,9.6
+Seasonal Naive,2024-01-07,3.1,10.1
+Seasonal Naive,2024-01-08,1.9,7.2
+Seasonal Naive,2024-01-09,1.6,5.7
+Seasonal Naive,2024-01-10,1.9,8.6
+Seasonal Naive,2024-01-11,2.6,8.6
+Seasonal Naive,2024-01-12,5.1,10.3
+Seasonal Naive,2024-01-13,3.2,7.4
+Seasonal Naive,2024-01-14,3.6,8.9
+Seasonal Naive,2024-01-15,-0.8,4.6
+Seasonal Naive,2024-01-16,-1.5,2.2
+Seasonal Naive,2024-01-17,0.1,-2.2
+Seasonal Naive,2024-01-18,-2.3,-0.4
+Seasonal Naive,2024-01-19,-0.7,-0.4
+Seasonal Naive,2024-01-20,2.6,1.7
+Seasonal Naive,2024-01-21,9.2,1.1
+Seasonal Naive,2024-01-22,9.3,-1.9
+Seasonal Naive,2024-01-23,8.9,-1.0
+Seasonal Naive,2024-01-24,9.4,1.6
+Seasonal Naive,2024-01-25,9.2,0.9
+Seasonal Naive,2024-01-26,7.6,4.6
+Seasonal Naive,2024-01-27,3.8,3.8
+Seasonal Naive,2024-01-28,5.9,2.3
+Seasonal Naive,2024-01-29,10.8,4.4
+Seasonal Naive,2024-01-30,8.3,5.9
+Seasonal Naive,2024-01-31,7.6,6.3
+Seasonal Naive,2024-02-01,5.9,6.4
+Seasonal Naive,2024-02-02,9.4,7.7
+Seasonal Naive,2024-02-03,11.3,9.3
+Seasonal Naive,2024-02-04,11.4,7.5
+Seasonal Naive,2024-02-05,9.6,4.6
+Seasonal Naive,2024-02-06,11.7,2.3
+Seasonal Naive,2024-02-07,5.8,1.2
+Seasonal Naive,2024-02-08,7.4,0.4
+Seasonal Naive,2024-02-09,10.5,2.3
+Seasonal Naive,2024-02-10,9.2,2.6
+Seasonal Naive,2024-02-11,7.1,7.9
+Seasonal Naive,2024-02-12,4.8,7.2
+Seasonal Naive,2024-02-13,8.0,5.6
+Seasonal Naive,2024-02-14,12.1,5.1
+Seasonal Naive,2024-02-15,12.9,6.7
+Seasonal Naive,2024-02-16,10.4,9.7
+Seasonal Naive,2024-02-17,10.0,11.7
+Seasonal Naive,2024-02-18,11.3,10.9
+Seasonal Naive,2024-02-19,9.0,8.6
+Seasonal Naive,2024-02-20,8.6,9.3
+Seasonal Naive,2024-02-21,10.0,8.0
+Seasonal Naive,2024-02-22,7.9,5.9
+Seasonal Naive,2024-02-23,4.7,5.8
+Seasonal Naive,2024-02-24,2.9,4.0
+Seasonal Naive,2024-02-25,4.6,4.2
+Seasonal Naive,2024-02-26,6.1,4.0
+Seasonal Naive,2024-02-27,4.8,3.9
+Seasonal Naive,2024-02-28,8.5,4.5
+Seasonal Naive,2024-02-29,9.1,5.2
+Seasonal Naive,2024-03-01,5.1,4.0
+Seasonal Naive,2024-03-02,5.0,3.9
+Seasonal Naive,2024-03-03,3.7,5.0
+Seasonal Naive,2024-03-04,5.3,3.1
+Seasonal Naive,2024-03-05,7.0,3.8
+Seasonal Naive,2024-03-06,5.5,2.7
+Seasonal Naive,2024-03-07,6.7,1.4
+Seasonal Naive,2024-03-08,6.7,6.4
+Seasonal Naive,2024-03-09,8.9,3.9
+Seasonal Naive,2024-03-10,8.0,2.7
+Seasonal Naive,2024-03-11,8.0,10.1
+Seasonal Naive,2024-03-12,10.1,11.6
+Seasonal Naive,2024-03-13,11.4,6.2
+Seasonal Naive,2024-03-14,11.6,4.6
+Seasonal Naive,2024-03-15,11.7,10.4
+Seasonal Naive,2024-03-16,9.2,10.6
+Seasonal Naive,2024-03-17,11.4,10.0
+Seasonal Naive,2024-03-18,10.7,8.2
+Seasonal Naive,2024-03-19,11.1,9.8
+Seasonal Naive,2024-03-20,12.0,10.8
+Seasonal Naive,2024-03-21,10.6,11.3
+Seasonal Naive,2024-03-22,9.5,10.7
+Seasonal Naive,2024-03-23,6.3,9.7
+Seasonal Naive,2024-03-24,7.8,10.0
+Seasonal Naive,2024-03-25,7.8,7.3
+Seasonal Naive,2024-03-26,9.2,5.3
+Seasonal Naive,2024-03-27,7.3,7.2
+Seasonal Naive,2024-03-28,8.0,11.5
+Seasonal Naive,2024-03-29,9.3,12.0
+Seasonal Naive,2024-03-30,8.7,10.8
+Seasonal Naive,2024-03-31,8.6,9.6
+Seasonal Naive,2024-04-01,9.6,7.7
+Seasonal Naive,2024-04-02,10.3,5.4
+Seasonal Naive,2024-04-03,11.4,5.7
+Seasonal Naive,2024-04-04,12.1,6.8
+Seasonal Naive,2024-04-05,13.7,9.3
+Seasonal Naive,2024-04-06,16.0,8.0
+Seasonal Naive,2024-04-07,12.6,7.9
+Seasonal Naive,2024-04-08,12.1,9.6
+Seasonal Naive,2024-04-09,9.3,10.8
+Seasonal Naive,2024-04-10,9.5,8.8
+Seasonal Naive,2024-04-11,14.5,7.5
+Seasonal Naive,2024-04-12,14.0,8.2
+Seasonal Naive,2024-04-13,14.1,7.3
+Seasonal Naive,2024-04-14,10.5,9.6
+Seasonal Naive,2024-04-15,8.5,10.0
+Seasonal Naive,2024-04-16,8.8,10.5
+Seasonal Naive,2024-04-17,7.3,8.8
+Seasonal Naive,2024-04-18,8.4,10.1
+Seasonal Naive,2024-04-19,10.0,8.8
+Seasonal Naive,2024-04-20,6.9,7.2
+Seasonal Naive,2024-04-21,7.3,8.2
+Seasonal Naive,2024-04-22,6.2,10.2
+Seasonal Naive,2024-04-23,7.6,8.0
+Seasonal Naive,2024-04-24,6.7,6.5
+Seasonal Naive,2024-04-25,7.2,7.9
+Seasonal Naive,2024-04-26,7.3,9.4
+Seasonal Naive,2024-04-27,9.0,13.1
+Seasonal Naive,2024-04-28,8.2,10.9
+Seasonal Naive,2024-04-29,10.4,11.4
+Seasonal Naive,2024-04-30,12.5,12.0
+Seasonal Naive,2024-05-01,14.0,10.3
+Seasonal Naive,2024-05-02,13.8,9.4
+Seasonal Naive,2024-05-03,10.6,13.1
+Seasonal Naive,2024-05-04,11.4,13.6
+Seasonal Naive,2024-05-05,11.5,12.6
+Seasonal Naive,2024-05-06,11.7,14.9
+Seasonal Naive,2024-05-07,13.6,12.6
+Seasonal Naive,2024-05-08,13.2,13.8
+Seasonal Naive,2024-05-09,15.3,12.7
+Seasonal Naive,2024-05-10,15.4,12.3
+Seasonal Naive,2024-05-11,15.2,11.1
+Seasonal Naive,2024-05-12,17.6,11.6
+Seasonal Naive,2024-05-13,15.2,12.7
+Seasonal Naive,2024-05-14,14.7,11.8
+Seasonal Naive,2024-05-15,14.9,11.2
+Seasonal Naive,2024-05-16,13.8,12.0
+Seasonal Naive,2024-05-17,15.2,12.9
+Seasonal Naive,2024-05-18,15.2,12.0
+Seasonal Naive,2024-05-19,15.2,12.9
+Seasonal Naive,2024-05-20,14.4,13.0
+Seasonal Naive,2024-05-21,13.2,14.1
+Seasonal Naive,2024-05-22,13.6,12.9
+Seasonal Naive,2024-05-23,14.0,14.4
+Seasonal Naive,2024-05-24,13.0,13.4
+Seasonal Naive,2024-05-25,14.7,12.5
+Seasonal Naive,2024-05-26,14.9,12.9
+Seasonal Naive,2024-05-27,12.9,14.1
+Seasonal Naive,2024-05-28,14.2,12.4
+Seasonal Naive,2024-05-29,15.4,12.8
+Seasonal Naive,2024-05-30,13.8,13.9
+Seasonal Naive,2024-05-31,13.2,13.4
+Seasonal Naive,2024-06-01,13.2,13.1
+Seasonal Naive,2024-06-02,15.4,14.7
+Seasonal Naive,2024-06-03,16.1,14.9
+Seasonal Naive,2024-06-04,15.6,13.1
+Seasonal Naive,2024-06-05,12.1,13.1
+Seasonal Naive,2024-06-06,13.0,14.3
+Seasonal Naive,2024-06-07,13.8,14.9
+Seasonal Naive,2024-06-08,13.8,17.7
+Seasonal Naive,2024-06-09,12.7,21.4
+Seasonal Naive,2024-06-10,11.7,22.4
+Seasonal Naive,2024-06-11,11.1,21.3
+Seasonal Naive,2024-06-12,12.1,19.9
+Seasonal Naive,2024-06-13,12.4,19.0
+Seasonal Naive,2024-06-14,14.8,19.2
+Seasonal Naive,2024-06-15,13.4,19.2
+Seasonal Naive,2024-06-16,15.0,18.6
+Seasonal Naive,2024-06-17,15.9,19.0
+Seasonal Naive,2024-06-18,16.4,18.6
+Seasonal Naive,2024-06-19,15.0,19.0
+Seasonal Naive,2024-06-20,15.4,19.3
+Seasonal Naive,2024-06-21,17.0,20.2
+Seasonal Naive,2024-06-22,17.4,20.5
+Seasonal Naive,2024-06-23,17.9,21.3
+Seasonal Naive,2024-06-24,20.4,22.4
+Seasonal Naive,2024-06-25,20.8,18.4
+Seasonal Naive,2024-06-26,21.7,18.6
+Seasonal Naive,2024-06-27,19.4,20.3
+Seasonal Naive,2024-06-28,16.8,18.5
+Seasonal Naive,2024-06-29,17.6,16.4
+Seasonal Naive,2024-06-30,17.0,19.0
+Seasonal Naive,2024-07-01,16.6,16.4
+Seasonal Naive,2024-07-02,15.2,15.7
+Seasonal Naive,2024-07-03,15.5,15.0
+Seasonal Naive,2024-07-04,15.9,15.4
+Seasonal Naive,2024-07-05,16.3,16.2
+Seasonal Naive,2024-07-06,14.5,20.5
+Seasonal Naive,2024-07-07,13.6,21.4
+Seasonal Naive,2024-07-08,14.7,18.6
+Seasonal Naive,2024-07-09,17.1,18.7
+Seasonal Naive,2024-07-10,17.6,19.2
+Seasonal Naive,2024-07-11,16.9,17.5
+Seasonal Naive,2024-07-12,14.9,17.5
+Seasonal Naive,2024-07-13,14.6,16.8
+Seasonal Naive,2024-07-14,16.0,17.0
+Seasonal Naive,2024-07-15,16.5,16.9
+Seasonal Naive,2024-07-16,17.4,16.8
+Seasonal Naive,2024-07-17,17.5,17.1
+Seasonal Naive,2024-07-18,19.4,17.9
+Seasonal Naive,2024-07-19,22.3,17.3
+Seasonal Naive,2024-07-20,19.9,16.4
+Seasonal Naive,2024-07-21,19.0,15.4
+Seasonal Naive,2024-07-22,18.4,18.8
+Seasonal Naive,2024-07-23,19.2,15.6
+Seasonal Naive,2024-07-24,18.7,15.6
+Seasonal Naive,2024-07-25,17.9,15.8
+Seasonal Naive,2024-07-26,17.8,19.1
+Seasonal Naive,2024-07-27,17.4,18.6
+Seasonal Naive,2024-07-28,18.4,18.2
+Seasonal Naive,2024-07-29,20.5,17.0
+Seasonal Naive,2024-07-30,22.3,18.0
+Seasonal Naive,2024-07-31,21.4,17.6
+Seasonal Naive,2024-08-01,21.5,17.2
+Seasonal Naive,2024-08-02,21.2,16.8
+Seasonal Naive,2024-08-03,20.0,16.5
+Seasonal Naive,2024-08-04,17.3,15.1
+Seasonal Naive,2024-08-05,19.2,14.7
+Seasonal Naive,2024-08-06,18.8,15.5
+Seasonal Naive,2024-08-07,17.1,14.9
+Seasonal Naive,2024-08-08,17.8,17.5
+Seasonal Naive,2024-08-09,20.3,19.5
+Seasonal Naive,2024-08-10,19.1,20.0
+Seasonal Naive,2024-08-11,21.0,17.7
+Seasonal Naive,2024-08-12,24.3,18.0
+Seasonal Naive,2024-08-13,19.6,18.1
+Seasonal Naive,2024-08-14,19.9,17.9
+Seasonal Naive,2024-08-15,18.8,18.3
+Seasonal Naive,2024-08-16,19.3,18.5
+Seasonal Naive,2024-08-17,17.2,19.9
+Seasonal Naive,2024-08-18,18.2,19.9
+Seasonal Naive,2024-08-19,17.0,18.9
+Seasonal Naive,2024-08-20,18.9,18.3
+Seasonal Naive,2024-08-21,16.2,19.2
+Seasonal Naive,2024-08-22,17.7,19.3
+Seasonal Naive,2024-08-23,18.7,19.9
+Seasonal Naive,2024-08-24,15.5,16.7
+Seasonal Naive,2024-08-25,15.1,15.1
+Seasonal Naive,2024-08-26,17.6,15.2
+Seasonal Naive,2024-08-27,18.5,15.6
+Seasonal Naive,2024-08-28,20.1,15.6
+Seasonal Naive,2024-08-29,17.0,15.6
+Seasonal Naive,2024-08-30,16.3,14.1
+Seasonal Naive,2024-08-31,17.2,17.7
+Seasonal Naive,2024-09-01,20.7,18.6
+Seasonal Naive,2024-09-02,19.5,18.5
+Seasonal Naive,2024-09-03,18.2,20.0
+Seasonal Naive,2024-09-04,16.2,20.8
+Seasonal Naive,2024-09-05,17.4,21.9
+Seasonal Naive,2024-09-06,18.0,22.8
+Seasonal Naive,2024-09-07,16.6,23.4
+Seasonal Naive,2024-09-08,16.1,24.1
+Seasonal Naive,2024-09-09,15.1,23.1
+Seasonal Naive,2024-09-10,14.2,20.8
+Seasonal Naive,2024-09-11,11.1,18.8
+Seasonal Naive,2024-09-12,9.7,16.1
+Seasonal Naive,2024-09-13,10.7,17.0
+Seasonal Naive,2024-09-14,11.8,17.5
+Seasonal Naive,2024-09-15,13.6,18.7
+Seasonal Naive,2024-09-16,15.0,18.2
+Seasonal Naive,2024-09-17,14.9,16.8
+Seasonal Naive,2024-09-18,17.5,16.8
+Seasonal Naive,2024-09-19,18.3,17.8
+Seasonal Naive,2024-09-20,17.5,13.9
+Seasonal Naive,2024-09-21,18.3,12.4
+Seasonal Naive,2024-09-22,17.3,12.7
+Seasonal Naive,2024-09-23,15.7,17.0
+Seasonal Naive,2024-09-24,14.5,17.9
+Seasonal Naive,2024-09-25,13.7,17.2
+Seasonal Naive,2024-09-26,13.7,17.4
+Seasonal Naive,2024-09-27,10.5,16.7
+Seasonal Naive,2024-09-28,9.3,16.8
+Seasonal Naive,2024-09-29,11.0,14.7
+Seasonal Naive,2024-09-30,13.9,18.1
+Seasonal Naive,2024-10-01,12.5,17.7
+Seasonal Naive,2024-10-02,13.7,14.6
+Seasonal Naive,2024-10-03,11.3,13.8
+Seasonal Naive,2024-10-04,10.2,14.7
+Seasonal Naive,2024-10-05,11.8,16.5
+Seasonal Naive,2024-10-06,13.8,17.6
+Seasonal Naive,2024-10-07,14.1,16.7
+Seasonal Naive,2024-10-08,14.1,16.7
+Seasonal Naive,2024-10-09,13.8,16.5
+Seasonal Naive,2024-10-10,9.2,17.2
+Seasonal Naive,2024-10-11,7.2,15.0
+Seasonal Naive,2024-10-12,10.6,16.8
+Seasonal Naive,2024-10-13,7.9,9.6
+Seasonal Naive,2024-10-14,10.3,6.8
+Seasonal Naive,2024-10-15,13.3,7.7
+Seasonal Naive,2024-10-16,17.3,11.7
+Seasonal Naive,2024-10-17,14.5,13.0
+Seasonal Naive,2024-10-18,11.5,15.7
+Seasonal Naive,2024-10-19,13.6,14.1
+Seasonal Naive,2024-10-20,14.0,12.7
+Seasonal Naive,2024-10-21,12.3,9.9
+Seasonal Naive,2024-10-22,11.2,10.9
+Seasonal Naive,2024-10-23,11.5,10.3
+Seasonal Naive,2024-10-24,12.6,10.2
+Seasonal Naive,2024-10-25,13.8,11.1
+Seasonal Naive,2024-10-26,11.6,10.0
+Seasonal Naive,2024-10-27,10.2,11.8
+Seasonal Naive,2024-10-28,13.6,10.7
+Seasonal Naive,2024-10-29,13.9,10.7
+Seasonal Naive,2024-10-30,10.5,10.0
+Seasonal Naive,2024-10-31,9.8,12.0
+Seasonal Naive,2024-11-01,10.1,10.3
+Seasonal Naive,2024-11-02,12.2,9.4
+Seasonal Naive,2024-11-03,11.9,8.6
+Seasonal Naive,2024-11-04,10.9,8.9
+Seasonal Naive,2024-11-05,10.8,8.8
+Seasonal Naive,2024-11-06,10.8,7.8
+Seasonal Naive,2024-11-07,10.9,9.4
+Seasonal Naive,2024-11-08,8.7,8.0
+Seasonal Naive,2024-11-09,7.8,6.5
+Seasonal Naive,2024-11-10,8.6,5.3
+Seasonal Naive,2024-11-11,8.8,7.0
+Seasonal Naive,2024-11-12,8.9,12.2
+Seasonal Naive,2024-11-13,8.6,10.3
+Seasonal Naive,2024-11-14,9.5,8.5
+Seasonal Naive,2024-11-15,8.1,5.7
+Seasonal Naive,2024-11-16,7.5,6.2
+Seasonal Naive,2024-11-17,8.2,12.3
+Seasonal Naive,2024-11-18,7.1,11.9
+Seasonal Naive,2024-11-19,4.2,9.9
+Seasonal Naive,2024-11-20,1.4,9.2
+Seasonal Naive,2024-11-21,0.5,6.9
+Seasonal Naive,2024-11-22,3.0,10.6
+Seasonal Naive,2024-11-23,8.7,6.5
+Seasonal Naive,2024-11-24,15.9,1.5
+Seasonal Naive,2024-11-25,10.0,3.8
+Seasonal Naive,2024-11-26,6.9,7.7
+Seasonal Naive,2024-11-27,5.9,3.6
+Seasonal Naive,2024-11-28,2.4,1.2
+Seasonal Naive,2024-11-29,6.3,0.1
+Seasonal Naive,2024-11-30,11.5,-0.1
+Seasonal Naive,2024-12-01,11.7,-2.4
+Seasonal Naive,2024-12-02,8.9,4.6
+Seasonal Naive,2024-12-03,5.6,6.3
+Seasonal Naive,2024-12-04,6.2,5.2
+Seasonal Naive,2024-12-05,11.8,2.5
+Seasonal Naive,2024-12-06,8.1,6.5
+Seasonal Naive,2024-12-07,8.0,7.9
+Seasonal Naive,2024-12-08,7.1,9.6
+Seasonal Naive,2024-12-09,7.3,9.3
+Seasonal Naive,2024-12-10,6.7,8.3
+Seasonal Naive,2024-12-11,6.2,9.2
+Seasonal Naive,2024-12-12,6.4,7.0
+Seasonal Naive,2024-12-13,5.1,4.5
+Seasonal Naive,2024-12-14,5.4,5.0
+Seasonal Naive,2024-12-15,9.1,8.8
+Seasonal Naive,2024-12-16,10.1,8.9
+Seasonal Naive,2024-12-17,8.5,10.0
+Seasonal Naive,2024-12-18,12.7,9.8
+Seasonal Naive,2024-12-19,6.5,7.9
+Seasonal Naive,2024-12-20,5.5,11.0
+Seasonal Naive,2024-12-21,8.2,9.9
+Seasonal Naive,2024-12-22,5.6,9.5
+Seasonal Naive,2024-12-23,5.2,12.4
+Seasonal Naive,2024-12-24,9.4,12.2
+Seasonal Naive,2024-12-25,9.3,7.0
+Seasonal Naive,2024-12-26,7.4,10.1
+Seasonal Naive,2024-12-27,6.5,10.6
+Seasonal Naive,2024-12-28,5.4,8.5
+Seasonal Naive,2024-12-29,5.8,9.1
+Seasonal Naive,2024-12-30,7.4,8.2
+Seasonal Naive,2024-12-31,9.5,7.9
+Seasonal Naive,2025-01-01,8.8,10.9
+Seasonal Naive,2025-01-02,1.9,8.3
+Seasonal Naive,2025-01-03,0.3,6.8
+Seasonal Naive,2025-01-04,0.8,5.7
+Seasonal Naive,2025-01-05,8.1,4.7
+Seasonal Naive,2025-01-06,6.9,3.1
+Seasonal Naive,2025-01-07,2.4,1.9
+Seasonal Naive,2025-01-08,0.6,1.6
+Seasonal Naive,2025-01-09,0.9,1.9
+Seasonal Naive,2025-01-10,-0.8,2.6
+Seasonal Naive,2025-01-11,-2.3,5.1
+Seasonal Naive,2025-01-12,-0.5,3.2
+Seasonal Naive,2025-01-13,3.3,3.6
+Seasonal Naive,2025-01-14,5.4,-0.8
+Seasonal Naive,2025-01-15,8.6,-1.5
+Seasonal Naive,2025-01-16,7.4,0.1
+Seasonal Naive,2025-01-17,5.2,-2.3
+Seasonal Naive,2025-01-18,2.5,-0.7
+Seasonal Naive,2025-01-19,2.5,2.6
+Seasonal Naive,2025-01-20,3.6,9.2
+Seasonal Naive,2025-01-21,2.3,9.3
+Seasonal Naive,2025-01-22,3.3,8.9
+Seasonal Naive,2025-01-23,4.7,9.4
+Seasonal Naive,2025-01-24,9.0,9.2
+Seasonal Naive,2025-01-25,5.2,7.6
+Seasonal Naive,2025-01-26,5.0,3.8
+Seasonal Naive,2025-01-27,7.6,5.9
+Seasonal Naive,2025-01-28,8.3,10.8
+Seasonal Naive,2025-01-29,6.0,8.3
+Seasonal Naive,2025-01-30,4.5,7.6
+Seasonal Naive,2025-01-31,5.3,5.9
+Seasonal Naive,2025-02-01,5.0,9.4
+Seasonal Naive,2025-02-02,3.3,11.3
+Seasonal Naive,2025-02-03,4.3,11.4
+Seasonal Naive,2025-02-04,8.2,9.6
+Seasonal Naive,2025-02-05,5.7,11.7
+Seasonal Naive,2025-02-06,3.8,5.8
+Seasonal Naive,2025-02-07,3.5,7.4
+Seasonal Naive,2025-02-08,4.7,10.5
+Seasonal Naive,2025-02-09,3.4,9.2
+Seasonal Naive,2025-02-10,3.5,7.1
+Seasonal Naive,2025-02-11,3.8,4.8
+Seasonal Naive,2025-02-12,4.3,8.0
+Seasonal Naive,2025-02-13,3.4,12.1
+Seasonal Naive,2025-02-14,2.4,12.9
+Seasonal Naive,2025-02-15,3.2,10.4
+Seasonal Naive,2025-02-16,2.7,10.0
+Seasonal Naive,2025-02-17,1.7,11.3
+Seasonal Naive,2025-02-18,2.5,9.0
+Seasonal Naive,2025-02-19,4.8,8.6
+Seasonal Naive,2025-02-20,11.2,10.0
+Seasonal Naive,2025-02-21,12.7,7.9
+Seasonal Naive,2025-02-22,10.2,4.7
+Seasonal Naive,2025-02-23,9.1,2.9
+Seasonal Naive,2025-02-24,10.3,4.6
+Seasonal Naive,2025-02-25,8.0,6.1
+Seasonal Naive,2025-02-26,5.4,4.8
+Seasonal Naive,2025-02-27,5.6,8.5
+Seasonal Naive,2025-02-28,4.7,9.1
+Seasonal Naive,2025-03-01,4.0,5.1
+Seasonal Naive,2025-03-02,3.7,5.0
+Seasonal Naive,2025-03-03,4.3,3.7
+Seasonal Naive,2025-03-04,5.3,5.3
+Seasonal Naive,2025-03-05,6.5,7.0
+Seasonal Naive,2025-03-06,9.6,5.5
+Seasonal Naive,2025-03-07,12.2,6.7
+Seasonal Naive,2025-03-08,11.1,6.7
+Seasonal Naive,2025-03-09,10.9,8.9
+Seasonal Naive,2025-03-10,9.1,8.0
+Seasonal Naive,2025-03-11,6.3,8.0
+Seasonal Naive,2025-03-12,4.3,10.1
+Seasonal Naive,2025-03-13,3.7,11.4
+Seasonal Naive,2025-03-14,3.7,11.6
+Seasonal Naive,2025-03-15,3.9,11.7
+Seasonal Naive,2025-03-16,4.0,9.2
+Seasonal Naive,2025-03-17,5.8,11.4
+Seasonal Naive,2025-03-18,5.7,10.7
+Seasonal Naive,2025-03-19,8.7,11.1
+Seasonal Naive,2025-03-20,12.5,12.0
+Seasonal Naive,2025-03-21,13.1,10.6
+Seasonal Naive,2025-03-22,12.8,9.5
+Seasonal Naive,2025-03-23,10.8,6.3
+Seasonal Naive,2025-03-24,9.3,7.8
+Seasonal Naive,2025-03-25,10.2,7.8
+Seasonal Naive,2025-03-26,11.9,9.2
+Seasonal Naive,2025-03-27,10.0,7.3
+Seasonal Naive,2025-03-28,10.1,8.0
+Seasonal Naive,2025-03-29,8.8,9.3
+Seasonal Naive,2025-03-30,12.1,8.7
+Seasonal Naive,2025-03-31,10.5,8.6
+Seasonal Naive,2025-04-01,9.2,9.6
+Seasonal Naive,2025-04-02,11.2,10.3
+Seasonal Naive,2025-04-03,13.3,11.4
+Seasonal Naive,2025-04-04,14.8,12.1
+Seasonal Naive,2025-04-05,11.2,13.7
+Seasonal Naive,2025-04-06,9.8,16.0
+Seasonal Naive,2025-04-07,9.3,12.6
+Seasonal Naive,2025-04-08,9.9,12.1
+Seasonal Naive,2025-04-09,8.9,9.3
+Seasonal Naive,2025-04-10,10.8,9.5
+Seasonal Naive,2025-04-11,14.5,14.5
+Seasonal Naive,2025-04-12,15.4,14.0
+Seasonal Naive,2025-04-13,13.5,14.1
+Seasonal Naive,2025-04-14,11.4,10.5
+Seasonal Naive,2025-04-15,12.6,8.5
+Seasonal Naive,2025-04-16,11.0,8.8
+Seasonal Naive,2025-04-17,11.8,7.3
+Seasonal Naive,2025-04-18,13.1,8.4
+Seasonal Naive,2025-04-19,12.3,10.0
+Seasonal Naive,2025-04-20,10.2,6.9
+Seasonal Naive,2025-04-21,12.2,7.3
+Seasonal Naive,2025-04-22,11.9,6.2
+Seasonal Naive,2025-04-23,10.0,7.6
+Seasonal Naive,2025-04-24,11.0,6.7
+Seasonal Naive,2025-04-25,10.6,7.2
+Seasonal Naive,2025-04-26,12.5,7.3
+Seasonal Naive,2025-04-27,15.0,9.0
+Seasonal Naive,2025-04-28,17.2,8.2
+Seasonal Naive,2025-04-29,16.8,10.4
+Seasonal Naive,2025-04-30,17.9,12.5
+Seasonal Naive,2025-05-01,20.9,14.0
+Seasonal Naive,2025-05-02,19.5,13.8
+Seasonal Naive,2025-05-03,14.6,10.6
+Seasonal Naive,2025-05-04,10.2,11.4
+Seasonal Naive,2025-05-05,9.4,11.5
+Seasonal Naive,2025-05-06,10.1,11.7
+Seasonal Naive,2025-05-07,11.2,13.6
+Seasonal Naive,2025-05-08,11.9,13.2
+Seasonal Naive,2025-05-09,12.9,15.3
+Seasonal Naive,2025-05-10,15.9,15.4
+Seasonal Naive,2025-05-11,18.0,15.2
+Seasonal Naive,2025-05-12,18.0,17.6
+Seasonal Naive,2025-05-13,17.7,15.2
+Seasonal Naive,2025-05-14,15.7,14.7
+Seasonal Naive,2025-05-15,12.2,14.9
+Seasonal Naive,2025-05-16,13.2,13.8
+Seasonal Naive,2025-05-17,14.2,15.2
+Seasonal Naive,2025-05-18,13.4,15.2
+Seasonal Naive,2025-05-19,14.7,15.2
+Seasonal Naive,2025-05-20,16.2,14.4
+Seasonal Naive,2025-05-21,14.8,13.2
+Seasonal Naive,2025-05-22,11.8,13.6
+Seasonal Naive,2025-05-23,12.9,14.0
+Seasonal Naive,2025-05-24,16.6,13.0
+Seasonal Naive,2025-05-25,16.5,14.7
+Seasonal Naive,2025-05-26,14.7,14.9
+Seasonal Naive,2025-05-27,15.5,12.9
+Seasonal Naive,2025-05-28,17.0,14.2
+Seasonal Naive,2025-05-29,18.2,15.4
+Seasonal Naive,2025-05-30,19.1,13.8
+Seasonal Naive,2025-05-31,20.9,13.2
+Seasonal Naive,2025-06-01,17.4,13.2
+Seasonal Naive,2025-06-02,16.7,15.4
+Seasonal Naive,2025-06-03,14.4,16.1
+Seasonal Naive,2025-06-04,14.5,15.6
+Seasonal Naive,2025-06-05,14.0,12.1
+Seasonal Naive,2025-06-06,14.9,13.0
+Seasonal Naive,2025-06-07,13.3,13.8
+Seasonal Naive,2025-06-08,13.5,13.8
+Seasonal Naive,2025-06-09,15.3,12.7
+Seasonal Naive,2025-06-10,17.6,11.7
+Seasonal Naive,2025-06-11,17.5,11.1
+Seasonal Naive,2025-06-12,19.7,12.1
+Seasonal Naive,2025-06-13,22.9,12.4
+Seasonal Naive,2025-06-14,20.0,14.8
+Seasonal Naive,2025-06-15,18.3,13.4
+Seasonal Naive,2025-06-16,20.9,15.0
+Seasonal Naive,2025-06-17,21.4,15.9
+Seasonal Naive,2025-06-18,22.9,16.4
+Seasonal Naive,2025-06-19,25.3,15.0
+Seasonal Naive,2025-06-20,23.3,15.4
+Seasonal Naive,2025-06-21,25.7,17.0
+Seasonal Naive,2025-06-22,21.7,17.4
+Seasonal Naive,2025-06-23,18.8,17.9
+Seasonal Naive,2025-06-24,19.4,20.4
+Seasonal Naive,2025-06-25,21.5,20.8
+Seasonal Naive,2025-06-26,20.1,21.7
+Seasonal Naive,2025-06-27,20.0,19.4
+Seasonal Naive,2025-06-28,23.4,16.8
+Seasonal Naive,2025-06-29,23.6,17.6
+Seasonal Naive,2025-06-30,25.9,17.0
+Seasonal Naive,2025-07-01,28.2,16.6
+Seasonal Naive,2025-07-02,20.2,15.2
+Seasonal Naive,2025-07-03,18.7,15.5
+Seasonal Naive,2025-07-04,20.8,15.9
+Seasonal Naive,2025-07-05,19.4,16.3
+Seasonal Naive,2025-07-06,19.2,14.5
+Seasonal Naive,2025-07-07,16.4,13.6
+Seasonal Naive,2025-07-08,17.5,14.7
+Seasonal Naive,2025-07-09,20.0,17.1
+Seasonal Naive,2025-07-10,23.9,17.6
+Seasonal Naive,2025-07-11,25.5,16.9
+Seasonal Naive,2025-07-12,23.8,14.9
+Seasonal Naive,2025-07-13,22.2,14.6
+Seasonal Naive,2025-07-14,21.1,16.0
+Seasonal Naive,2025-07-15,18.5,16.5
+Seasonal Naive,2025-07-16,20.1,17.4
+Seasonal Naive,2025-07-17,22.0,17.5
+Seasonal Naive,2025-07-18,23.7,19.4
+Seasonal Naive,2025-07-19,20.0,22.3
+Seasonal Naive,2025-07-20,18.1,19.9
+Seasonal Naive,2025-07-21,18.1,19.0
+Seasonal Naive,2025-07-22,18.8,18.4
+Seasonal Naive,2025-07-23,18.6,19.2
+Seasonal Naive,2025-07-24,18.0,18.7
+Seasonal Naive,2025-07-25,20.7,17.9
+Seasonal Naive,2025-07-26,20.0,17.8
+Seasonal Naive,2025-07-27,18.5,17.4
+Seasonal Naive,2025-07-28,20.0,18.4
+Seasonal Naive,2025-07-29,18.3,20.5
+Seasonal Naive,2025-07-30,20.4,22.3
+Seasonal Naive,2025-07-31,18.6,21.4
+Seasonal Naive,2025-08-01,16.4,21.5
+Seasonal Naive,2025-08-02,16.7,21.2
+Seasonal Naive,2025-08-03,18.4,20.0
+Seasonal Naive,2025-08-04,19.1,17.3
+Seasonal Naive,2025-08-05,17.1,19.2
+Seasonal Naive,2025-08-06,17.2,18.8
+Seasonal Naive,2025-08-07,18.9,17.1
+Seasonal Naive,2025-08-08,20.3,17.8
+Seasonal Naive,2025-08-09,19.7,20.3
+Seasonal Naive,2025-08-10,20.8,19.1
+Seasonal Naive,2025-08-11,22.9,21.0
+Seasonal Naive,2025-08-12,24.8,24.3
+Seasonal Naive,2025-08-13,22.0,19.6
+Seasonal Naive,2025-08-14,21.9,19.9
+Seasonal Naive,2025-08-15,23.0,18.8
+Seasonal Naive,2025-08-16,19.3,19.3
+Seasonal Naive,2025-08-17,18.2,17.2
+Seasonal Naive,2025-08-18,18.8,18.2
+Seasonal Naive,2025-08-19,19.4,17.0
+Seasonal Naive,2025-08-20,17.2,18.9
+Seasonal Naive,2025-08-21,16.7,16.2
+Seasonal Naive,2025-08-22,17.5,17.7
+Seasonal Naive,2025-08-23,19.0,18.7
+Seasonal Naive,2025-08-24,19.3,15.5
+Seasonal Naive,2025-08-25,20.7,15.1
+Seasonal Naive,2025-08-26,21.0,17.6
+Seasonal Naive,2025-08-27,18.2,18.5
+Seasonal Naive,2025-08-28,17.0,20.1
+Seasonal Naive,2025-08-29,16.5,17.0
+Seasonal Naive,2025-08-30,16.9,16.3
+Seasonal Naive,2025-08-31,16.9,17.2
+Seasonal Naive,2025-09-01,16.4,20.7
+Seasonal Naive,2025-09-02,15.8,19.5
+Seasonal Naive,2025-09-03,17.7,18.2
+Seasonal Naive,2025-09-04,16.0,16.2
+Seasonal Naive,2025-09-05,15.9,17.4
+Seasonal Naive,2025-09-06,17.7,18.0
+Seasonal Naive,2025-09-07,19.3,16.6
+Seasonal Naive,2025-09-08,16.3,16.1
+Seasonal Naive,2025-09-09,15.7,15.1
+Seasonal Naive,2025-09-10,15.5,14.2
+Seasonal Naive,2025-09-11,14.3,11.1
+Seasonal Naive,2025-09-12,13.9,9.7
+Seasonal Naive,2025-09-13,14.0,10.7
+Seasonal Naive,2025-09-14,13.8,11.8
+Seasonal Naive,2025-09-15,15.6,13.6
+Seasonal Naive,2025-09-16,14.7,15.0
+Seasonal Naive,2025-09-17,16.2,14.9
+Seasonal Naive,2025-09-18,18.5,17.5
+Seasonal Naive,2025-09-19,18.9,18.3
+Seasonal Naive,2025-09-20,16.6,17.5
+Seasonal Naive,2025-09-21,12.5,18.3
+Seasonal Naive,2025-09-22,11.4,17.3
+Seasonal Naive,2025-09-23,11.6,15.7
+Seasonal Naive,2025-09-24,13.2,14.5
+Seasonal Naive,2025-09-25,13.4,13.7
+Seasonal Naive,2025-09-26,12.8,13.7
+Seasonal Naive,2025-09-27,13.7,10.5
+Seasonal Naive,2025-09-28,13.7,9.3
+Seasonal Naive,2025-09-29,13.2,11.0
+Seasonal Naive,2025-09-30,13.7,13.9
+Seasonal Naive,2025-10-01,13.1,12.5
+Seasonal Naive,2025-10-02,14.7,13.7
+Seasonal Naive,2025-10-03,16.2,11.3
+Seasonal Naive,2025-10-04,13.0,10.2
+Seasonal Naive,2025-10-05,12.7,11.8
+Seasonal Naive,2025-10-06,14.0,13.8
+Seasonal Naive,2025-10-07,14.1,14.1
+Seasonal Naive,2025-10-08,13.7,14.1
+Seasonal Naive,2025-10-09,12.3,13.8
+Seasonal Naive,2025-10-10,13.9,9.2
+Seasonal Naive,2025-10-11,12.6,7.2
+Seasonal Naive,2025-10-12,11.4,10.6
+Seasonal Naive,2025-10-13,13.7,7.9
+Seasonal Naive,2025-10-14,12.3,10.3
+Seasonal Naive,2025-10-15,11.6,13.3
+Seasonal Naive,2025-10-16,12.3,17.3
+Seasonal Naive,2025-10-17,12.8,14.5
+Seasonal Naive,2025-10-18,12.6,11.5
+Seasonal Naive,2025-10-19,13.6,13.6
+Seasonal Naive,2025-10-20,13.1,14.0
+Seasonal Naive,2025-10-21,12.8,12.3
+Seasonal Naive,2025-10-22,11.4,11.2
+Seasonal Naive,2025-10-23,9.6,11.5
+Seasonal Naive,2025-10-24,8.7,12.6
+Seasonal Naive,2025-10-25,9.0,13.8
+Seasonal Naive,2025-10-26,7.8,11.6
+Seasonal Naive,2025-10-27,11.1,10.2
+Seasonal Naive,2025-10-28,12.4,13.6
+Seasonal Naive,2025-10-29,10.9,13.9
+Seasonal Naive,2025-10-30,9.6,10.5
+Seasonal Naive,2025-10-31,14.6,9.8
+Seasonal Naive,2025-11-01,12.6,10.1
+Seasonal Naive,2025-11-02,9.3,12.2
+Seasonal Naive,2025-11-03,13.1,11.9
+Seasonal Naive,2025-11-04,14.5,10.9
+Seasonal Naive,2025-11-05,15.5,10.8
+Seasonal Naive,2025-11-06,15.0,10.8
+Seasonal Naive,2025-11-07,13.3,10.9
+Seasonal Naive,2025-11-08,12.0,8.7
+Seasonal Naive,2025-11-09,10.4,7.8
+Seasonal Naive,2025-11-10,11.7,8.6
+Seasonal Naive,2025-11-11,12.4,8.8
+Seasonal Naive,2025-11-12,14.4,8.9
+Seasonal Naive,2025-11-13,14.4,8.6
+Seasonal Naive,2025-11-14,13.0,9.5
+Seasonal Naive,2025-11-15,11.8,8.1
+Seasonal Naive,2025-11-16,9.0,7.5
+Seasonal Naive,2025-11-17,5.5,8.2
+Seasonal Naive,2025-11-18,3.3,7.1
+Seasonal Naive,2025-11-19,3.3,4.2
+Seasonal Naive,2025-11-20,1.3,1.4
+Seasonal Naive,2025-11-21,2.3,0.5
+Seasonal Naive,2025-11-22,5.6,3.0
+Seasonal Naive,2025-11-23,7.6,8.7
+Seasonal Naive,2025-11-24,5.6,15.9
+Seasonal Naive,2025-11-25,5.0,10.0
+Seasonal Naive,2025-11-26,3.7,6.9
+Seasonal Naive,2025-11-27,11.8,5.9
+Seasonal Naive,2025-11-28,10.5,2.4
+Seasonal Naive,2025-11-29,8.9,6.3
+Seasonal Naive,2025-11-30,5.3,11.5
+Seasonal Naive,2025-12-01,10.1,11.7
+Seasonal Naive,2025-12-02,8.6,8.9
+Seasonal Naive,2025-12-03,6.3,5.6
+Seasonal Naive,2025-12-04,6.4,6.2
+Seasonal Naive,2025-12-05,4.9,11.8
+Seasonal Naive,2025-12-06,10.1,8.1
+Seasonal Naive,2025-12-07,11.1,8.0
+Seasonal Naive,2025-12-08,12.1,7.1
+Seasonal Naive,2025-12-09,13.2,7.3
+Seasonal Naive,2025-12-10,10.7,6.7
+Seasonal Naive,2025-12-11,9.4,6.2
+Seasonal Naive,2025-12-12,10.1,6.4
+Seasonal Naive,2025-12-13,6.4,5.1
+Seasonal Naive,2025-12-14,8.3,5.4
+Seasonal Naive,2025-12-15,10.5,9.1
+Seasonal Naive,2025-12-16,9.5,10.1
+Seasonal Naive,2025-12-17,6.4,8.5
+Seasonal Naive,2025-12-18,11.1,12.7
+Seasonal Naive,2025-12-19,8.5,6.5
+Seasonal Naive,2025-12-20,6.6,5.5
+Seasonal Naive,2025-12-21,8.9,8.2
+Seasonal Naive,2025-12-22,9.1,5.6
+Seasonal Naive,2025-12-23,6.8,5.2
+Seasonal Naive,2025-12-24,4.9,9.4
+Seasonal Naive,2025-12-25,3.8,9.3
+Seasonal Naive,2025-12-26,4.2,7.4
+Seasonal Naive,2025-12-27,5.2,6.5
+Seasonal Naive,2025-12-28,6.4,5.4
+Seasonal Naive,2025-12-29,5.0,5.8
+Seasonal Naive,2025-12-30,4.3,7.4
+Seasonal Naive,2025-12-31,0.6,9.5
+Ridge alpha=100.0,2023-01-01,10.2,10.468898503282482
+Ridge alpha=100.0,2023-01-02,5.5,8.474459065658493
+Ridge alpha=100.0,2023-01-03,8.3,4.914974577484752
+Ridge alpha=100.0,2023-01-04,11.8,8.010034407196844
+Ridge alpha=100.0,2023-01-05,10.5,10.25604122186763
+Ridge alpha=100.0,2023-01-06,9.6,8.750571891784318
+Ridge alpha=100.0,2023-01-07,10.1,8.430919899136416
+Ridge alpha=100.0,2023-01-08,7.2,8.94528622048125
+Ridge alpha=100.0,2023-01-09,5.7,6.3984606346816975
+Ridge alpha=100.0,2023-01-10,8.6,5.6892713659542125
+Ridge alpha=100.0,2023-01-11,8.6,8.340075046612483
+Ridge alpha=100.0,2023-01-12,10.3,7.7476515042530565
+Ridge alpha=100.0,2023-01-13,7.4,9.325096744599719
+Ridge alpha=100.0,2023-01-14,8.9,6.58609625324096
+Ridge alpha=100.0,2023-01-15,4.6,8.41298409698955
+Ridge alpha=100.0,2023-01-16,2.2,4.475870737535033
+Ridge alpha=100.0,2023-01-17,-2.2,3.2245414017479206
+Ridge alpha=100.0,2023-01-18,-0.4,-0.41582714119885367
+Ridge alpha=100.0,2023-01-19,-0.4,1.6821700207825678
+Ridge alpha=100.0,2023-01-20,1.7,1.0359219063329377
+Ridge alpha=100.0,2023-01-21,1.1,2.855492178989117
+Ridge alpha=100.0,2023-01-22,-1.9,1.8838065958086858
+Ridge alpha=100.0,2023-01-23,-1.0,-0.441537543671938
+Ridge alpha=100.0,2023-01-24,1.6,0.6718359054035687
+Ridge alpha=100.0,2023-01-25,0.9,2.5945339167368644
+Ridge alpha=100.0,2023-01-26,4.6,1.5982984838122434
+Ridge alpha=100.0,2023-01-27,3.8,5.01904289161719
+Ridge alpha=100.0,2023-01-28,2.3,3.6580238801007674
+Ridge alpha=100.0,2023-01-29,4.4,2.661488762086776
+Ridge alpha=100.0,2023-01-30,5.9,4.744838428543012
+Ridge alpha=100.0,2023-01-31,6.3,5.651380616320548
+Ridge alpha=100.0,2023-02-01,6.4,5.857353009746571
+Ridge alpha=100.0,2023-02-02,7.7,6.002889111041142
+Ridge alpha=100.0,2023-02-03,9.3,7.087344983718463
+Ridge alpha=100.0,2023-02-04,7.5,8.217891579050889
+Ridge alpha=100.0,2023-02-05,4.6,6.521547104122298
+Ridge alpha=100.0,2023-02-06,2.3,4.556746448964553
+Ridge alpha=100.0,2023-02-07,1.2,2.951123235054201
+Ridge alpha=100.0,2023-02-08,0.4,2.2405166020523666
+Ridge alpha=100.0,2023-02-09,2.3,1.5858432309890063
+Ridge alpha=100.0,2023-02-10,2.6,3.228164526486321
+Ridge alpha=100.0,2023-02-11,7.9,3.0317772562794225
+Ridge alpha=100.0,2023-02-12,7.2,7.539128238801414
+Ridge alpha=100.0,2023-02-13,5.6,6.179034685579509
+Ridge alpha=100.0,2023-02-14,5.1,5.178733820680872
+Ridge alpha=100.0,2023-02-15,6.7,4.994149083010143
+Ridge alpha=100.0,2023-02-16,9.7,6.466956953712369
+Ridge alpha=100.0,2023-02-17,11.7,8.765030407003913
+Ridge alpha=100.0,2023-02-18,10.9,10.177838016587298
+Ridge alpha=100.0,2023-02-19,8.6,9.323460936023391
+Ridge alpha=100.0,2023-02-20,9.3,7.741586062297255
+Ridge alpha=100.0,2023-02-21,8.0,8.705237052755816
+Ridge alpha=100.0,2023-02-22,5.9,7.44299437722513
+Ridge alpha=100.0,2023-02-23,5.8,5.941333396817871
+Ridge alpha=100.0,2023-02-24,4.0,6.158715529942686
+Ridge alpha=100.0,2023-02-25,4.2,4.493713882700838
+Ridge alpha=100.0,2023-02-26,4.0,4.890578598880733
+Ridge alpha=100.0,2023-02-27,3.9,4.706914343799454
+Ridge alpha=100.0,2023-02-28,4.5,4.6406018630094685
+Ridge alpha=100.0,2023-03-01,5.2,5.097940455575518
+Ridge alpha=100.0,2023-03-02,4.0,5.565342388617857
+Ridge alpha=100.0,2023-03-03,3.9,4.429799087929641
+Ridge alpha=100.0,2023-03-04,5.0,4.557042517966572
+Ridge alpha=100.0,2023-03-05,3.1,5.430476146644018
+Ridge alpha=100.0,2023-03-06,3.8,3.7112003681148877
+Ridge alpha=100.0,2023-03-07,2.7,4.673150264593062
+Ridge alpha=100.0,2023-03-08,1.4,3.5403555914983755
+Ridge alpha=100.0,2023-03-09,6.4,2.6401263423839083
+Ridge alpha=100.0,2023-03-10,3.9,7.084973365929361
+Ridge alpha=100.0,2023-03-11,2.7,4.082208356771421
+Ridge alpha=100.0,2023-03-12,10.1,3.673933832619163
+Ridge alpha=100.0,2023-03-13,11.6,10.194155860768845
+Ridge alpha=100.0,2023-03-14,6.2,10.206742544056258
+Ridge alpha=100.0,2023-03-15,4.6,5.7313985534836895
+Ridge alpha=100.0,2023-03-16,10.4,5.421023795927752
+Ridge alpha=100.0,2023-03-17,10.6,10.340198147386975
+Ridge alpha=100.0,2023-03-18,10.0,9.495618232150186
+Ridge alpha=100.0,2023-03-19,8.2,9.353072235776818
+Ridge alpha=100.0,2023-03-20,9.8,8.031507182365303
+Ridge alpha=100.0,2023-03-21,10.8,9.592820032529538
+Ridge alpha=100.0,2023-03-22,11.3,10.117021837247751
+Ridge alpha=100.0,2023-03-23,10.7,10.558503320531639
+Ridge alpha=100.0,2023-03-24,9.7,10.026907323646288
+Ridge alpha=100.0,2023-03-25,10.0,9.295429613721552
+Ridge alpha=100.0,2023-03-26,7.3,9.682508399588706
+Ridge alpha=100.0,2023-03-27,5.3,7.4223463963825225
+Ridge alpha=100.0,2023-03-28,7.2,6.188859382433176
+Ridge alpha=100.0,2023-03-29,11.5,8.010476658023311
+Ridge alpha=100.0,2023-03-30,12.0,11.253208513729803
+Ridge alpha=100.0,2023-03-31,10.8,11.04376345234381
+Ridge alpha=100.0,2023-04-01,9.6,10.165762325121012
+Ridge alpha=100.0,2023-04-02,7.7,9.350340467585848
+Ridge alpha=100.0,2023-04-03,5.4,7.980486861685712
+Ridge alpha=100.0,2023-04-04,5.7,6.3481862878472946
+Ridge alpha=100.0,2023-04-05,6.8,6.958081606480338
+Ridge alpha=100.0,2023-04-06,9.3,7.727872476962734
+Ridge alpha=100.0,2023-04-07,8.0,9.668143062439352
+Ridge alpha=100.0,2023-04-08,7.9,8.163745541380699
+Ridge alpha=100.0,2023-04-09,9.6,8.394775359283535
+Ridge alpha=100.0,2023-04-10,10.8,9.914340906174665
+Ridge alpha=100.0,2023-04-11,8.8,10.698636173025182
+Ridge alpha=100.0,2023-04-12,7.5,8.909960851245348
+Ridge alpha=100.0,2023-04-13,8.2,8.231007148803556
+Ridge alpha=100.0,2023-04-14,7.3,8.933701485927372
+Ridge alpha=100.0,2023-04-15,9.6,7.989193752990229
+Ridge alpha=100.0,2023-04-16,10.0,10.14068900885934
+Ridge alpha=100.0,2023-04-17,10.5,10.183620013658576
+Ridge alpha=100.0,2023-04-18,8.8,10.624035151061438
+Ridge alpha=100.0,2023-04-19,10.1,9.097144715300065
+Ridge alpha=100.0,2023-04-20,8.8,10.52617550967133
+Ridge alpha=100.0,2023-04-21,7.2,9.112955523365013
+Ridge alpha=100.0,2023-04-22,8.2,8.047653662926518
+Ridge alpha=100.0,2023-04-23,10.2,9.098569790342683
+Ridge alpha=100.0,2023-04-24,8.0,10.672563623003345
+Ridge alpha=100.0,2023-04-25,6.5,8.470636975865066
+Ridge alpha=100.0,2023-04-26,7.9,7.6679669118590965
+Ridge alpha=100.0,2023-04-27,9.4,8.969264827126299
+Ridge alpha=100.0,2023-04-28,13.1,9.922158719608333
+Ridge alpha=100.0,2023-04-29,10.9,12.913380385776573
+Ridge alpha=100.0,2023-04-30,11.4,10.549084210848257
+Ridge alpha=100.0,2023-05-01,12.0,11.603756408647786
+Ridge alpha=100.0,2023-05-02,10.3,11.943377603325672
+Ridge alpha=100.0,2023-05-03,9.4,10.47208713268311
+Ridge alpha=100.0,2023-05-04,13.1,10.057414565715877
+Ridge alpha=100.0,2023-05-05,13.6,13.353798716663068
+Ridge alpha=100.0,2023-05-06,12.6,13.117152301045731
+Ridge alpha=100.0,2023-05-07,14.9,12.379332938789815
+Ridge alpha=100.0,2023-05-08,12.6,14.667484779264633
+Ridge alpha=100.0,2023-05-09,13.8,12.288214900788422
+Ridge alpha=100.0,2023-05-10,12.7,13.81558629324769
+Ridge alpha=100.0,2023-05-11,12.3,12.628442457804674
+Ridge alpha=100.0,2023-05-12,11.1,12.538504094341892
+Ridge alpha=100.0,2023-05-13,11.6,11.528584084189234
+Ridge alpha=100.0,2023-05-14,12.7,12.16700807575921
+Ridge alpha=100.0,2023-05-15,11.8,13.045184804622064
+Ridge alpha=100.0,2023-05-16,11.2,12.143247289444385
+Ridge alpha=100.0,2023-05-17,12.0,11.820507017119468
+Ridge alpha=100.0,2023-05-18,12.9,12.542845405647231
+Ridge alpha=100.0,2023-05-19,12.0,13.138634095779388
+Ridge alpha=100.0,2023-05-20,12.9,12.26091089163609
+Ridge alpha=100.0,2023-05-21,13.0,13.25202867688212
+Ridge alpha=100.0,2023-05-22,14.1,13.267068796622212
+Ridge alpha=100.0,2023-05-23,12.9,14.229548559238115
+Ridge alpha=100.0,2023-05-24,14.4,13.052456433473889
+Ridge alpha=100.0,2023-05-25,13.4,14.62184255382926
+Ridge alpha=100.0,2023-05-26,12.5,13.485517013474869
+Ridge alpha=100.0,2023-05-27,12.9,12.97432708586371
+Ridge alpha=100.0,2023-05-28,14.1,13.397583697082723
+Ridge alpha=100.0,2023-05-29,12.4,14.431919770456254
+Ridge alpha=100.0,2023-05-30,12.8,12.782606664201602
+Ridge alpha=100.0,2023-05-31,13.9,13.478403449478403
+Ridge alpha=100.0,2023-06-01,13.4,14.251468934947049
+Ridge alpha=100.0,2023-06-02,13.1,13.667048006520652
+Ridge alpha=100.0,2023-06-03,14.7,13.563473838254847
+Ridge alpha=100.0,2023-06-04,14.9,14.959048169893393
+Ridge alpha=100.0,2023-06-05,13.1,14.93658691029448
+Ridge alpha=100.0,2023-06-06,13.1,13.449998667007112
+Ridge alpha=100.0,2023-06-07,14.3,13.773123873747451
+Ridge alpha=100.0,2023-06-08,14.9,14.703771901073289
+Ridge alpha=100.0,2023-06-09,17.7,15.008550742746301
+Ridge alpha=100.0,2023-06-10,21.4,17.40402737735598
+Ridge alpha=100.0,2023-06-11,22.4,20.1570332958672
+Ridge alpha=100.0,2023-06-12,21.3,20.668170526596995
+Ridge alpha=100.0,2023-06-13,19.9,19.79694975652984
+Ridge alpha=100.0,2023-06-14,19.0,18.908097789698495
+Ridge alpha=100.0,2023-06-15,19.2,18.380756630676473
+Ridge alpha=100.0,2023-06-16,19.2,18.709662857798207
+Ridge alpha=100.0,2023-06-17,18.6,18.715742687476244
+Ridge alpha=100.0,2023-06-18,19.0,18.198928582614307
+Ridge alpha=100.0,2023-06-19,18.6,18.70535858019155
+Ridge alpha=100.0,2023-06-20,19.0,18.254334051766058
+Ridge alpha=100.0,2023-06-21,19.3,18.673276649314502
+Ridge alpha=100.0,2023-06-22,20.2,18.864130865247155
+Ridge alpha=100.0,2023-06-23,20.5,19.60754622399621
+Ridge alpha=100.0,2023-06-24,21.3,19.732123038944174
+Ridge alpha=100.0,2023-06-25,22.4,20.423530040476606
+Ridge alpha=100.0,2023-06-26,18.4,21.379575130950066
+Ridge alpha=100.0,2023-06-27,18.6,17.84189618707562
+Ridge alpha=100.0,2023-06-28,20.3,18.739981851736488
+Ridge alpha=100.0,2023-06-29,18.5,19.98942935197814
+Ridge alpha=100.0,2023-06-30,16.4,18.179431320509778
+Ridge alpha=100.0,2023-07-01,19.0,16.757764297099868
+Ridge alpha=100.0,2023-07-02,16.4,19.242627336045302
+Ridge alpha=100.0,2023-07-03,15.7,16.529862990725306
+Ridge alpha=100.0,2023-07-04,15.0,16.469507296343394
+Ridge alpha=100.0,2023-07-05,15.4,15.865088138797617
+Ridge alpha=100.0,2023-07-06,16.2,16.246440396805447
+Ridge alpha=100.0,2023-07-07,20.5,16.787039075223177
+Ridge alpha=100.0,2023-07-08,21.4,20.381336848956686
+Ridge alpha=100.0,2023-07-09,18.6,20.442145715959064
+Ridge alpha=100.0,2023-07-10,18.7,18.216051849388165
+Ridge alpha=100.0,2023-07-11,19.2,18.79960795250581
+Ridge alpha=100.0,2023-07-12,17.5,19.08096626706655
+Ridge alpha=100.0,2023-07-13,17.5,17.547911295915682
+Ridge alpha=100.0,2023-07-14,16.8,17.872228188968265
+Ridge alpha=100.0,2023-07-15,17.0,17.165497618577348
+Ridge alpha=100.0,2023-07-16,16.9,17.38120197540573
+Ridge alpha=100.0,2023-07-17,16.8,17.324935368956716
+Ridge alpha=100.0,2023-07-18,17.1,17.26652013339347
+Ridge alpha=100.0,2023-07-19,17.9,17.488924424976943
+Ridge alpha=100.0,2023-07-20,17.3,18.047498009227873
+Ridge alpha=100.0,2023-07-21,16.4,17.378131205831437
+Ridge alpha=100.0,2023-07-22,15.4,16.71163027554931
+Ridge alpha=100.0,2023-07-23,18.8,15.946752789354505
+Ridge alpha=100.0,2023-07-24,15.6,19.057099563843764
+Ridge alpha=100.0,2023-07-25,15.6,15.680957459848578
+Ridge alpha=100.0,2023-07-26,15.8,16.33296494857253
+Ridge alpha=100.0,2023-07-27,19.1,16.30556969809927
+Ridge alpha=100.0,2023-07-28,18.6,19.05129013327621
+Ridge alpha=100.0,2023-07-29,18.2,18.07474302460397
+Ridge alpha=100.0,2023-07-30,17.0,18.017861735084686
+Ridge alpha=100.0,2023-07-31,18.0,17.08276793112772
+Ridge alpha=100.0,2023-08-01,17.6,18.095256499006297
+Ridge alpha=100.0,2023-08-02,17.2,17.529576324029577
+Ridge alpha=100.0,2023-08-03,16.8,17.34129195597812
+Ridge alpha=100.0,2023-08-04,16.5,17.004015619724342
+Ridge alpha=100.0,2023-08-05,15.1,16.74980222026921
+Ridge alpha=100.0,2023-08-06,14.7,15.522511252942621
+Ridge alpha=100.0,2023-08-07,15.5,15.486755906274112
+Ridge alpha=100.0,2023-08-08,14.9,16.122255847016838
+Ridge alpha=100.0,2023-08-09,17.5,15.408036342251414
+Ridge alpha=100.0,2023-08-10,19.5,17.72334166724601
+Ridge alpha=100.0,2023-08-11,20.0,18.960772607376065
+Ridge alpha=100.0,2023-08-12,17.7,19.16472075947729
+Ridge alpha=100.0,2023-08-13,18.0,17.21498905253614
+Ridge alpha=100.0,2023-08-14,18.1,17.992055603380344
+Ridge alpha=100.0,2023-08-15,17.9,17.890257190537845
+Ridge alpha=100.0,2023-08-16,18.3,17.724057822938647
+Ridge alpha=100.0,2023-08-17,18.5,18.110521594650862
+Ridge alpha=100.0,2023-08-18,19.9,18.18337427481991
+Ridge alpha=100.0,2023-08-19,19.9,19.312361432091393
+Ridge alpha=100.0,2023-08-20,18.9,19.077912828110087
+Ridge alpha=100.0,2023-08-21,18.3,18.398212782907677
+Ridge alpha=100.0,2023-08-22,19.2,18.02659842488957
+Ridge alpha=100.0,2023-08-23,19.3,18.853373944668853
+Ridge alpha=100.0,2023-08-24,19.9,18.75887437537361
+Ridge alpha=100.0,2023-08-25,16.7,19.28038725171851
+Ridge alpha=100.0,2023-08-26,15.1,16.423167017447035
+Ridge alpha=100.0,2023-08-27,15.2,15.550901769375642
+Ridge alpha=100.0,2023-08-28,15.6,15.800512402744538
+Ridge alpha=100.0,2023-08-29,15.6,16.013153063630646
+Ridge alpha=100.0,2023-08-30,15.6,15.907936792737296
+Ridge alpha=100.0,2023-08-31,14.1,15.8808861849014
+Ridge alpha=100.0,2023-09-01,17.7,14.501312166741155
+Ridge alpha=100.0,2023-09-02,18.6,17.765786185938595
+Ridge alpha=100.0,2023-09-03,18.5,17.856848800288986
+Ridge alpha=100.0,2023-09-04,20.0,17.91136411337215
+Ridge alpha=100.0,2023-09-05,20.8,19.251982041741563
+Ridge alpha=100.0,2023-09-06,21.9,19.680698081455887
+Ridge alpha=100.0,2023-09-07,22.8,20.551165371759886
+Ridge alpha=100.0,2023-09-08,23.4,21.237449459002725
+Ridge alpha=100.0,2023-09-09,24.1,21.67502611985784
+Ridge alpha=100.0,2023-09-10,23.1,22.22175891764023
+Ridge alpha=100.0,2023-09-11,20.8,21.428390805137965
+Ridge alpha=100.0,2023-09-12,18.8,19.683486551115948
+Ridge alpha=100.0,2023-09-13,16.1,18.284848751146555
+Ridge alpha=100.0,2023-09-14,17.0,16.16570669091297
+Ridge alpha=100.0,2023-09-15,17.5,17.218305089496333
+Ridge alpha=100.0,2023-09-16,18.7,17.29826855303665
+Ridge alpha=100.0,2023-09-17,18.2,18.201098034379783
+Ridge alpha=100.0,2023-09-18,16.8,17.633097320434175
+Ridge alpha=100.0,2023-09-19,16.8,16.509286044541334
+Ridge alpha=100.0,2023-09-20,17.8,16.64530180502112
+Ridge alpha=100.0,2023-09-21,13.9,17.41731629916041
+Ridge alpha=100.0,2023-09-22,12.4,13.885070754365902
+Ridge alpha=100.0,2023-09-23,12.7,13.246330811165777
+Ridge alpha=100.0,2023-09-24,17.0,13.478286340142997
+Ridge alpha=100.0,2023-09-25,17.9,17.068845986079076
+Ridge alpha=100.0,2023-09-26,17.2,17.117990837187477
+Ridge alpha=100.0,2023-09-27,17.4,16.55830197398886
+Ridge alpha=100.0,2023-09-28,16.7,16.806033149110334
+Ridge alpha=100.0,2023-09-29,16.8,16.116157600654574
+Ridge alpha=100.0,2023-09-30,14.7,16.335536287917456
+Ridge alpha=100.0,2023-10-01,18.1,14.540193402134271
+Ridge alpha=100.0,2023-10-02,17.7,17.87156144552125
+Ridge alpha=100.0,2023-10-03,14.6,16.817563870446868
+Ridge alpha=100.0,2023-10-04,13.8,14.374336500715408
+Ridge alpha=100.0,2023-10-05,14.7,14.116846837930417
+Ridge alpha=100.0,2023-10-06,16.5,14.793412784727153
+Ridge alpha=100.0,2023-10-07,17.6,16.065776244637263
+Ridge alpha=100.0,2023-10-08,16.7,16.727686763617385
+Ridge alpha=100.0,2023-10-09,16.7,15.916416910511892
+Ridge alpha=100.0,2023-10-10,16.5,16.026884537485834
+Ridge alpha=100.0,2023-10-11,17.2,15.75384522716729
+Ridge alpha=100.0,2023-10-12,15.0,16.38757540755767
+Ridge alpha=100.0,2023-10-13,16.8,14.39126161900008
+Ridge alpha=100.0,2023-10-14,9.6,16.295603822277876
+Ridge alpha=100.0,2023-10-15,6.8,9.6795599437203
+Ridge alpha=100.0,2023-10-16,7.7,8.592992032437639
+Ridge alpha=100.0,2023-10-17,11.7,9.38411977415879
+Ridge alpha=100.0,2023-10-18,13.0,12.417355747960766
+Ridge alpha=100.0,2023-10-19,15.7,12.824906654902978
+Ridge alpha=100.0,2023-10-20,14.1,15.075346275015285
+Ridge alpha=100.0,2023-10-21,12.7,13.203227271767318
+Ridge alpha=100.0,2023-10-22,9.9,12.357592101228441
+Ridge alpha=100.0,2023-10-23,10.9,10.241296565507216
+Ridge alpha=100.0,2023-10-24,10.3,11.497315924491332
+Ridge alpha=100.0,2023-10-25,10.2,10.647587664167553
+Ridge alpha=100.0,2023-10-26,11.1,10.69110735430069
+Ridge alpha=100.0,2023-10-27,10.0,11.356451936819472
+Ridge alpha=100.0,2023-10-28,11.8,10.178431094468518
+Ridge alpha=100.0,2023-10-29,10.7,11.857054329851085
+Ridge alpha=100.0,2023-10-30,10.7,10.644247727059987
+Ridge alpha=100.0,2023-10-31,10.0,10.85104825016672
+Ridge alpha=100.0,2023-11-01,12.0,10.130184886137247
+Ridge alpha=100.0,2023-11-02,10.3,11.922197056315703
+Ridge alpha=100.0,2023-11-03,9.4,10.046360081413823
+Ridge alpha=100.0,2023-11-04,8.6,9.624430484518697
+Ridge alpha=100.0,2023-11-05,8.9,8.945081818007257
+Ridge alpha=100.0,2023-11-06,8.8,9.3538208256725
+Ridge alpha=100.0,2023-11-07,7.8,9.113337998661834
+Ridge alpha=100.0,2023-11-08,9.4,8.25351915372946
+Ridge alpha=100.0,2023-11-09,8.0,9.680195165199354
+Ridge alpha=100.0,2023-11-10,6.5,8.111313337768618
+Ridge alpha=100.0,2023-11-11,5.3,7.068956192185837
+Ridge alpha=100.0,2023-11-12,7.0,6.150516545196375
+Ridge alpha=100.0,2023-11-13,12.2,7.77916493574066
+Ridge alpha=100.0,2023-11-14,10.3,11.847848146556661
+Ridge alpha=100.0,2023-11-15,8.5,9.46323614708454
+Ridge alpha=100.0,2023-11-16,5.7,8.433677874013814
+Ridge alpha=100.0,2023-11-17,6.2,6.18747277418208
+Ridge alpha=100.0,2023-11-18,12.3,6.915082227636727
+Ridge alpha=100.0,2023-11-19,11.9,11.888881811105541
+Ridge alpha=100.0,2023-11-20,9.9,10.732385172724555
+Ridge alpha=100.0,2023-11-21,9.2,9.31990465176435
+Ridge alpha=100.0,2023-11-22,6.9,8.97883058637034
+Ridge alpha=100.0,2023-11-23,10.6,6.98713521846561
+Ridge alpha=100.0,2023-11-24,6.5,10.486261482160913
+Ridge alpha=100.0,2023-11-25,1.5,6.31652280139782
+Ridge alpha=100.0,2023-11-26,3.8,2.8298726575425164
+Ridge alpha=100.0,2023-11-27,7.7,5.425926444252912
+Ridge alpha=100.0,2023-11-28,3.6,8.04300683716124
+Ridge alpha=100.0,2023-11-29,1.2,3.9197668471199663
+Ridge alpha=100.0,2023-11-30,0.1,2.714826450698226
+Ridge alpha=100.0,2023-12-01,-0.1,1.8108907250096742
+Ridge alpha=100.0,2023-12-02,-2.4,1.5592482483670977
+Ridge alpha=100.0,2023-12-03,4.6,-0.4566594651956848
+Ridge alpha=100.0,2023-12-04,6.3,5.9818072830381865
+Ridge alpha=100.0,2023-12-05,5.2,6.07294972819528
+Ridge alpha=100.0,2023-12-06,2.5,5.119973032214119
+Ridge alpha=100.0,2023-12-07,6.5,3.0203778561021792
+Ridge alpha=100.0,2023-12-08,7.9,6.795272913040375
+Ridge alpha=100.0,2023-12-09,9.6,7.177402012303631
+Ridge alpha=100.0,2023-12-10,9.3,8.706494142712984
+Ridge alpha=100.0,2023-12-11,8.3,8.375930726500446
+Ridge alpha=100.0,2023-12-12,9.2,7.651548211559934
+Ridge alpha=100.0,2023-12-13,7.0,8.516693183719273
+Ridge alpha=100.0,2023-12-14,4.5,6.4930474439345005
+Ridge alpha=100.0,2023-12-15,5.0,4.744318393337945
+Ridge alpha=100.0,2023-12-16,8.8,5.465340182803782
+Ridge alpha=100.0,2023-12-17,8.9,8.47960686357304
+Ridge alpha=100.0,2023-12-18,10.0,8.041812900980087
+Ridge alpha=100.0,2023-12-19,9.8,9.187611640555858
+Ridge alpha=100.0,2023-12-20,7.9,8.779530932578464
+Ridge alpha=100.0,2023-12-21,11.0,7.186968325731787
+Ridge alpha=100.0,2023-12-22,9.9,10.161072151153519
+Ridge alpha=100.0,2023-12-23,9.5,8.678036352515193
+Ridge alpha=100.0,2023-12-24,12.4,8.656033270453719
+Ridge alpha=100.0,2023-12-25,12.2,11.295576269933758
+Ridge alpha=100.0,2023-12-26,7.0,10.618762189451594
+Ridge alpha=100.0,2023-12-27,10.1,6.322869751150755
+Ridge alpha=100.0,2023-12-28,10.6,9.88470608664191
+Ridge alpha=100.0,2023-12-29,8.5,9.527730864840287
+Ridge alpha=100.0,2023-12-30,9.1,7.814076279545976
+Ridge alpha=100.0,2023-12-31,8.2,8.756768547543608
+Ridge alpha=100.0,2024-01-01,7.9,7.690841332666949
+Ridge alpha=100.0,2024-01-02,10.9,7.5000019740454675
+Ridge alpha=100.0,2024-01-03,8.3,10.126852709119078
+Ridge alpha=100.0,2024-01-04,6.8,7.416837338698592
+Ridge alpha=100.0,2024-01-05,5.7,6.6629949904498105
+Ridge alpha=100.0,2024-01-06,4.7,5.829828447655043
+Ridge alpha=100.0,2024-01-07,3.1,5.038669545125451
+Ridge alpha=100.0,2024-01-08,1.9,3.8288145975800703
+Ridge alpha=100.0,2024-01-09,1.6,2.9946740414184916
+Ridge alpha=100.0,2024-01-10,1.9,2.768221646946536
+Ridge alpha=100.0,2024-01-11,2.6,2.9312988647030878
+Ridge alpha=100.0,2024-01-12,5.1,3.4107268796819064
+Ridge alpha=100.0,2024-01-13,3.2,5.385407240503685
+Ridge alpha=100.0,2024-01-14,3.6,3.353782932438211
+Ridge alpha=100.0,2024-01-15,-0.8,4.174433251105455
+Ridge alpha=100.0,2024-01-16,-1.5,0.20896227242729282
+Ridge alpha=100.0,2024-01-17,0.1,0.2824641069967022
+Ridge alpha=100.0,2024-01-18,-2.3,1.5187262835010387
+Ridge alpha=100.0,2024-01-19,-0.7,-0.85338479467665
+Ridge alpha=100.0,2024-01-20,2.6,0.8945374538662705
+Ridge alpha=100.0,2024-01-21,9.2,3.28142466819401
+Ridge alpha=100.0,2024-01-22,9.3,8.46505603714997
+Ridge alpha=100.0,2024-01-23,8.9,7.632628681873559
+Ridge alpha=100.0,2024-01-24,9.4,7.649210860937476
+Ridge alpha=100.0,2024-01-25,9.2,8.148424607595704
+Ridge alpha=100.0,2024-01-26,7.6,7.958622597781435
+Ridge alpha=100.0,2024-01-27,3.8,6.714043680780293
+Ridge alpha=100.0,2024-01-28,5.9,3.7980125234179845
+Ridge alpha=100.0,2024-01-29,10.8,6.2302471471613785
+Ridge alpha=100.0,2024-01-30,8.3,9.870930773611441
+Ridge alpha=100.0,2024-01-31,7.6,7.030080124651079
+Ridge alpha=100.0,2024-02-01,5.9,7.047459238897751
+Ridge alpha=100.0,2024-02-02,9.4,5.5572874208486205
+Ridge alpha=100.0,2024-02-03,11.3,8.745686732266076
+Ridge alpha=100.0,2024-02-04,11.4,9.752331845852524
+Ridge alpha=100.0,2024-02-05,9.6,9.880195898945484
+Ridge alpha=100.0,2024-02-06,11.7,8.387310960750366
+Ridge alpha=100.0,2024-02-07,5.8,10.49681529183973
+Ridge alpha=100.0,2024-02-08,7.4,5.026672147897354
+Ridge alpha=100.0,2024-02-09,10.5,7.536909778053328
+Ridge alpha=100.0,2024-02-10,9.2,9.67505328850854
+Ridge alpha=100.0,2024-02-11,7.1,8.160027159955352
+Ridge alpha=100.0,2024-02-12,4.8,6.807598330642744
+Ridge alpha=100.0,2024-02-13,8.0,5.136666593548377
+Ridge alpha=100.0,2024-02-14,12.1,8.062895949144863
+Ridge alpha=100.0,2024-02-15,12.9,10.998392179520614
+Ridge alpha=100.0,2024-02-16,10.4,11.261131933197134
+Ridge alpha=100.0,2024-02-17,10.0,9.226169582342152
+Ridge alpha=100.0,2024-02-18,11.3,9.34190887993216
+Ridge alpha=100.0,2024-02-19,9.0,10.508784704642423
+Ridge alpha=100.0,2024-02-20,8.6,8.38144291703302
+Ridge alpha=100.0,2024-02-21,10.0,8.52783928121885
+Ridge alpha=100.0,2024-02-22,7.9,9.660278232405098
+Ridge alpha=100.0,2024-02-23,4.7,7.561014862498297
+Ridge alpha=100.0,2024-02-24,2.9,5.200334556472235
+Ridge alpha=100.0,2024-02-25,4.6,4.071473525020988
+Ridge alpha=100.0,2024-02-26,6.1,5.712445084454899
+Ridge alpha=100.0,2024-02-27,4.8,6.595631470554967
+Ridge alpha=100.0,2024-02-28,8.5,5.30401843688816
+Ridge alpha=100.0,2024-02-29,9.1,8.698138665999899
+Ridge alpha=100.0,2024-03-01,5.1,8.486993239364587
+Ridge alpha=100.0,2024-03-02,5.0,5.139044951343649
+Ridge alpha=100.0,2024-03-03,3.7,5.769016079860432
+Ridge alpha=100.0,2024-03-04,5.3,4.5851097609346
+Ridge alpha=100.0,2024-03-05,7.0,6.117529306260899
+Ridge alpha=100.0,2024-03-06,5.5,7.27081928252068
+Ridge alpha=100.0,2024-03-07,6.7,5.756741939652091
+Ridge alpha=100.0,2024-03-08,6.7,7.0724218931858545
+Ridge alpha=100.0,2024-03-09,8.9,6.791539770415351
+Ridge alpha=100.0,2024-03-10,8.0,8.70424918547458
+Ridge alpha=100.0,2024-03-11,8.0,7.762403434074919
+Ridge alpha=100.0,2024-03-12,10.1,8.058642964914913
+Ridge alpha=100.0,2024-03-13,11.4,9.775203656877366
+Ridge alpha=100.0,2024-03-14,11.6,10.57297038263301
+Ridge alpha=100.0,2024-03-15,11.7,10.683071986408041
+Ridge alpha=100.0,2024-03-16,9.2,10.842965683816011
+Ridge alpha=100.0,2024-03-17,11.4,8.694977677102276
+Ridge alpha=100.0,2024-03-18,10.7,11.102432394536898
+Ridge alpha=100.0,2024-03-19,11.1,10.069461780451434
+Ridge alpha=100.0,2024-03-20,12.0,10.660713610636233
+Ridge alpha=100.0,2024-03-21,10.6,11.342231226159097
+Ridge alpha=100.0,2024-03-22,9.5,10.017932529006732
+Ridge alpha=100.0,2024-03-23,6.3,9.314382011355644
+Ridge alpha=100.0,2024-03-24,7.8,6.733756514946609
+Ridge alpha=100.0,2024-03-25,7.8,8.572009715801272
+Ridge alpha=100.0,2024-03-26,9.2,8.160960445107367
+Ridge alpha=100.0,2024-03-27,7.3,9.44240199962739
+Ridge alpha=100.0,2024-03-28,8.0,7.5891477657816
+Ridge alpha=100.0,2024-03-29,9.3,8.542017903691935
+Ridge alpha=100.0,2024-03-30,8.7,9.393991355783744
+Ridge alpha=100.0,2024-03-31,8.6,8.732019072543324
+Ridge alpha=100.0,2024-04-01,9.6,8.916021406931701
+Ridge alpha=100.0,2024-04-02,10.3,9.782801645954809
+Ridge alpha=100.0,2024-04-03,11.4,10.20493975118859
+Ridge alpha=100.0,2024-04-04,12.1,11.118461405015658
+Ridge alpha=100.0,2024-04-05,13.7,11.632502958175959
+Ridge alpha=100.0,2024-04-06,16.0,12.95538152325572
+Ridge alpha=100.0,2024-04-07,12.6,14.734708748383575
+Ridge alpha=100.0,2024-04-08,12.1,11.706998820182463
+Ridge alpha=100.0,2024-04-09,9.3,11.994624698402504
+Ridge alpha=100.0,2024-04-10,9.5,9.54307176233339
+Ridge alpha=100.0,2024-04-11,14.5,10.145498743789965
+Ridge alpha=100.0,2024-04-12,14.0,14.268805305718828
+Ridge alpha=100.0,2024-04-13,14.1,13.054761077238346
+Ridge alpha=100.0,2024-04-14,10.5,13.427722130757697
+Ridge alpha=100.0,2024-04-15,8.5,10.432128240808705
+Ridge alpha=100.0,2024-04-16,8.8,9.280300437322552
+Ridge alpha=100.0,2024-04-17,7.3,9.680829531289305
+Ridge alpha=100.0,2024-04-18,8.4,8.310110492252143
+Ridge alpha=100.0,2024-04-19,10.0,9.452900544060881
+Ridge alpha=100.0,2024-04-20,6.9,10.52638734967924
+Ridge alpha=100.0,2024-04-21,7.3,7.600947363001346
+Ridge alpha=100.0,2024-04-22,6.2,8.616211399225836
+Ridge alpha=100.0,2024-04-23,7.6,7.446652846810547
+Ridge alpha=100.0,2024-04-24,6.7,8.802150952910733
+Ridge alpha=100.0,2024-04-25,7.2,7.76179179961683
+Ridge alpha=100.0,2024-04-26,7.3,8.422516261713557
+Ridge alpha=100.0,2024-04-27,9.0,8.34927663144451
+Ridge alpha=100.0,2024-04-28,8.2,9.801473804354771
+Ridge alpha=100.0,2024-04-29,10.4,8.947932299026757
+Ridge alpha=100.0,2024-04-30,12.5,11.072618386552467
+Ridge alpha=100.0,2024-05-01,14.0,12.45539229631877
+Ridge alpha=100.0,2024-05-02,13.8,13.527633029234135
+Ridge alpha=100.0,2024-05-03,10.6,13.266111230025494
+Ridge alpha=100.0,2024-05-04,11.4,10.68841417203296
+Ridge alpha=100.0,2024-05-05,11.5,11.87683668668323
+Ridge alpha=100.0,2024-05-06,11.7,11.831621083103563
+Ridge alpha=100.0,2024-05-07,13.6,12.033605016676269
+Ridge alpha=100.0,2024-05-08,13.2,13.650924587831195
+Ridge alpha=100.0,2024-05-09,15.3,13.00031943254141
+Ridge alpha=100.0,2024-05-10,15.4,14.919268078733182
+Ridge alpha=100.0,2024-05-11,15.2,14.663010051320917
+Ridge alpha=100.0,2024-05-12,17.6,14.598227444514794
+Ridge alpha=100.0,2024-05-13,15.2,16.82938846949996
+Ridge alpha=100.0,2024-05-14,14.7,14.426876188408727
+Ridge alpha=100.0,2024-05-15,14.9,14.5252204697791
+Ridge alpha=100.0,2024-05-16,13.8,14.719300190748754
+Ridge alpha=100.0,2024-05-17,15.2,13.745718907648687
+Ridge alpha=100.0,2024-05-18,15.2,15.135099829962442
+Ridge alpha=100.0,2024-05-19,15.2,14.898317728751138
+Ridge alpha=100.0,2024-05-20,14.4,15.056040256743785
+Ridge alpha=100.0,2024-05-21,13.2,14.39029591221328
+Ridge alpha=100.0,2024-05-22,13.6,13.510091642022111
+Ridge alpha=100.0,2024-05-23,14.0,14.013913102037922
+Ridge alpha=100.0,2024-05-24,13.0,14.260161544070222
+Ridge alpha=100.0,2024-05-25,14.7,13.361451083528085
+Ridge alpha=100.0,2024-05-26,14.9,15.005959310137257
+Ridge alpha=100.0,2024-05-27,12.9,14.968751703310915
+Ridge alpha=100.0,2024-05-28,14.2,13.294949725632403
+Ridge alpha=100.0,2024-05-29,15.4,14.759069518441699
+Ridge alpha=100.0,2024-05-30,13.8,15.491542618583168
+Ridge alpha=100.0,2024-05-31,13.2,13.971904567712798
+Ridge alpha=100.0,2024-06-01,13.2,13.788627797906432
+Ridge alpha=100.0,2024-06-02,15.4,13.817507653688356
+Ridge alpha=100.0,2024-06-03,16.1,15.753805840346246
+Ridge alpha=100.0,2024-06-04,15.6,16.01059060162561
+Ridge alpha=100.0,2024-06-05,12.1,15.599336280492082
+Ridge alpha=100.0,2024-06-06,13.0,12.704672570757829
+Ridge alpha=100.0,2024-06-07,13.8,14.011031705938809
+Ridge alpha=100.0,2024-06-08,13.8,14.382006981229956
+Ridge alpha=100.0,2024-06-09,12.7,14.329424524356462
+Ridge alpha=100.0,2024-06-10,11.7,13.531995495197176
+Ridge alpha=100.0,2024-06-11,11.1,12.806257765855467
+Ridge alpha=100.0,2024-06-12,12.1,12.315369092014286
+Ridge alpha=100.0,2024-06-13,12.4,13.205978459903015
+Ridge alpha=100.0,2024-06-14,14.8,13.257489290986392
+Ridge alpha=100.0,2024-06-15,13.4,15.289331778835127
+Ridge alpha=100.0,2024-06-16,15.0,13.681070684464995
+Ridge alpha=100.0,2024-06-17,15.9,15.486468939780003
+Ridge alpha=100.0,2024-06-18,16.4,15.920269432847967
+Ridge alpha=100.0,2024-06-19,15.0,16.306723045226725
+Ridge alpha=100.0,2024-06-20,15.4,15.090134292293897
+Ridge alpha=100.0,2024-06-21,17.0,15.728977430922711
+Ridge alpha=100.0,2024-06-22,17.4,16.947404979642677
+Ridge alpha=100.0,2024-06-23,17.9,17.084923665413783
+Ridge alpha=100.0,2024-06-24,20.4,17.660701765277295
+Ridge alpha=100.0,2024-06-25,20.8,19.727777783634757
+Ridge alpha=100.0,2024-06-26,21.7,19.690196848564526
+Ridge alpha=100.0,2024-06-27,19.4,20.56246637492729
+Ridge alpha=100.0,2024-06-28,16.8,18.506191913343997
+Ridge alpha=100.0,2024-06-29,17.6,16.71190790175605
+Ridge alpha=100.0,2024-06-30,17.0,17.73616061696235
+Ridge alpha=100.0,2024-07-01,16.6,17.08603215915005
+Ridge alpha=100.0,2024-07-02,15.2,16.857672885220985
+Ridge alpha=100.0,2024-07-03,15.5,15.672603890939172
+Ridge alpha=100.0,2024-07-04,15.9,16.07085068037061
+Ridge alpha=100.0,2024-07-05,16.3,16.245251815111963
+Ridge alpha=100.0,2024-07-06,14.5,16.560376142719683
+Ridge alpha=100.0,2024-07-07,13.6,14.955208619467008
+Ridge alpha=100.0,2024-07-08,14.7,14.566992008758799
+Ridge alpha=100.0,2024-07-09,17.1,15.529649814065067
+Ridge alpha=100.0,2024-07-10,17.6,17.35684653713033
+Ridge alpha=100.0,2024-07-11,16.9,17.44383080971498
+Ridge alpha=100.0,2024-07-12,14.9,16.88940752979213
+Ridge alpha=100.0,2024-07-13,14.6,15.289512111955787
+Ridge alpha=100.0,2024-07-14,16.0,15.308665758863924
+Ridge alpha=100.0,2024-07-15,16.5,16.579378064602224
+Ridge alpha=100.0,2024-07-16,17.4,16.783049653637555
+Ridge alpha=100.0,2024-07-17,17.5,17.526221556229842
+Ridge alpha=100.0,2024-07-18,19.4,17.465896795314087
+Ridge alpha=100.0,2024-07-19,22.3,19.082284943962065
+Ridge alpha=100.0,2024-07-20,19.9,21.26231159203062
+Ridge alpha=100.0,2024-07-21,19.0,18.86016299672977
+Ridge alpha=100.0,2024-07-22,18.4,18.76923892584373
+Ridge alpha=100.0,2024-07-23,19.2,18.279198567778742
+Ridge alpha=100.0,2024-07-24,18.7,19.00287246776918
+Ridge alpha=100.0,2024-07-25,17.9,18.421661385368644
+Ridge alpha=100.0,2024-07-26,17.8,17.88098651158576
+Ridge alpha=100.0,2024-07-27,17.4,17.82571860581195
+Ridge alpha=100.0,2024-07-28,18.4,17.419335800088398
+Ridge alpha=100.0,2024-07-29,20.5,18.40674818363285
+Ridge alpha=100.0,2024-07-30,22.3,20.018770004896545
+Ridge alpha=100.0,2024-07-31,21.4,21.24680003885608
+Ridge alpha=100.0,2024-08-01,21.5,20.270857624936546
+Ridge alpha=100.0,2024-08-02,21.2,20.598882482575533
+Ridge alpha=100.0,2024-08-03,20.0,20.290404301522315
+Ridge alpha=100.0,2024-08-04,17.3,19.332782352450494
+Ridge alpha=100.0,2024-08-05,19.2,17.342772198400567
+Ridge alpha=100.0,2024-08-06,18.8,19.362691888659946
+Ridge alpha=100.0,2024-08-07,17.1,18.53999888310517
+Ridge alpha=100.0,2024-08-08,17.8,17.227747230126916
+Ridge alpha=100.0,2024-08-09,20.3,18.053958570699137
+Ridge alpha=100.0,2024-08-10,19.1,19.950405629241814
+Ridge alpha=100.0,2024-08-11,21.0,18.486089368801387
+Ridge alpha=100.0,2024-08-12,24.3,20.565423972983353
+Ridge alpha=100.0,2024-08-13,19.6,23.015013410140675
+Ridge alpha=100.0,2024-08-14,19.9,18.533967809727287
+Ridge alpha=100.0,2024-08-15,18.8,19.732955004355155
+Ridge alpha=100.0,2024-08-16,19.3,18.544352746180053
+Ridge alpha=100.0,2024-08-17,17.2,19.130657744569326
+Ridge alpha=100.0,2024-08-18,18.2,17.189699839321918
+Ridge alpha=100.0,2024-08-19,17.0,18.512505457277143
+Ridge alpha=100.0,2024-08-20,18.9,17.10117921421498
+Ridge alpha=100.0,2024-08-21,16.2,18.942632349289923
+Ridge alpha=100.0,2024-08-22,17.7,16.212968611621818
+Ridge alpha=100.0,2024-08-23,18.7,17.998282860888835
+Ridge alpha=100.0,2024-08-24,15.5,18.399793562382598
+Ridge alpha=100.0,2024-08-25,15.1,15.548489403320126
+Ridge alpha=100.0,2024-08-26,17.6,15.835748630186579
+Ridge alpha=100.0,2024-08-27,18.5,17.876005809249023
+Ridge alpha=100.0,2024-08-28,20.1,18.137951561996204
+Ridge alpha=100.0,2024-08-29,17.0,19.4684100774928
+Ridge alpha=100.0,2024-08-30,16.3,16.572220409663913
+Ridge alpha=100.0,2024-08-31,17.2,16.496359732695353
+Ridge alpha=100.0,2024-09-01,20.7,17.190090345057584
+Ridge alpha=100.0,2024-09-02,19.5,20.12153600777681
+Ridge alpha=100.0,2024-09-03,18.2,18.568862106178678
+Ridge alpha=100.0,2024-09-04,16.2,17.824012452605913
+Ridge alpha=100.0,2024-09-05,17.4,16.19864526581265
+Ridge alpha=100.0,2024-09-06,18.0,17.45827312798975
+Ridge alpha=100.0,2024-09-07,16.6,17.67077516553342
+Ridge alpha=100.0,2024-09-08,16.1,16.445207488339214
+Ridge alpha=100.0,2024-09-09,15.1,16.312027640363347
+Ridge alpha=100.0,2024-09-10,14.2,15.383886435935409
+Ridge alpha=100.0,2024-09-11,11.1,14.648165499653778
+Ridge alpha=100.0,2024-09-12,9.7,12.038745704989612
+Ridge alpha=100.0,2024-09-13,10.7,11.239866776589523
+Ridge alpha=100.0,2024-09-14,11.8,12.071674398744182
+Ridge alpha=100.0,2024-09-15,13.6,12.69744140502302
+Ridge alpha=100.0,2024-09-16,15.0,14.133871771930778
+Ridge alpha=100.0,2024-09-17,14.9,15.016899464194736
+Ridge alpha=100.0,2024-09-18,17.5,14.713387903823275
+Ridge alpha=100.0,2024-09-19,18.3,16.987523385256246
+Ridge alpha=100.0,2024-09-20,17.5,17.234769814819984
+Ridge alpha=100.0,2024-09-21,18.3,16.55290473233765
+Ridge alpha=100.0,2024-09-22,17.3,17.426673602113446
+Ridge alpha=100.0,2024-09-23,15.7,16.553581627765766
+Ridge alpha=100.0,2024-09-24,14.5,15.378912743075077
+Ridge alpha=100.0,2024-09-25,13.7,14.56880855481294
+Ridge alpha=100.0,2024-09-26,13.7,13.963554422035998
+Ridge alpha=100.0,2024-09-27,10.5,13.954990973765423
+Ridge alpha=100.0,2024-09-28,9.3,11.12658481145554
+Ridge alpha=100.0,2024-09-29,11.0,10.520344509059218
+Ridge alpha=100.0,2024-09-30,13.9,12.04516165405487
+Ridge alpha=100.0,2024-10-01,12.5,14.085649755298093
+Ridge alpha=100.0,2024-10-02,13.7,12.404138047494133
+Ridge alpha=100.0,2024-10-03,11.3,13.742117974000042
+Ridge alpha=100.0,2024-10-04,10.2,11.3479743282156
+Ridge alpha=100.0,2024-10-05,11.8,10.811466612618293
+Ridge alpha=100.0,2024-10-06,13.8,12.229822085976139
+Ridge alpha=100.0,2024-10-07,14.1,13.726821381671929
+Ridge alpha=100.0,2024-10-08,14.1,13.671913874828945
+Ridge alpha=100.0,2024-10-09,13.8,13.704011943935935
+Ridge alpha=100.0,2024-10-10,9.2,13.406478683642074
+Ridge alpha=100.0,2024-10-11,7.2,9.479769887964224
+Ridge alpha=100.0,2024-10-12,10.6,8.511032861521937
+Ridge alpha=100.0,2024-10-13,7.9,11.459615336362372
+Ridge alpha=100.0,2024-10-14,10.3,8.537406880168113
+Ridge alpha=100.0,2024-10-15,13.3,11.132377104639119
+Ridge alpha=100.0,2024-10-16,17.3,13.133273173145394
+Ridge alpha=100.0,2024-10-17,14.5,16.088526068995648
+Ridge alpha=100.0,2024-10-18,11.5,13.166313518642315
+Ridge alpha=100.0,2024-10-19,13.6,11.27501429582992
+Ridge alpha=100.0,2024-10-20,14.0,13.35350679516569
+Ridge alpha=100.0,2024-10-21,12.3,13.31386466192539
+Ridge alpha=100.0,2024-10-22,11.2,11.90977672994206
+Ridge alpha=100.0,2024-10-23,11.5,11.269568842156445
+Ridge alpha=100.0,2024-10-24,12.6,11.52783824818837
+Ridge alpha=100.0,2024-10-25,13.8,12.286968873441829
+Ridge alpha=100.0,2024-10-26,11.6,13.136346586749529
+Ridge alpha=100.0,2024-10-27,10.2,11.10138202615542
+Ridge alpha=100.0,2024-10-28,13.6,10.374130733962765
+Ridge alpha=100.0,2024-10-29,13.9,13.360046964253534
+Ridge alpha=100.0,2024-10-30,10.5,12.966167367453554
+Ridge alpha=100.0,2024-10-31,9.8,10.176664032066007
+Ridge alpha=100.0,2024-11-01,10.1,10.10699986676127
+Ridge alpha=100.0,2024-11-02,12.2,10.233632600319776
+Ridge alpha=100.0,2024-11-03,11.9,11.891162930788383
+Ridge alpha=100.0,2024-11-04,10.9,11.439065880949705
+Ridge alpha=100.0,2024-11-05,10.8,10.693842967071781
+Ridge alpha=100.0,2024-11-06,10.8,10.660360224643942
+Ridge alpha=100.0,2024-11-07,10.9,10.59304931056197
+Ridge alpha=100.0,2024-11-08,8.7,10.636278420322473
+Ridge alpha=100.0,2024-11-09,7.8,8.732677529225445
+Ridge alpha=100.0,2024-11-10,8.6,8.282103912972921
+Ridge alpha=100.0,2024-11-11,8.8,9.067679603329879
+Ridge alpha=100.0,2024-11-12,8.9,9.055240720264596
+Ridge alpha=100.0,2024-11-13,8.6,9.096208912473081
+Ridge alpha=100.0,2024-11-14,9.5,8.775169804018727
+Ridge alpha=100.0,2024-11-15,8.1,9.494422826757003
+Ridge alpha=100.0,2024-11-16,7.5,8.082215855601238
+Ridge alpha=100.0,2024-11-17,8.2,7.8516205484680555
+Ridge alpha=100.0,2024-11-18,7.1,8.548516566892744
+Ridge alpha=100.0,2024-11-19,4.2,7.404556796058035
+Ridge alpha=100.0,2024-11-20,1.4,5.077118124157423
+Ridge alpha=100.0,2024-11-21,0.5,3.038117652628536
+Ridge alpha=100.0,2024-11-22,3.0,2.5067651062389906
+Ridge alpha=100.0,2024-11-23,8.7,4.537394550423247
+Ridge alpha=100.0,2024-11-24,15.9,8.862065982523735
+Ridge alpha=100.0,2024-11-25,10.0,14.27864343103369
+Ridge alpha=100.0,2024-11-26,6.9,8.316052365915226
+Ridge alpha=100.0,2024-11-27,5.9,6.9150132284364645
+Ridge alpha=100.0,2024-11-28,2.4,6.249979098131206
+Ridge alpha=100.0,2024-11-29,6.3,3.282415424303448
+Ridge alpha=100.0,2024-11-30,11.5,7.177403987555561
+Ridge alpha=100.0,2024-12-01,11.7,10.840446917483852
+Ridge alpha=100.0,2024-12-02,8.9,10.365988931513797
+Ridge alpha=100.0,2024-12-03,5.6,8.13590271148194
+Ridge alpha=100.0,2024-12-04,6.2,5.746208335268022
+Ridge alpha=100.0,2024-12-05,11.8,6.577868029352604
+Ridge alpha=100.0,2024-12-06,8.1,11.170445408092835
+Ridge alpha=100.0,2024-12-07,8.0,7.17376945398529
+Ridge alpha=100.0,2024-12-08,7.1,7.934324786061897
+Ridge alpha=100.0,2024-12-09,7.3,7.045641904901579
+Ridge alpha=100.0,2024-12-10,6.7,7.282426552889419
+Ridge alpha=100.0,2024-12-11,6.2,6.687793095028187
+Ridge alpha=100.0,2024-12-12,6.4,6.401278033620301
+Ridge alpha=100.0,2024-12-13,5.1,6.51033052973996
+Ridge alpha=100.0,2024-12-14,5.4,5.300871506781309
+Ridge alpha=100.0,2024-12-15,9.1,5.749983873745126
+Ridge alpha=100.0,2024-12-16,10.1,8.889874075701705
+Ridge alpha=100.0,2024-12-17,8.5,9.13760176699735
+Ridge alpha=100.0,2024-12-18,12.7,7.772098289026651
+Ridge alpha=100.0,2024-12-19,6.5,11.674408360240285
+Ridge alpha=100.0,2024-12-20,5.5,5.637596167248756
+Ridge alpha=100.0,2024-12-21,8.2,6.012468594987983
+Ridge alpha=100.0,2024-12-22,5.6,8.234161974747881
+Ridge alpha=100.0,2024-12-23,5.2,5.630709767229462
+Ridge alpha=100.0,2024-12-24,9.4,5.758849118631328
+Ridge alpha=100.0,2024-12-25,9.3,9.271380624131115
+Ridge alpha=100.0,2024-12-26,7.4,8.382797848729968
+Ridge alpha=100.0,2024-12-27,6.5,6.966343836109186
+Ridge alpha=100.0,2024-12-28,5.4,6.532977717207036
+Ridge alpha=100.0,2024-12-29,5.8,5.597707161364323
+Ridge alpha=100.0,2024-12-30,7.4,6.148019317218896
+Ridge alpha=100.0,2024-12-31,9.5,7.419248893652437
+Ridge alpha=100.0,2025-01-01,8.8,8.758049611305342
+Ridge alpha=100.0,2025-01-02,1.9,7.844540512490269
+Ridge alpha=100.0,2025-01-03,0.3,2.1288464786508143
+Ridge alpha=100.0,2025-01-04,0.8,1.7856525410871171
+Ridge alpha=100.0,2025-01-05,8.1,2.090186493893839
+Ridge alpha=100.0,2025-01-06,6.9,8.24672860507609
+Ridge alpha=100.0,2025-01-07,2.4,6.036520271488193
+Ridge alpha=100.0,2025-01-08,0.6,2.686659755195919
+Ridge alpha=100.0,2025-01-09,0.9,1.6957086892706599
+Ridge alpha=100.0,2025-01-10,-0.8,1.9867655466004237
+Ridge alpha=100.0,2025-01-11,-2.3,0.3889276062282647
+Ridge alpha=100.0,2025-01-12,-0.5,-0.5603240791920889
+Ridge alpha=100.0,2025-01-13,3.3,1.1638739479192424
+Ridge alpha=100.0,2025-01-14,5.4,3.8909887718651035
+Ridge alpha=100.0,2025-01-15,8.6,5.087408317681913
+Ridge alpha=100.0,2025-01-16,7.4,7.674130830177756
+Ridge alpha=100.0,2025-01-17,5.2,6.191679774948231
+Ridge alpha=100.0,2025-01-18,2.5,4.673459249560388
+Ridge alpha=100.0,2025-01-19,2.5,2.728911468674106
+Ridge alpha=100.0,2025-01-20,3.6,3.2580327785194925
+Ridge alpha=100.0,2025-01-21,2.3,4.075989580562002
+Ridge alpha=100.0,2025-01-22,3.3,2.793012425779665
+Ridge alpha=100.0,2025-01-23,4.7,3.8450211773094907
+Ridge alpha=100.0,2025-01-24,9.0,4.740748130908493
+Ridge alpha=100.0,2025-01-25,5.2,8.174398195487854
+Ridge alpha=100.0,2025-01-26,5.0,4.274818400680079
+Ridge alpha=100.0,2025-01-27,7.6,5.074980492605629
+Ridge alpha=100.0,2025-01-28,8.3,7.162099435993223
+Ridge alpha=100.0,2025-01-29,6.0,7.332833034248829
+Ridge alpha=100.0,2025-01-30,4.5,5.393899897032512
+Ridge alpha=100.0,2025-01-31,5.3,4.556786259727765
+Ridge alpha=100.0,2025-02-01,5.0,5.324637205208603
+Ridge alpha=100.0,2025-02-02,3.3,4.8792575306062
+Ridge alpha=100.0,2025-02-03,4.3,3.6598996304116866
+Ridge alpha=100.0,2025-02-04,8.2,4.744388739236481
+Ridge alpha=100.0,2025-02-05,5.7,7.7867704022175595
+Ridge alpha=100.0,2025-02-06,3.8,5.008972552346936
+Ridge alpha=100.0,2025-02-07,3.5,4.010687767513446
+Ridge alpha=100.0,2025-02-08,4.7,3.9630882709911006
+Ridge alpha=100.0,2025-02-09,3.4,4.921517836172164
+Ridge alpha=100.0,2025-02-10,3.5,3.7261106168830302
+Ridge alpha=100.0,2025-02-11,3.8,4.121216286268833
+Ridge alpha=100.0,2025-02-12,4.3,4.263398671926712
+Ridge alpha=100.0,2025-02-13,3.4,4.628568277102374
+Ridge alpha=100.0,2025-02-14,2.4,3.7736361251145105
+Ridge alpha=100.0,2025-02-15,3.2,3.0714107640482524
+Ridge alpha=100.0,2025-02-16,2.7,3.8369373924404435
+Ridge alpha=100.0,2025-02-17,1.7,3.3434806462242754
+Ridge alpha=100.0,2025-02-18,2.5,2.5876861838979544
+Ridge alpha=100.0,2025-02-19,4.8,3.400688638349255
+Ridge alpha=100.0,2025-02-20,11.2,5.175538207333968
+Ridge alpha=100.0,2025-02-21,12.7,10.295722815292955
+Ridge alpha=100.0,2025-02-22,10.2,10.673152271016278
+Ridge alpha=100.0,2025-02-23,9.1,8.621290015675072
+Ridge alpha=100.0,2025-02-24,10.3,8.319343222895633
+Ridge alpha=100.0,2025-02-25,8.0,9.474034907795815
+Ridge alpha=100.0,2025-02-26,5.4,7.315486464649084
+Ridge alpha=100.0,2025-02-27,5.6,5.638998476622469
+Ridge alpha=100.0,2025-02-28,4.7,6.123366091650418
+Ridge alpha=100.0,2025-03-01,4.0,5.104109058249044
+Ridge alpha=100.0,2025-03-02,3.7,4.619366780451379
+Ridge alpha=100.0,2025-03-03,4.3,4.526382927847276
+Ridge alpha=100.0,2025-03-04,5.3,5.004460875761509
+Ridge alpha=100.0,2025-03-05,6.5,5.704185339221496
+Ridge alpha=100.0,2025-03-06,9.6,6.574329717505808
+Ridge alpha=100.0,2025-03-07,12.2,9.07539341992451
+Ridge alpha=100.0,2025-03-08,11.1,10.874009074251525
+Ridge alpha=100.0,2025-03-09,10.9,9.718065811539809
+Ridge alpha=100.0,2025-03-10,9.1,10.018688549061245
+Ridge alpha=100.0,2025-03-11,6.3,8.52340352256271
+Ridge alpha=100.0,2025-03-12,4.3,6.476524367287944
+Ridge alpha=100.0,2025-03-13,3.7,5.195148969810337
+Ridge alpha=100.0,2025-03-14,3.7,4.889626753679515
+Ridge alpha=100.0,2025-03-15,3.9,4.84196200122997
+Ridge alpha=100.0,2025-03-16,4.0,4.935943695640898
+Ridge alpha=100.0,2025-03-17,5.8,5.059331476085834
+Ridge alpha=100.0,2025-03-18,5.7,6.533598748553178
+Ridge alpha=100.0,2025-03-19,8.7,6.139168836195381
+Ridge alpha=100.0,2025-03-20,12.5,8.822302930761083
+Ridge alpha=100.0,2025-03-21,13.1,11.600040848802124
+Ridge alpha=100.0,2025-03-22,12.8,11.667485531740926
+Ridge alpha=100.0,2025-03-23,10.8,11.51646144768246
+Ridge alpha=100.0,2025-03-24,9.3,10.072540687831523
+Ridge alpha=100.0,2025-03-25,10.2,9.1335821353034
+Ridge alpha=100.0,2025-03-26,11.9,10.119599641733185
+Ridge alpha=100.0,2025-03-27,10.0,11.404035678288082
+Ridge alpha=100.0,2025-03-28,10.1,9.563399440739886
+Ridge alpha=100.0,2025-03-29,8.8,10.047552042981128
+Ridge alpha=100.0,2025-03-30,12.1,8.80298029731684
+Ridge alpha=100.0,2025-03-31,10.5,11.947504556634225
+Ridge alpha=100.0,2025-04-01,9.2,10.01470423953872
+Ridge alpha=100.0,2025-04-02,11.2,9.366642497656741
+Ridge alpha=100.0,2025-04-03,13.3,11.201187654881835
+Ridge alpha=100.0,2025-04-04,14.8,12.631826417171347
+Ridge alpha=100.0,2025-04-05,11.2,13.68275594311304
+Ridge alpha=100.0,2025-04-06,9.8,10.540758765994
+Ridge alpha=100.0,2025-04-07,9.3,10.079341023123177
+Ridge alpha=100.0,2025-04-08,9.9,9.687725512388646
+Ridge alpha=100.0,2025-04-09,8.9,10.226413572834492
+Ridge alpha=100.0,2025-04-10,10.8,9.278169532359783
+Ridge alpha=100.0,2025-04-11,14.5,11.140209381360304
+Ridge alpha=100.0,2025-04-12,15.4,13.90278780428276
+Ridge alpha=100.0,2025-04-13,13.5,14.17825673579329
+Ridge alpha=100.0,2025-04-14,11.4,12.722906785042923
+Ridge alpha=100.0,2025-04-15,12.6,11.327617289460111
+Ridge alpha=100.0,2025-04-16,11.0,12.628346978265252
+Ridge alpha=100.0,2025-04-17,11.8,11.011333686814567
+Ridge alpha=100.0,2025-04-18,13.1,12.079495161983004
+Ridge alpha=100.0,2025-04-19,12.3,12.993587160922115
+Ridge alpha=100.0,2025-04-20,10.2,12.078072513763708
+Ridge alpha=100.0,2025-04-21,12.2,10.554160905962597
+Ridge alpha=100.0,2025-04-22,11.9,12.577742349708814
+Ridge alpha=100.0,2025-04-23,10.0,11.883854240564727
+Ridge alpha=100.0,2025-04-24,11.0,10.413066324181713
+Ridge alpha=100.0,2025-04-25,10.6,11.57396766795096
+Ridge alpha=100.0,2025-04-26,12.5,10.957181304378537
+Ridge alpha=100.0,2025-04-27,15.0,12.675708599336556
+Ridge alpha=100.0,2025-04-28,17.2,14.636276037985702
+Ridge alpha=100.0,2025-04-29,16.8,16.225416603322515
+Ridge alpha=100.0,2025-04-30,17.9,15.667614326804383
+Ridge alpha=100.0,2025-05-01,20.9,16.84689024770384
+Ridge alpha=100.0,2025-05-02,19.5,19.26056384306169
+Ridge alpha=100.0,2025-05-03,14.6,17.69076563806432
+Ridge alpha=100.0,2025-05-04,10.2,13.950268722320615
+Ridge alpha=100.0,2025-05-05,9.4,11.073831148360135
+Ridge alpha=100.0,2025-05-06,10.1,10.85158474364799
+Ridge alpha=100.0,2025-05-07,11.2,11.366091820442332
+Ridge alpha=100.0,2025-05-08,11.9,12.150890515912074
+Ridge alpha=100.0,2025-05-09,12.9,12.554726788144823
+Ridge alpha=100.0,2025-05-10,15.9,13.252070453888937
+Ridge alpha=100.0,2025-05-11,18.0,15.617824036046422
+Ridge alpha=100.0,2025-05-12,18.0,17.10568896545316
+Ridge alpha=100.0,2025-05-13,17.7,16.942926499661596
+Ridge alpha=100.0,2025-05-14,15.7,16.84811903143448
+Ridge alpha=100.0,2025-05-15,12.2,15.23647069933056
+Ridge alpha=100.0,2025-05-16,13.2,12.591584095421638
+Ridge alpha=100.0,2025-05-17,14.2,13.978459225750171
+Ridge alpha=100.0,2025-05-18,13.4,14.516952576002765
+Ridge alpha=100.0,2025-05-19,14.7,13.808981704295554
+Ridge alpha=100.0,2025-05-20,16.2,15.077318495440423
+Ridge alpha=100.0,2025-05-21,14.8,16.066661960827254
+Ridge alpha=100.0,2025-05-22,11.8,14.6490111467443
+Ridge alpha=100.0,2025-05-23,12.9,12.41822719883455
+Ridge alpha=100.0,2025-05-24,16.6,13.789913259172902
+Ridge alpha=100.0,2025-05-25,16.5,16.62993587440203
+Ridge alpha=100.0,2025-05-26,14.7,16.133783149707313
+Ridge alpha=100.0,2025-05-27,15.5,14.798762363074637
+Ridge alpha=100.0,2025-05-28,17.0,15.750531660739533
+Ridge alpha=100.0,2025-05-29,18.2,16.78257214570413
+Ridge alpha=100.0,2025-05-30,19.1,17.61855000507917
+Ridge alpha=100.0,2025-05-31,20.9,18.313936114946927
+Ridge alpha=100.0,2025-06-01,17.4,19.757053692196536
+Ridge alpha=100.0,2025-06-02,16.7,16.635134769281223
+Ridge alpha=100.0,2025-06-03,14.4,16.741296314700698
+Ridge alpha=100.0,2025-06-04,14.5,14.760042090149483
+Ridge alpha=100.0,2025-06-05,14.0,15.185671236206893
+Ridge alpha=100.0,2025-06-06,14.9,14.634366246599956
+Ridge alpha=100.0,2025-06-07,13.3,15.49353784767191
+Ridge alpha=100.0,2025-06-08,13.5,13.877443305405514
+Ridge alpha=100.0,2025-06-09,15.3,14.421337147514954
+Ridge alpha=100.0,2025-06-10,17.6,15.783680108532195
+Ridge alpha=100.0,2025-06-11,17.5,17.44816896880011
+Ridge alpha=100.0,2025-06-12,19.7,17.06900940385384
+Ridge alpha=100.0,2025-06-13,22.9,19.10268950854448
+Ridge alpha=100.0,2025-06-14,20.0,21.50121186283839
+Ridge alpha=100.0,2025-06-15,18.3,18.65081950104038
+Ridge alpha=100.0,2025-06-16,20.9,18.01050457794839
+Ridge alpha=100.0,2025-06-17,21.4,20.437469782370812
+Ridge alpha=100.0,2025-06-18,22.9,20.380193488453983
+Ridge alpha=100.0,2025-06-19,25.3,21.748382150791677
+Ridge alpha=100.0,2025-06-20,23.3,23.648566940096792
+Ridge alpha=100.0,2025-06-21,25.7,21.622056363537048
+Ridge alpha=100.0,2025-06-22,21.7,24.14163945594713
+Ridge alpha=100.0,2025-06-23,18.8,20.421559178737496
+Ridge alpha=100.0,2025-06-24,19.4,18.742999811003926
+Ridge alpha=100.0,2025-06-25,21.5,19.559482526749868
+Ridge alpha=100.0,2025-06-26,20.1,21.13983653193094
+Ridge alpha=100.0,2025-06-27,20.0,19.56457240336909
+Ridge alpha=100.0,2025-06-28,23.4,19.805595581584925
+Ridge alpha=100.0,2025-06-29,23.6,22.588486401817207
+Ridge alpha=100.0,2025-06-30,25.9,22.26463470717882
+Ridge alpha=100.0,2025-07-01,28.2,24.386038133161293
+Ridge alpha=100.0,2025-07-02,20.2,26.045209936261152
+Ridge alpha=100.0,2025-07-03,18.7,18.960598029817035
+Ridge alpha=100.0,2025-07-04,20.8,19.120086432616894
+Ridge alpha=100.0,2025-07-05,19.4,20.82860812573454
+Ridge alpha=100.0,2025-07-06,19.2,19.195785521159365
+Ridge alpha=100.0,2025-07-07,16.4,19.476676117695206
+Ridge alpha=100.0,2025-07-08,17.5,17.051458641958767
+Ridge alpha=100.0,2025-07-09,20.0,18.297377907728922
+Ridge alpha=100.0,2025-07-10,23.9,20.081694658982826
+Ridge alpha=100.0,2025-07-11,25.5,23.078334860240652
+Ridge alpha=100.0,2025-07-12,23.8,23.899829643966832
+Ridge alpha=100.0,2025-07-13,22.2,22.37843687540628
+Ridge alpha=100.0,2025-07-14,21.1,21.465211515730616
+Ridge alpha=100.0,2025-07-15,18.5,20.745430000612224
+Ridge alpha=100.0,2025-07-16,20.1,18.667544461034346
+Ridge alpha=100.0,2025-07-17,22.0,20.434807116103947
+Ridge alpha=100.0,2025-07-18,23.7,21.660104393843
+Ridge alpha=100.0,2025-07-19,20.0,22.828787890092364
+Ridge alpha=100.0,2025-07-20,18.1,19.414077484673854
+Ridge alpha=100.0,2025-07-21,18.1,18.53105026286523
+Ridge alpha=100.0,2025-07-22,18.8,18.59044922883247
+Ridge alpha=100.0,2025-07-23,18.6,19.099145644061295
+Ridge alpha=100.0,2025-07-24,18.0,18.803031934355147
+Ridge alpha=100.0,2025-07-25,20.7,18.32740698891898
+Ridge alpha=100.0,2025-07-26,20.0,20.631460200820165
+Ridge alpha=100.0,2025-07-27,18.5,19.515070290184248
+Ridge alpha=100.0,2025-07-28,20.0,18.57178534261869
+Ridge alpha=100.0,2025-07-29,18.3,20.06077980299216
+Ridge alpha=100.0,2025-07-30,20.4,18.259195505027172
+Ridge alpha=100.0,2025-07-31,18.6,20.345446830112614
+Ridge alpha=100.0,2025-08-01,16.4,18.385984989294634
+Ridge alpha=100.0,2025-08-02,16.7,16.858805697285973
+Ridge alpha=100.0,2025-08-03,18.4,17.321069781853204
+Ridge alpha=100.0,2025-08-04,19.1,18.699448052136738
+Ridge alpha=100.0,2025-08-05,17.1,18.987927472978
+Ridge alpha=100.0,2025-08-06,17.2,17.25052559392359
+Ridge alpha=100.0,2025-08-07,18.9,17.631097761994482
+Ridge alpha=100.0,2025-08-08,20.3,18.915019438053093
+Ridge alpha=100.0,2025-08-09,19.7,19.82978715208573
+Ridge alpha=100.0,2025-08-10,20.8,19.156036432365582
+Ridge alpha=100.0,2025-08-11,22.9,20.363875617408866
+Ridge alpha=100.0,2025-08-12,24.8,21.925894510048643
+Ridge alpha=100.0,2025-08-13,22.0,23.237132949219216
+Ridge alpha=100.0,2025-08-14,21.9,20.675004326866485
+Ridge alpha=100.0,2025-08-15,23.0,21.15318417905705
+Ridge alpha=100.0,2025-08-16,19.3,21.95905413536586
+Ridge alpha=100.0,2025-08-17,18.2,18.591879619294836
+Ridge alpha=100.0,2025-08-18,18.8,18.424124254931627
+Ridge alpha=100.0,2025-08-19,19.4,18.916720389723295
+Ridge alpha=100.0,2025-08-20,17.2,19.20435033165336
+Ridge alpha=100.0,2025-08-21,16.7,17.195149407688753
+Ridge alpha=100.0,2025-08-22,17.5,17.130332315119034
+Ridge alpha=100.0,2025-08-23,19.0,17.695892431113975
+Ridge alpha=100.0,2025-08-24,19.3,18.748416225314216
+Ridge alpha=100.0,2025-08-25,20.7,18.883857649888412
+Ridge alpha=100.0,2025-08-26,21.0,20.10240154306944
+Ridge alpha=100.0,2025-08-27,18.2,20.10262240114814
+Ridge alpha=100.0,2025-08-28,17.0,17.721845598220142
+Ridge alpha=100.0,2025-08-29,16.5,17.13913094881626
+Ridge alpha=100.0,2025-08-30,16.9,16.759692239949388
+Ridge alpha=100.0,2025-08-31,16.9,17.098825117075847
+Ridge alpha=100.0,2025-09-01,16.4,17.112325479169762
+Ridge alpha=100.0,2025-09-02,15.8,16.650247347217245
+Ridge alpha=100.0,2025-09-03,17.7,16.12123275903739
+Ridge alpha=100.0,2025-09-04,16.0,17.754773616016053
+Ridge alpha=100.0,2025-09-05,15.9,15.931709141380118
+Ridge alpha=100.0,2025-09-06,17.7,16.187126611891244
+Ridge alpha=100.0,2025-09-07,19.3,17.611416977392665
+Ridge alpha=100.0,2025-09-08,16.3,18.749207941552754
+Ridge alpha=100.0,2025-09-09,15.7,15.965710462408012
+Ridge alpha=100.0,2025-09-10,15.5,15.999800797202859
+Ridge alpha=100.0,2025-09-11,14.3,15.683178291669364
+Ridge alpha=100.0,2025-09-12,13.9,14.598404667304607
+Ridge alpha=100.0,2025-09-13,14.0,14.413593815249065
+Ridge alpha=100.0,2025-09-14,13.8,14.46089354683237
+Ridge alpha=100.0,2025-09-15,15.6,14.267704161770325
+Ridge alpha=100.0,2025-09-16,14.7,15.793436580263432
+Ridge alpha=100.0,2025-09-17,16.2,14.670351974542037
+Ridge alpha=100.0,2025-09-18,18.5,16.143262362308008
+Ridge alpha=100.0,2025-09-19,18.9,17.796625184354532
+Ridge alpha=100.0,2025-09-20,16.6,17.82043380692528
+Ridge alpha=100.0,2025-09-21,12.5,15.891333522177518
+Ridge alpha=100.0,2025-09-22,11.4,12.887332206622524
+Ridge alpha=100.0,2025-09-23,11.6,12.433066191428331
+Ridge alpha=100.0,2025-09-24,13.2,12.532469663961383
+Ridge alpha=100.0,2025-09-25,13.4,13.762029502322331
+Ridge alpha=100.0,2025-09-26,12.8,13.610402632722426
+Ridge alpha=100.0,2025-09-27,13.7,13.024109023988132
+Ridge alpha=100.0,2025-09-28,13.7,13.787154689604392
+Ridge alpha=100.0,2025-09-29,13.2,13.682495864487013
+Ridge alpha=100.0,2025-09-30,13.7,13.286990730216331
+Ridge alpha=100.0,2025-10-01,13.1,13.769543799796914
+Ridge alpha=100.0,2025-10-02,14.7,13.12250038883436
+Ridge alpha=100.0,2025-10-03,16.2,14.549861379042294
+Ridge alpha=100.0,2025-10-04,13.0,15.520317358393925
+Ridge alpha=100.0,2025-10-05,12.7,12.59899195557275
+Ridge alpha=100.0,2025-10-06,14.0,13.01554305009553
+Ridge alpha=100.0,2025-10-07,14.1,13.98385631084777
+Ridge alpha=100.0,2025-10-08,13.7,13.793580929562093
+Ridge alpha=100.0,2025-10-09,12.3,13.482694184555005
+Ridge alpha=100.0,2025-10-10,13.9,12.306390568488219
+Ridge alpha=100.0,2025-10-11,12.6,13.784061266498718
+Ridge alpha=100.0,2025-10-12,11.4,12.328443809637736
+Ridge alpha=100.0,2025-10-13,13.7,11.669970570116234
+Ridge alpha=100.0,2025-10-14,12.3,13.743546570131404
+Ridge alpha=100.0,2025-10-15,11.6,12.081273063104522
+Ridge alpha=100.0,2025-10-16,12.3,11.783231181779243
+Ridge alpha=100.0,2025-10-17,12.8,12.389273713640286
+Ridge alpha=100.0,2025-10-18,12.6,12.58092230078261
+Ridge alpha=100.0,2025-10-19,13.6,12.309156195863999
+Ridge alpha=100.0,2025-10-20,13.1,13.326963697303707
+Ridge alpha=100.0,2025-10-21,12.8,12.666983743479193
+Ridge alpha=100.0,2025-10-22,11.4,12.504188600699855
+Ridge alpha=100.0,2025-10-23,9.6,11.32224586165492
+Ridge alpha=100.0,2025-10-24,8.7,9.972139039260746
+Ridge alpha=100.0,2025-10-25,9.0,9.383572886188137
+Ridge alpha=100.0,2025-10-26,7.8,9.645071672758949
+Ridge alpha=100.0,2025-10-27,11.1,8.55661557498097
+Ridge alpha=100.0,2025-10-28,12.4,11.541432681432767
+Ridge alpha=100.0,2025-10-29,10.9,11.990866129448783
+Ridge alpha=100.0,2025-10-30,9.6,10.574708411978072
+Ridge alpha=100.0,2025-10-31,14.6,9.726212201419834
+Ridge alpha=100.0,2025-11-01,12.6,14.112374215587792
+Ridge alpha=100.0,2025-11-02,9.3,11.496657293601665
+Ridge alpha=100.0,2025-11-03,13.1,9.38023016953112
+Ridge alpha=100.0,2025-11-04,14.5,13.05257128676634
+Ridge alpha=100.0,2025-11-05,15.5,13.419051088597069
+Ridge alpha=100.0,2025-11-06,15.0,14.196504916566028
+Ridge alpha=100.0,2025-11-07,13.3,13.735598418377155
+Ridge alpha=100.0,2025-11-08,12.0,12.353549206717439
+Ridge alpha=100.0,2025-11-09,10.4,11.42795803387176
+Ridge alpha=100.0,2025-11-10,11.7,10.337902157926859
+Ridge alpha=100.0,2025-11-11,12.4,11.630216462874152
+Ridge alpha=100.0,2025-11-12,14.4,11.906595385723453
+Ridge alpha=100.0,2025-11-13,14.4,13.515322214121305
+Ridge alpha=100.0,2025-11-14,13.0,13.175802093061275
+Ridge alpha=100.0,2025-11-15,11.8,12.032662339794122
+Ridge alpha=100.0,2025-11-16,9.0,11.194697275745114
+Ridge alpha=100.0,2025-11-17,5.5,9.037383230020058
+Ridge alpha=100.0,2025-11-18,3.3,6.3969464062160455
+Ridge alpha=100.0,2025-11-19,3.3,4.887524838719454
+Ridge alpha=100.0,2025-11-20,1.3,4.9649619975706685
+Ridge alpha=100.0,2025-11-21,2.3,3.0230005218610145
+Ridge alpha=100.0,2025-11-22,5.6,4.105409776671291
+Ridge alpha=100.0,2025-11-23,7.6,6.580786922521835
+Ridge alpha=100.0,2025-11-24,5.6,7.850646354384345
+Ridge alpha=100.0,2025-11-25,5.0,5.881940119423675
+Ridge alpha=100.0,2025-11-26,3.7,5.745791461614694
+Ridge alpha=100.0,2025-11-27,11.8,4.567924265741318
+Ridge alpha=100.0,2025-11-28,10.5,11.650438182564322
+Ridge alpha=100.0,2025-11-29,8.9,9.219220976390428
+Ridge alpha=100.0,2025-11-30,5.3,8.490791324913843
+Ridge alpha=100.0,2025-12-01,10.1,5.664879692491759
+Ridge alpha=100.0,2025-12-02,8.6,10.237922234655382
+Ridge alpha=100.0,2025-12-03,6.3,7.943061832989638
+Ridge alpha=100.0,2025-12-04,6.4,6.534783148028566
+Ridge alpha=100.0,2025-12-05,4.9,6.8710457104639
+Ridge alpha=100.0,2025-12-06,10.1,5.349180811935376
+Ridge alpha=100.0,2025-12-07,11.1,9.942994777430545
+Ridge alpha=100.0,2025-12-08,12.1,10.025235090499223
+Ridge alpha=100.0,2025-12-09,13.2,10.927128863585729
+Ridge alpha=100.0,2025-12-10,10.7,11.715133069350934
+Ridge alpha=100.0,2025-12-11,9.4,9.445066612976738
+Ridge alpha=100.0,2025-12-12,10.1,8.770069678634815
+Ridge alpha=100.0,2025-12-13,6.4,9.509806306660224
+Ridge alpha=100.0,2025-12-14,8.3,6.148031672765843
+Ridge alpha=100.0,2025-12-15,10.5,8.506858026410839
+Ridge alpha=100.0,2025-12-16,9.5,9.879648815562334
+Ridge alpha=100.0,2025-12-17,6.4,8.688720151228114
+Ridge alpha=100.0,2025-12-18,11.1,6.303812503244746
+Ridge alpha=100.0,2025-12-19,8.5,10.74744521196061
+Ridge alpha=100.0,2025-12-20,6.6,7.5532519851582265
+Ridge alpha=100.0,2025-12-21,8.9,6.628062014763223
+Ridge alpha=100.0,2025-12-22,9.1,8.89315202813983
+Ridge alpha=100.0,2025-12-23,6.8,8.556074621696972
+Ridge alpha=100.0,2025-12-24,4.9,6.63764595988787
+Ridge alpha=100.0,2025-12-25,3.8,5.448948870489627
+Ridge alpha=100.0,2025-12-26,4.2,4.6267976525693655
+Ridge alpha=100.0,2025-12-27,5.2,4.9753458647039075
+Ridge alpha=100.0,2025-12-28,6.4,5.6856376940270295
+Ridge alpha=100.0,2025-12-29,5.0,6.634979697362702
+Ridge alpha=100.0,2025-12-30,4.3,5.236622374348105
+Ridge alpha=100.0,2025-12-31,0.6,4.8777322247702415

@@ -1,0 +1,24 @@
+{
+    "model": "Ridge alpha=100.0",
+    "model_sha256": "9fe7762b9b9bac1bce0ab3ec5560f63053a08858472700c48e3e4ab3eee204c9",
+    "historical_dataset_sha256": "4eadd74fa63dd898fdc3da1a7ab3feec9141a9bd2155f9cab6fb0877a7db4668",
+    "fresh_dataset_sha256": "9a48d9be5a675d79b89517249c8b8be88ef8d026edda22d67a2d2845495d3710",
+    "development_end": "2022-12-31",
+    "evaluation_start": "2026-01-01",
+    "evaluation_end": "2026-11-30",
+    "evaluation_rows": 334,
+    "forecast_horizon_days": 1,
+    "model_retrained": false,
+    "prior_2026_exposure": "unverified",
+    "evaluation_type": "additional_retrospective",
+    "overlap_mismatches": 21,
+    "overlap_max_difference": 0.10000000000000142,
+    "limitations": [
+        "Prior exposure to 2026 data is unverified.",
+        "Historical archive differences were detected.",
+        "Lag history uses the original 2010-2025 snapshot.",
+        "Evaluation assumes previous-day observations were available at forecast issuance.",
+        "Real-time data availability is unverified.",
+        "Do not tune the model using these results."
+    ]
+}

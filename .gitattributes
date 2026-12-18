@@ -1,0 +1,3 @@
+data/london_temperature.csv text eol=lf
+data/london_temperature_2026.csv -text
+artifacts/advanced_gb_v2/model.joblib -text

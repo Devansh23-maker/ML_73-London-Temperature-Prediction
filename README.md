@@ -1,138 +1,715 @@
-# London Temperature Prediction | ML_73
 
-A machine learning project using time-series regression to predict London's daily mean temperature from historical weather data.
+# ThermoCast V2
 
-## Project Information
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B)](https://thermocast-v2.streamlit.app/)
 
-| Field | Details |
+**Live Application:** [ThermoCast V2](https://thermocast-v2.streamlit.app/)
+
+
+### One-day-ahead temperature forecasting for London
+
+An end-to-end machine learning application that forecasts London's
+daily mean temperature using historical temperature observations,
+calendar features and regularized regression.
+
+ThermoCast V2 extends the original London Temperature Prediction
+project with chronological model validation, baseline comparisons,
+explainability, a prediction API and an interactive dashboard.
+
+---
+
+## Project Highlights
+
+| Metric | Result |
+|---|---:|
+| Historical daily observations | 5,844 |
+| Additional 2026 observations | 334 |
+| Total dataset observations | 6,178 |
+| Engineered features | 16 |
+| Forecast horizon | 1 day |
+| Forecasting methods compared | 11 |
+| Walk-forward validation folds | 5 |
+| Selected model | Ridge Regression (alpha = 100) |
+| Automated tests | 12/12 passed locally |
+
+---
+
+## Problem Statement
+
+Temperature forecasting is a time-series regression problem in which
+observations are chronologically dependent.
+
+Ordinary random train-test splitting can produce misleading results
+when temporal dependencies are ignored.
+
+This project evaluates forecasting models using expanding-window
+validation and compares their performance against naive forecasting
+baselines.
+
+The prediction target is the next day's mean air temperature in
+degrees Celsius, conditional on previous-day observations being
+available.
+
+---
+
+## Final Model Performance
+
+| Evaluation period | MAE (°C) | RMSE (°C) | R² | Improvement over persistence |
+|---|---:|---:|---:|---:|
+| Five-fold walk-forward validation | 1.3785 | 1.7931 | 0.8950 | 4.08% |
+| Historical benchmark (2023-2025) | 1.4238 | 1.8493 | 0.8892 | 7.37% |
+| Additional retrospective evaluation (Jan-Nov 2026) | 1.5092 | 1.9219 | 0.9152 | 5.23% |
+
+Development validation metrics are averages across five folds.
+
+Historical and 2026 metrics are calculated across their respective
+evaluation periods.
+
+All reported results were reproduced locally using the fixed datasets
+and the selected Ridge Regression configuration.
+
+The selected model achieved lower MAE than persistence across all
+three evaluation stages.
+
+These results do not establish statistical significance or prospective
+real-time forecasting performance.
+
+---
+
+## Dataset
+
+Weather data is sourced from the
+[Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api).
+
+| Parameter | Value |
 |---|---|
-| Project ID | ML_73 |
-| Course | Machine Learning Laboratory |
-| Course Code | 5CIUP521 |
 | Location | London, United Kingdom |
-| Dataset Period | 2010–2025 |
-| Dataset Size | 5,844 daily records |
-| Target Variable | Daily Mean Temperature (°C) |
+| Latitude | 51.5072 |
+| Longitude | -0.1276 |
+| Timezone | Europe/London |
+| Temperature unit | Celsius |
+| Historical dataset | 2010-2025 |
+| Additional evaluation data | January-November 2026 |
 
-## Project Overview
+The dataset contains historical weather archive values and may not
+represent direct measurements from an individual weather station.
 
-This project investigates daily mean temperature prediction in London using historical weather data, time-series feature engineering, and regression algorithms.
+### Evaluation Timeline
 
-The workflow includes data collection, data cleaning, exploratory data analysis, feature engineering, model training, and chronological model evaluation.
+| Period | Purpose | Observations |
+|---|---|---:|
+| 2010 | Historical feature preparation | 365 |
+| 2011-2022 | Model development and validation | 4,383 |
+| 2023-2025 | Previously examined historical benchmark | 1,096 |
+| Jan-Nov 2026 | Additional retrospective evaluation | 334 |
 
-**Dataset Source:** [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api)
+The original historical dataset is preserved through fingerprint
+verification.
 
-The data represents historical weather/reanalysis data for the selected London coordinates, not necessarily measurements from one specific weather station.
+The additional 2026 dataset is stored separately with source metadata,
+retrieval information and its own SHA-256 fingerprint.
 
-## Machine Learning Models
+### Historical Archive Consistency
 
-Three regression algorithms were implemented and compared:
+A December 2025 overlap comparison was performed when downloading
+the additional 2026 dataset.
 
-1. Linear Regression
-2. Decision Tree Regressor
-3. Random Forest Regressor
+| Check | Result |
+|---|---:|
+| Overlapping dates | 31 |
+| Temperature mismatches | 21 |
+| Mean absolute difference | 0.0677°C |
+| Maximum absolute difference | 0.1°C |
 
-A Seasonal Naive forecasting method using a 365-day lag was also included as a benchmark.
+The original historical dataset was preserved. Differences between
+archive downloads are documented as an evaluation limitation.
+
+---
 
 ## Feature Engineering
 
-The following features were developed:
+A total of 16 features are generated.
 
-- Calendar features: Year, Month, Day, Day of Week, Day of Year.
-- Seasonal features: Year Sine and Year Cosine.
-- Lag features: 1, 2, 3, 7, 14, 30 and 365 days.
-- Rolling statistics: 7-day and 30-day rolling averages.
+### Calendar Features
 
-All rolling averages use previous observations to avoid target leakage.
+- Year
+- Month
+- Day
+- Day of week
+- Day of year
 
-## Model Evaluation
+### Cyclical Seasonal Features
 
-Models were evaluated using:
+- Year sine
+- Year cosine
 
-- Mean Absolute Error (MAE)
-- Root Mean Squared Error (RMSE)
-- R² Score
+### Lag Features
 
-Five-fold expanding-window walk-forward validation was performed to evaluate model performance across chronological periods.
+- lag_1
+- lag_2
+- lag_3
+- lag_7
+- lag_14
+- lag_30
+- lag_365
 
-### Walk-Forward Validation Results
+### Rolling Statistics
 
-| Model | Mean MAE (°C) | Std MAE | Mean RMSE (°C) | Mean R² |
-|---|---:|---:|---:|---:|
-| Random Forest | **1.4615** | 0.0552 | **1.8881** | **0.8805** |
-| Linear Regression | 1.4631 | 0.1034 | 1.8898 | 0.8785 |
-| Decision Tree | 1.8296 | 0.0512 | 2.3394 | 0.8163 |
-| Seasonal Naive | 3.1356 | 0.0817 | 3.9507 | 0.4775 |
+- Seven-day rolling mean
+- Thirty-day rolling mean
 
-Random Forest achieved the best average performance across the five validation folds. However, its improvement over Linear Regression was marginal.
+All lag and rolling features use strictly earlier target values.
 
-## Tech Stack
+Rolling averages are shifted by one day before calculation to prevent
+target leakage.
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Open-Meteo API
-- Google Colab
+---
+
+## Model Development
+
+The following machine learning configurations were evaluated:
+
+- Linear Regression
+- Decision Tree Regression
+- Random Forest Regression
+- Ridge Regression, alpha = 1
+- Ridge Regression, alpha = 10
+- Ridge Regression, alpha = 100
+- Gradient Boosting, maximum depth = 2
+- Gradient Boosting, maximum depth = 3
+- Gradient Boosting, maximum depth = 5
+
+Two baseline forecasting methods were also evaluated:
+
+- Persistence — previous day's temperature.
+- Seasonal Naive — temperature from exactly 365 days earlier.
+
+The seasonal-naive reference uses a fixed 365-day lag, which does not
+always correspond to the same calendar date during leap years.
+
+### Walk-Forward Validation
+
+Five expanding-window folds were used exclusively within the
+development period.
+
+| Fold | Training observations | Validation observations |
+|---|---:|---:|
+| 1 | 733 | 730 |
+| 2 | 1,463 | 730 |
+| 3 | 2,193 | 730 |
+| 4 | 2,923 | 730 |
+| 5 | 3,653 | 730 |
+
+Each model is fitted using earlier observations and evaluated on the
+subsequent validation window.
+
+Earlier observations within a validation window are available for
+rolling one-day-ahead forecasts. This is not recursive multi-day
+forecasting.
+
+### Advanced Model Comparison
+
+| Rank | Model | Mean MAE | Mean RMSE | Mean R² | MAE improvement |
+|---:|---|---:|---:|---:|---:|
+| 1 | Ridge alpha=100 | 1.3785 | 1.7931 | 0.8950 | 4.08% |
+| 2 | Ridge alpha=10 | 1.3870 | 1.8012 | 0.8941 | 3.49% |
+| 3 | Ridge alpha=1 | 1.3942 | 1.8092 | 0.8932 | 2.99% |
+| 4 | Linear Regression | 1.4041 | 1.8208 | 0.8917 | 2.30% |
+| 5 | Gradient Boosting depth=3 | 1.4367 | 1.8485 | 0.8882 | 0.03% |
+| 6 | Persistence | 1.4372 | 1.9012 | 0.8818 | 0.00% |
+| 7 | Random Forest | 1.4409 | 1.8573 | 0.8871 | -0.26% |
+| 8 | Gradient Boosting depth=2 | 1.4637 | 1.8708 | 0.8851 | -1.85% |
+| 9 | Gradient Boosting depth=5 | 1.4642 | 1.8891 | 0.8832 | -1.88% |
+| 10 | Decision Tree | 1.8193 | 2.3007 | 0.8268 | -26.59% |
+| 11 | Seasonal Naive | 3.1621 | 3.9897 | 0.4815 | -120.03% |
+
+MAE and RMSE are measured in degrees Celsius.
+
+Improvement is calculated relative to the persistence baseline.
+
+### Model Selection
+
+The final candidate is selected using minimum mean validation MAE,
+subject to outperforming persistence overall and in at least three
+of five validation folds.
+
+If no ML candidate satisfies the acceptance rule, persistence is
+retained as the forecasting method.
+
+Ridge Regression with alpha = 100 was selected because it achieved:
+
+- The lowest mean validation MAE.
+- A fold-wise MAE standard deviation of 0.0598°C.
+- Improvement over persistence in all five validation folds.
+- Consistent configuration across subsequent evaluation stages.
+
+Model parameters, feature order, dataset fingerprints and the fitted
+model artifact are saved in the selected run directory.
+
+The selection record provides application-level reproducibility and
+integrity checks. It is not an independently timestamped audit trail.
+
+---
+
+## Historical Benchmark
+
+The 2023-2025 period was previously examined in the original project.
+
+It is therefore treated as a historical benchmark rather than an
+untouched test set.
+
+| Method | MAE | RMSE | R² |
+|---|---:|---:|---:|
+| Ridge Regression | 1.4238 | 1.8493 | 0.8892 |
+| Persistence | 1.5370 | 2.0009 | 0.8703 |
+| Seasonal Naive | 3.1528 | 3.9729 | 0.4886 |
+
+The selected model achieved a 7.37% reduction in MAE relative to
+persistence across 1,096 daily observations.
+
+---
+
+## Additional 2026 Retrospective Evaluation
+
+The locked model was evaluated over 334 daily observations from
+1 January to 30 November 2026.
+
+No model retraining or hyperparameter tuning was performed.
+
+| Method | MAE | RMSE | R² |
+|---|---:|---:|---:|
+| Ridge Regression | 1.5092 | 1.9219 | 0.9152 |
+| Persistence | 1.5925 | 2.0089 | 0.9074 |
+| Seasonal Naive | 3.2578 | 4.1367 | 0.6072 |
+
+Ridge Regression achieved a 5.23% reduction in MAE relative to
+persistence during this additional evaluation period.
+
+Prior exposure to 2026 data is not fully established. Therefore, these
+results are reported as additional retrospective evaluation.
+
+The evaluation uses the original historical snapshot for lag history
+and the separate 2026 archive dataset for subsequent observations.
+
+---
+
+## Model Explainability
+
+Permutation Feature Importance is used to quantify model reliance
+on individual input features.
+
+Importance was calculated on each of the five development validation
+folds using 20 permutations per feature per fold.
+
+| Rank | Feature | Mean MAE Increase (°C) |
+|---:|---|---:|
+| 1 | lag_1 | 3.9893 |
+| 2 | lag_2 | 0.2369 |
+| 3 | rolling_mean_7 | 0.2322 |
+| 4 | year_cos | 0.1344 |
+| 5 | rolling_mean_30 | 0.1162 |
+
+Previous-day temperature was the most influential feature.
+
+Feature importance measures model reliance and does not establish
+causation. Correlated features and shuffled temporal relationships
+can influence individual importance estimates.
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Historical weather data] --> B[Data integrity checks]
+    B --> C[Causal feature engineering]
+    C --> D[Walk-forward validation]
+    D --> E[Model selection]
+    E --> F[Locked Ridge model]
+    F --> G[Retrospective evaluation reports]
+    F --> H[FastAPI prediction service]
+    G --> I[Streamlit dashboard]
+    H --> I
+```
+
+---
+
+## Application Features
+
+### Forecast Dashboard
+
+- One-day-ahead temperature prediction.
+- Historical dataset or uploaded observation CSV.
+- Persistence and seasonal-naive comparisons.
+- Actual temperature and absolute error for historical dates.
+- Interactive temperature history charts.
+
+### Model Evaluation
+
+- Ranked model comparison charts.
+- Fold-wise validation performance.
+- Historical benchmark results.
+- Additional 2026 results.
+- Actual versus predicted charts.
+- Comparison across all three evaluation stages.
+
+### Feature Importance
+
+- Interactive feature ranking.
+- Fold-wise importance visualization.
+- Option to exclude the dominant feature.
+- Interpretation and scientific limitations.
+
+### Prediction API
+
+- Model readiness endpoint.
+- Model metadata endpoint.
+- Temperature prediction endpoint.
+- Historical input validation.
+- Model artifact integrity verification.
+
+---
+
+## Technology Stack
+
+| Layer | Tools |
+|---|---|
+| Programming | Python 3.13 |
+| Data processing | Pandas, NumPy |
+| Machine learning | scikit-learn |
+| Model serialization | Joblib |
+| Explainability | Permutation Feature Importance |
+| Backend | FastAPI, Uvicorn, Pydantic |
+| Frontend | Streamlit |
+| Visualization | Altair |
+| Testing | Pytest, HTTPX |
+| Container configuration | Docker |
+| CI configuration | GitHub Actions |
+
+XGBoost, SHAP and MLflow are not required by the verified application.
+Optional dependency configurations are maintained separately.
+
+---
 
 ## Project Structure
 
 ```text
-ML_73-London-Temperature-Prediction/
+ThermoCast-V2/
 │
-├── ML_73.ipynb
-├── README.md
-├── requirements.txt
-├── .gitignore
+├── thermocast/
+│   ├── data.py
+│   ├── evaluation.py
+│   ├── train.py
+│   ├── predict.py
+│   └── fresh.py
+│
+├── artifacts/
+│   ├── advanced_gb_v2/
+│   │   ├── model.joblib
+│   │   ├── selection.json
+│   │   ├── validation_summary.csv
+│   │   ├── fold_metrics.csv
+│   │   ├── historical_benchmark.csv
+│   │   └── permutation_importance.csv
+│   │
+│   └── retrospective_2026/
+│       ├── fresh_metrics.csv
+│       ├── fresh_predictions.csv
+│       └── fresh_record.json
 │
 ├── data/
-│   └── london_temperature.csv
+│   ├── london_temperature.csv
+│   ├── london_temperature_2026.csv
+│   └── london_temperature_2026_source.json
 │
-├── models/
-│   ├── random_forest_model.pkl
-│   └── feature_columns.pkl
+├── tests/
+│   └── test_thermocast.py
 │
-└── outputs/
-    ├── model_comparison.csv
-    ├── walk_forward_summary.csv
-    ├── walk_forward_fold_results.csv
-    └── temperature_predictions.csv
+├── .github/
+│   └── workflows/
+│       └── tests.yml
+│
+├── .streamlit/
+│   └── config.toml
+│
+├── api.py
+├── app.py
+├── benchmark_ridge.py
+├── explain_ridge.py
+├── download_2026.py
+├── benchmark_2026.py
+├── requirements-core.txt
+├── requirements.txt
+├── requirements-dev.txt
+├── requirements-advanced.txt
+├── Dockerfile
+└── README.md
 ```
 
-## Methodology
+---
 
-1. Historical weather data collection.
-2. Data cleaning and exploratory data analysis.
-3. Time-series feature engineering.
-4. Chronological train-test splitting.
-5. Regression model development.
-6. Model evaluation and comparison.
-7. Walk-forward validation.
-8. Result interpretation.
+## Local Installation
 
-## Conclusion
+Python 3.13 is recommended for the verified dependency configuration.
 
-The Random Forest Regressor achieved a mean MAE of 1.4615°C and mean R² of 0.8805 during five-fold walk-forward validation.
+Create a virtual environment from the project root.
 
-Linear Regression achieved nearly identical performance, demonstrating that a simpler regression model can also capture much of the temperature pattern.
+### Windows (PowerShell)
 
-The results show that historical temperature and seasonal features can provide useful information for rolling one-day-ahead temperature prediction.
+```powershell
+py -3.13 -m venv .venv
 
-## Limitations and Future Scope
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
 
-- Incorporating additional weather variables such as humidity, wind speed and precipitation.
-- Exploring recursive multi-day forecasting.
-- Hyperparameter optimization.
-- Further chronological validation.
-- Developing an interactive Streamlit dashboard.
+### Linux / macOS
+
+```bash
+python3.13 -m venv .venv
+
+source .venv/bin/activate
+
+python -m pip install -r requirements.txt
+```
+
+The application uses the existing fitted model and evaluation
+artifacts. Retraining is not required when they are present.
+
+Only load trusted model artifacts.
+
+---
+
+## Running the Application
+
+### Start FastAPI
+
+In PowerShell:
+
+```powershell
+$env:THERMOCAST_RUN = "artifacts/advanced_gb_v2"
+
+.\.venv\Scripts\python.exe -m uvicorn api:app --port 8000
+```
+
+Open:
+
+- API documentation: http://127.0.0.1:8000/docs
+- Health endpoint: http://127.0.0.1:8000/health
+
+### Start Streamlit
+
+Open another PowerShell terminal in the project root.
+
+```powershell
+$env:THERMOCAST_RUN = "artifacts/advanced_gb_v2"
+
+$env:THERMOCAST_API_URL = "http://127.0.0.1:8000"
+
+.\.venv\Scripts\python.exe -m streamlit run app.py
+```
+
+Open http://localhost:8501 or the address displayed in the terminal.
+
+The dashboard can also operate in local inference mode when
+THERMOCAST_API_URL is unset.
+
+---
+
+## API Reference
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /health | Model readiness and service status |
+| GET | /model | Selected model metadata |
+| POST | /predict | One-day-ahead temperature prediction |
+
+### Example Prediction Request
+
+Start FastAPI before running the example.
+
+```python
+import pandas as pd
+import requests
+
+history = pd.read_csv(
+    "data/london_temperature.csv"
+).tail(365)
+
+payload = {
+    "forecast_date": "2026-01-01",
+    "history": history[
+        ["date", "mean_temp"]
+    ].to_dict("records")
+}
+
+response = requests.post(
+    "http://127.0.0.1:8000/predict",
+    json=payload,
+    timeout=30
+)
+
+response.raise_for_status()
+
+print(response.json())
+```
+
+The API requires at least 365 consecutive daily observations ending
+on the day before the requested forecast date.
+
+---
+
+## Training Reproduction
+
+To reproduce advanced model selection in a new run directory:
+
+```powershell
+.\.venv\Scripts\python.exe -m thermocast.train --advanced --no-benchmark --output artifacts/reproduction
+```
+
+Use an empty output directory for every new training run.
+
+Preserve the published selected model and its original evaluation
+artifacts.
+
+The benchmark and explainability scripts associated with the original
+selected run use its documented artifact paths and refuse to overwrite
+existing results.
+
+---
+
+## Automated Testing
+
+Install development dependencies:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+```
+
+Run:
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest tests/ -v
+```
+
+### Verified Test Coverage
+
+- Feature engineering correctness.
+- Temporal leakage prevention.
+- Training and inference feature parity.
+- Missing observation rejection.
+- Duplicate and future observation rejection.
+- Dataset fingerprint verification.
+- Chronological fold boundaries.
+- Historical benchmark exclusion.
+- Model selection fallback.
+- Training artifact and forecast generation.
+- API functionality.
+- Tampered model detection.
+
+Latest local test result:
+
+```text
+12 passed, 1 warning
+```
+
+The warning concerns a dependency deprecation in the test client.
+
+The complete dashboard, including its 2026 evaluation section,
+was also checked through local browser interaction.
+
+---
+
+## Docker Configuration
+
+Build the application image:
+
+```bash
+docker build -t thermocast:v2 .
+```
+
+Start the API container:
+
+```bash
+docker run --rm -p 127.0.0.1:8000:8000 thermocast:v2
+```
+
+Alternatively, start the Streamlit dashboard in local inference mode:
+
+```bash
+docker run --rm -p 127.0.0.1:8501:8501 thermocast:v2 python -m streamlit run app.py --server.address=0.0.0.0
+```
+
+The container configuration includes pinned application dependencies,
+the selected Ridge model, historical dataset and evaluation reports.
+
+Docker build verification remains pending.
+
+---
+
+## Continuous Integration
+
+A GitHub Actions workflow is configured to perform:
+
+- Python 3.13 setup.
+- Dependency installation.
+- Dependency compatibility verification.
+- Python syntax verification.
+- Automated regression testing.
+- Docker image build.
+- Container model and dataset integrity verification.
+
+Remote CI execution and container verification are pending.
+
+---
+
+## Limitations
+
+- The model requires complete previous-day temperature observations.
+- Open-Meteo archive publication latency has not been verified.
+- Historical archive values may change across downloads.
+- The 2023-2025 benchmark was previously examined.
+- Prior exposure to 2026 data is uncertain.
+- Permutation importance does not establish causation.
+- No statistical significance claim is made.
+- Forecasts do not include future atmospheric predictions.
+- Independent prospective evaluation remains pending.
+- Public deployment and operational monitoring are not yet verified.
+
+This application is a research and educational demonstration.
+
+It should not be used as a substitute for operational weather
+forecasts or public weather warnings.
+
+---
+
+## Data Attribution
+
+Weather data is provided by [Open-Meteo](https://open-meteo.com/).
+
+The weather data is distributed under
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+
+Source values were converted to tabular CSV format, validated,
+and transformed into lagged temperature and calendar features.
+
+For additional information, see:
+
+- [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api)
+- [Open-Meteo Licence Information](https://open-meteo.com/en/license)
+- [Open-Meteo Terms of Use](https://open-meteo.com/en/terms)
+
+The data licence is separate from the licence of this project's
+source code.
+
+---
 
 ## Author
 
 **Devansh Sharma**
 
-GitHub: [@Devansh23-maker](https://github.com/Devansh23-maker)
+Machine Learning and Data Science Project
 
----
+[GitHub Profile](https://github.com/Devansh23-maker)
 
-Weather data provided by [Open-Meteo](https://open-meteo.com/).
+[Original London Temperature Prediction Project](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction)
+
