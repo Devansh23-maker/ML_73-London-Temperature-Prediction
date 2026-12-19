@@ -268,3 +268,34 @@ def test_two_errors_and_inclusive_coverage():
     assert row["coverage"] == .5 and row["persistence_rmse"] == pytest.approx(8**.5)
     with pytest.raises(ValueError, match="Duplicate forecast"):
         v4.index(events+events)
+
+
+def test_cli_backup_round_trip(tmp_path):
+    """Exercise the same module entry point as systemd without running a cycle."""
+    live = tmp_path / "live.sqlite"
+    backup = tmp_path / "manual.sqlite"
+
+    def cli(*args, check=True):
+        return subprocess.run(
+            [sys.executable, "-m", "thermocast.prospective", *args],
+            cwd=Path(__file__).resolve().parents[1],
+            capture_output=True, text=True, check=check, timeout=60,
+        )
+
+    initial = json.loads(cli("init", live).stdout)
+    assert initial["cycles"] == 0
+    assert json.loads(cli("report", live).stdout) == initial
+
+    command = ("backup", live, "--destination", backup)
+    assert json.loads(cli(*command).stdout) == initial
+    assert backup.is_file() and not backup.samefile(live)
+    assert json.loads(cli("report", backup).stdout) == initial
+    with ledger.connect(backup) as db:
+        assert db.execute("PRAGMA integrity_check").fetchall() == [("ok",)]
+        assert len(ledger.verify(db)) == 1  # Only the frozen manifest.
+
+    before = backup.read_bytes()
+    retry = cli(*command, check=False)
+    assert retry.returncode != 0 and "exists" in retry.stderr.lower()
+    assert backup.read_bytes() == before
+    assert json.loads(cli("report", live).stdout) == initial

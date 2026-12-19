@@ -38,6 +38,9 @@ python -m thermocast.prospective init "$state/a.sqlite" > "$state/a.json"
 python -m thermocast.prospective init "$state/b.sqlite" > "$state/b.json"
 diff "$state/a.json" "$state/b.json"
 python -m thermocast.prospective report "$state/a.sqlite"
+python -m thermocast.prospective backup "$state/a.sqlite" --destination "$state/backup.sqlite"
+python -m thermocast.prospective report "$state/backup.sqlite" > "$state/backup.json"
+diff "$state/a.json" "$state/backup.json"
 docker build -t thermocast:v4 .
 docker run --rm --network none thermocast:v4 python -m thermocast.prospective init /tmp/check.sqlite
 ~~~

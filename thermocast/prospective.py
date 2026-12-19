@@ -170,14 +170,17 @@ def report(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["init", "cycle", "report"])
+    parser.add_argument("command", choices=["init", "cycle", "report", "backup"])
     parser.add_argument("database", type=Path)
     parser.add_argument("--destination", type=Path)
     args = parser.parse_args()
     if args.command == "backup":
         if not args.destination:
             parser.error("backup requires --destination")
-        ledger.backup(args.database, args.destination)
+        try:
+            ledger.backup(args.database, args.destination)
+        except FileExistsError:
+            parser.error(f"backup destination already exists: {args.destination}")
         print(json.dumps(report(args.destination), indent=2))
         return
     if args.command == "init":
