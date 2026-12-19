@@ -16,7 +16,7 @@ from frontend import dashboard, client
 def configure(monkeypatch, api_url=""):
     monkeypatch.setenv(
         "THERMOCAST_RUN",
-        "artifacts/advanced_gb_v2"
+        "artifacts/ridge_v2"
     )
     monkeypatch.setenv(
         "THERMOCAST_DATA",

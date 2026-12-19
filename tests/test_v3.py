@@ -36,7 +36,7 @@ def test_grid_and_fold_local_scaling(dev):
 
 def test_reference_and_nested_replay(dev):
     rows = nested(dev)
-    old = pd.read_csv("artifacts/advanced_gb_v2/validation_predictions.csv")
+    old = pd.read_csv("artifacts/ridge_v2/validation_predictions.csv")
     ridge = old[old.Model == "Ridge alpha=100.0"]
     assert rows.date.dt.strftime("%Y-%m-%d").tolist() == ridge.Date.tolist()
     np.testing.assert_allclose(rows.reference, ridge.Predicted, atol=1e-9)

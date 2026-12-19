@@ -27,7 +27,7 @@ from thermocast.predict import load_run
 # 1. LOAD LOCKED MODEL
 # ============================================================
 
-run_dir = Path("artifacts/advanced_gb_v2")
+run_dir = Path("artifacts/ridge_v2")
 
 bundle, lock = load_run(run_dir)
 

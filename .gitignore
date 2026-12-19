@@ -16,7 +16,7 @@ app_backup.py
 
 artifacts/*
 !artifacts/.gitkeep
-!artifacts/advanced_gb_v2/
+!artifacts/ridge_v2/
 !artifacts/retrospective_2026/
 
 data/*
