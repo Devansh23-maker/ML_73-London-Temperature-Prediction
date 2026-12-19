@@ -92,3 +92,102 @@ def test_append_only_reconciliation(tmp_path):
     assert record(new, path, later, True) is None
     assert path.read_bytes().startswith(first)
     assert len(path.read_text().splitlines()) == 2
+
+
+def test_concurrent_forecast_writers(tmp_path):
+    import json
+    import subprocess
+    import sys
+    import time
+    from pathlib import Path
+
+    ledger = tmp_path / "ledger.jsonl"
+    input_file = tmp_path / "observations.csv"
+    gate = tmp_path / "start"
+
+    observations().to_csv(input_file, index=False)
+
+    worker = """
+import sys
+import time
+from datetime import datetime
+from pathlib import Path
+
+from scripts.prospective import record
+
+raw = Path(sys.argv[1]).read_bytes()
+ledger = Path(sys.argv[2])
+now = datetime.fromisoformat(sys.argv[3])
+gate = Path(sys.argv[4])
+ready = Path(sys.argv[5])
+
+ready.touch()
+
+while not gate.exists():
+    time.sleep(0.02)
+
+try:
+    record(raw, ledger, now)
+    print("ISSUED")
+except ValueError as exc:
+    if "Duplicate forecast origin" not in str(exc):
+        raise
+    print("DUPLICATE")
+"""
+
+    processes = []
+    ready_files = [
+        tmp_path / "ready1",
+        tmp_path / "ready2"
+    ]
+
+    try:
+        for ready in ready_files:
+            processes.append(
+                subprocess.Popen(
+                    [
+                        sys.executable,
+                        "-c",
+                        worker,
+                        str(input_file),
+                        str(ledger),
+                        NOW.isoformat(),
+                        str(gate),
+                        str(ready)
+                    ],
+                    cwd=Path(__file__).resolve().parents[1],
+                    stdout=subprocess.PIPE,
+                    stderr=subprocess.PIPE,
+                    text=True
+                )
+            )
+
+        deadline = time.monotonic() + 30
+
+        while not all(p.exists() for p in ready_files):
+            assert time.monotonic() < deadline
+            time.sleep(0.05)
+
+        gate.touch()
+        outcomes = []
+
+        for process in processes:
+            stdout, stderr = process.communicate(timeout=60)
+            assert process.returncode == 0, stderr
+            outcomes.append(stdout.strip())
+
+        assert sorted(outcomes) == ["DUPLICATE", "ISSUED"]
+
+        events = [
+            json.loads(line)
+            for line in ledger.read_text().splitlines()
+        ]
+
+        assert len(events) == 1
+        assert events[0]["forecasts"]
+
+    finally:
+        for process in processes:
+            if process.poll() is None:
+                process.kill()
+                process.communicate()
