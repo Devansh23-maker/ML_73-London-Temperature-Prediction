@@ -5,6 +5,7 @@ COPY backend ./backend
 COPY frontend ./frontend
 COPY reports/v3 ./reports/v3
 COPY reports/v3.1 ./reports/v3.1
+COPY reports/v3.2 ./reports/v3.2
 COPY app.py ./
 COPY .streamlit/config.toml ./.streamlit/config.toml
 

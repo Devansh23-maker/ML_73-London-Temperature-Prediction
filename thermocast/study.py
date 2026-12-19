@@ -6,12 +6,12 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.stats import t
 from sklearn.ensemble import GradientBoostingRegressor
 from sklearn.model_selection import TimeSeriesSplit
 
 from scripts.weather_v3 import PARAMS, URL, lagged_candidates, validate
 from thermocast.data import TRAIN_END, load_snapshot
+from thermocast.evaluation import dm
 from thermocast.inference import block_test, climatology
 from thermocast.research import GROUPS, REFERENCE, development, estimator, predict
 
@@ -30,22 +30,6 @@ def daily_normal(train, dates):
     if result.isna().any():
         raise ValueError("Incomplete training calendar")
     return result
-
-
-def dm(gains, bandwidth=14):
-    """Two-sided DM on consecutive daily absolute-loss differences, h=1."""
-    d = np.asarray(gains, dtype=float)
-    n = len(d)
-    if d.ndim != 1 or not np.isfinite(d).all() or not 0 <= bandwidth < n:
-        raise ValueError("Invalid loss series or bandwidth")
-    z = d - d.mean()
-    variance = z @ z / n
-    for k in range(1, bandwidth + 1):
-        variance += 2 * (1 - k / (bandwidth + 1)) * (z[k:] @ z[:-k]) / n
-    if variance <= 0 or np.ptp(d) == 0:
-        return np.nan, np.nan
-    stat = d.mean() * np.sqrt((n - 1) / variance)
-    return stat, 2 * t.sf(abs(stat), n - 1)
 
 
 def inputs(archive):

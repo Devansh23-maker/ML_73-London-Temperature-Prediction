@@ -1,8 +1,18 @@
-# ThermoCast V3.1 · London temperature research
+# ThermoCast V3.2 · London temperature research
 
-[Review the experiments](docs/v3-report.md) · [Architecture](docs/architecture.md) · [Daily results](reports/v3/) · [Limitations](#limitations)
+[Research report](docs/v3.2-report.md) · [Results](reports/v3.2/summary.csv) · [Architecture](docs/architecture.md) · [Limitations](#limitations)
 
-**The Forecast page retains the locked V2 serving model.** This branch adds an interactive **V3 research** page to explore historical errors, uncertainty and direct 1-, 3- and 7-day forecasts. The API and Forecast page retain the locked V2 Ridge model.
+**Ridge penalties below 0.001 gave no practical advantage over unregularized Linear Regression.** On 3,650 historical dates per lead, the two approaches differed by less than 0.00000003 °C in mean absolute error. The API and Forecast page still use locked V2 Ridge (α = 100).
+
+| Lead | Persistence MAE (°C) | Linear Regression | Tiny Ridge | Full-grid Ridge |
+|---:|---:|---:|---:|---:|
+| 1 day | 1.4372 | 1.3652 | 1.3652 | 1.3655 |
+| 3 days | 2.3581 | 2.0170 | 2.0170 | 2.0241 |
+| 7 days | 2.8188 | 2.1871 | 2.1871 | 2.1961 |
+
+Open **V3 research** for comparative charts, paired errors and coefficient ranges. To replay the nested study offline after [setup](#run-the-research-branch), run `python -m thermocast.regularization --dm --output artifacts/replay-v32`. The optional Diebold–Mariano tests do not affect model selection.
+
+### Earlier research
 
 **[V3.1 results and reproduction](docs/v3.1-report.md)** — On 3,650 historical targets, scaled Ridge reached 1.330°C MAE with lagged London minima and maxima and 1.258°C with additional Open-Meteo archive predictors. V2 scored 1.378°C. The historical improvement is sensitive to observation availability. Actual release timestamps remain unverified. The prospective template stays disabled.
 
@@ -25,7 +35,7 @@ did not consistently improve performance at longer delays.
 The availability scenarios are simulations, not verified historical
 publication timestamps. V2 remains the serving model.
 
-**Engineering verification:** 50 automated tests passed locally,
+**Engineering verification:** 55 automated tests passed locally,
 including concurrent ledger writes, delayed feature alignment,
 training-label boundaries and dashboard integration.
 
@@ -53,7 +63,7 @@ python -m pytest -q
 python -m streamlit run app.py
 ~~~
 
-Regenerate the checked-in research CSVs offline in order. These commands write only under `reports/v3`.
+Regenerate the original V3 CSVs offline in order. These commands write only under `reports/v3`.
 
 ~~~bash
 python -m thermocast.research
@@ -838,6 +848,9 @@ See GitHub Actions for current automated test, Docker build and container artifa
 ---
 
 ## Limitations
+
+- V3.2 revisits development dates used in earlier feature searches. Its results are exploratory. Small differences between near-zero penalties and OLS are sensitive to numerical precision.
+- Multi-day errors overlap. The paired tests allow serial correlation but p-values are unadjusted across models and leads.
 
 - The model requires complete previous-day temperature observations.
 - Open-Meteo archive publication latency has not been verified.

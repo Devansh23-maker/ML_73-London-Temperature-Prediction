@@ -24,10 +24,6 @@ services:
     ports:
       - "127.0.0.1:8000:8000"
 
-    environment:
-      THERMOCAST_RUN: artifacts/ridge_v2
-      THERMOCAST_DATA: data/london_temperature.csv
-
     healthcheck:
       test:
         - CMD
@@ -60,5 +56,3 @@ services:
 
     environment:
       THERMOCAST_API_URL: http://api:8000
-      THERMOCAST_RUN: artifacts/ridge_v2
-      THERMOCAST_DATA: data/london_temperature.csv
