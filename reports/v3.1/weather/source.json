@@ -1,0 +1,22 @@
+{
+  "dataset_sha256": "4eadd74fa63dd898fdc3da1a7ab3feec9141a9bd2155f9cab6fb0877a7db4668",
+  "raw_sha256": "0dc004cfba01235dc664e37b07d07849b964f318b578fe287ba6e0857c79620f",
+  "audit": {
+    "rows": 4748,
+    "mismatches": 1151,
+    "mean_abs_delta": 0.02424178601516426,
+    "max_abs_delta": 0.10000000000000142
+  },
+  "request": {
+    "latitude": 51.5072,
+    "longitude": -0.1276,
+    "start_date": "2010-01-01",
+    "end_date": "2022-12-31",
+    "timezone": "Europe/London",
+    "daily": "pressure_msl_mean,wind_speed_10m_mean,precipitation_sum,cloud_cover_mean,shortwave_radiation_sum,temperature_2m_mean,temperature_2m_min,temperature_2m_max,wind_direction_10m_dominant"
+  },
+  "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+  "license_status": "Unverified",
+  "source": "Open-Meteo Historical Weather API, London, historical only",
+  "daily_sha256": "2c0dbbbdc88f03ec372f5052b233535e80f9ba44b433ba59415de8a7e680d3c4"
+}

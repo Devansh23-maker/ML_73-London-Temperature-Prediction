@@ -87,4 +87,26 @@ The research modules run offline. Streamlit reads the checked-in CSVs without fi
 
 For a target date t and lead h, observed inputs shift by h−1 additional days. Lag 1 therefore refers to t−h. Calendar features describe t. Calibration and validation each have h−1 purged label dates immediately before them. Each direct model keeps the same coefficients through calibration and scoring.
 
-The weather script has no path into training. The manual issuance template remains in docs/workflows outside GitHub Actions discovery. See the [review](v3-report.md) for input requirements and limitations.
+## V3.1 offline evaluation
+
+The [study](../thermocast/study.py) joins the verified development frame by target date to either shifted original extrema or validated archive fields. The archive path checks units, London grid proximity, daily completeness and temperature alignment against the original. A change above 0.11°C triggers review because the observed maximum was 0.1°C. This check never selects parameters. V3 predictions join only after fitting and checking target alignment.
+
+Inner chronological splits choose regularization or tree depth. Outer errors feed seasonal summaries, paired inference and fold scores. Only aggregate reports and model coefficients enter reports/v3.1. The research page reads these files. The API keeps the locked V2 bundle and has no dependency on archive availability.
+
+## Prospective ledger
+
+A trusted timestamped observation file feeds a separate cross-platform CLI. The CLI checks release times and complete London days, then fits direct Ridge models with fixed settings and a calibration holdout. A file lock serializes duplicate checks and append operations. Reconciliation appends observations and errors while preserving the original forecasts. The [disabled template](workflows/prospective.yml) lives outside GitHub workflow discovery and also sets the job condition to false. See the [protocol](v3.1-report.md#prospective-protocol) for storage assumptions.
+
+## Availability sensitivity research
+
+The thermocast/availability.py module evaluates simulated
+weather and temperature observation delays using the same five
+historical outer folds.
+
+Temperature availability determines the latest usable observation
+and the training-label exclusion gap.
+
+Aggregate reports feed the read-only Streamlit research page.
+No serving model replacement or live ingestion is involved.
+
+See [availability research](availability-report.md).

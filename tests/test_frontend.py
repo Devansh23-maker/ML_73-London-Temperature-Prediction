@@ -137,3 +137,43 @@ def test_dashboard_navigation(monkeypatch, page, heading):
         item.value == heading
         for item in at.subheader
     )
+
+
+def test_availability_dashboard(monkeypatch):
+    configure(monkeypatch)
+
+    at = AppTest.from_file(
+        Path(__file__).resolve().parents[1] / "app.py",
+        default_timeout=45
+    ).run()
+
+    at.sidebar.radio[0].set_value("V3 research").run()
+
+    assert_rendered(at)
+
+    assert any(
+        "Observation availability sensitivity" in item.value
+        for item in at.markdown
+    )
+
+    selector = next(
+        item for item in at.radio
+        if item.label == "Availability scenario"
+    )
+
+    first = at.dataframe[-1].value
+
+    assert len(first) == 6
+    assert (first["Temperature lag (days)"] == 1).all()
+
+    selector.set_value("All observations delayed").run()
+
+    assert_rendered(at)
+
+    second = at.dataframe[-1].value
+
+    assert len(second) == 6
+    assert (
+        second["Weather lag (days)"] ==
+        second["Temperature lag (days)"]
+    ).all()
