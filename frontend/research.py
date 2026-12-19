@@ -36,3 +36,20 @@ def render():
     sample = daily[daily.horizon == lead].tail(60).set_index("target")
     st.line_chart(sample[["actual", "prediction", "lower", "upper"]], y_label="°C")
     st.caption("Final 60 validation days. Coverage can change across seasons and future periods.")
+
+    st.markdown("#### V3.1 · One-day comparisons")
+    st.warning("Historical simulations only. Archive release times and licensing remain unverified. "
+               "V2 continues to serve forecasts.")
+    source = st.radio("Additional predictors", ["Original min/max", "Open-Meteo archive"], horizontal=True)
+    folder = REPORT.parent / "v3.1" / ("core" if source == "Original min/max" else "weather")
+    metrics = pd.read_csv(folder / "metrics.csv")
+    comparison = pd.read_csv(folder / "comparisons.csv")
+    gain = comparison.query("baseline == 'v2' and model == 'multivariate'").iloc[0]
+    st.write(f"Scaled multivariate Ridge reduced MAE by {gain.gain:.3f} °C versus V2 "
+             f"(95% block interval {gain.low:.3f} to {gain.high:.3f} °C).")
+    season = st.selectbox("Evaluation period", metrics.season.unique())
+    table = metrics.loc[metrics.season == season].drop(columns="season").sort_values("mae")
+    st.dataframe(table.round(3), hide_index=True, width="stretch")
+    st.caption("MAE and RMSE in °C. Skill is the percentage reduction in MAE versus persistence. "
+               "Daily and monthly use training climatology. Drop rows omit one archive group. "
+               "The interval above covers all seasons.")

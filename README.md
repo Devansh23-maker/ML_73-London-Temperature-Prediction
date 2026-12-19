@@ -1,10 +1,14 @@
-# ThermoCast V3 · London temperature research
+# ThermoCast V3.1 · London temperature research
 
 [Review the experiments](docs/v3-report.md) · [Architecture](docs/architecture.md) · [Daily results](reports/v3/) · [Limitations](#limitations)
 
 **The public application still runs V2.** This branch adds an interactive **V3 research** page to explore historical errors, uncertainty and direct 1-, 3- and 7-day forecasts. The API and Forecast page retain the locked V2 Ridge model.
 
-| One-day development evaluation | MAE (°C) |
+**[V3.1 results and reproduction](docs/v3.1-report.md)** — On 3,650 historical targets, scaled Ridge reached 1.330°C MAE with lagged London minima and maxima and 1.258°C with additional Open-Meteo archive predictors. V2 scored 1.378°C. Archive availability at issuance and current terms remain unresolved. The prospective template stays disabled.
+
+Run `python -m thermocast.study` after installing the development requirements to reproduce the repository-only comparison. The dashboard reads [saved summaries](reports/v3.1/).
+
+| V3 one-day development evaluation | MAE (°C) |
 |---|---:|
 | Training-only monthly climatology | 2.2928 |
 | Yesterday's temperature | 1.4372 |
@@ -774,7 +778,7 @@ See GitHub Actions for current automated test, Docker build and container artifa
 - Permutation importance does not establish causation.
 - V3 block tests describe development errors. Repeated exploration, seasonal dependence and shared training histories limit inference.
 - Intervals are empirically calibrated. Dependence and drift can change coverage.
-- The additional archive is isolated pending current licensing and release-time verification.
+- The additional archive is restricted to historical research pending current licensing and release-time verification.
 - V3 direct forecasts assume complete observations through the stated origin. A one-day data lead may already be underway at issuance.
 - Forecasts do not include future atmospheric predictions.
 - Independent prospective evaluation remains pending.

@@ -1,19 +1,26 @@
-name: Manual London forecast
-on: workflow_dispatch
+# Disabled template outside .github/workflows. Requires a trusted persistent runner.
+name: London prospective research
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 12 * * *'
 permissions:
   contents: read
+concurrency: london-prospective
 jobs:
   record:
-    runs-on: ubuntu-latest
+    if: false
+    runs-on: [self-hosted, linux, thermocast]
+    env:
+      STATE: /var/lib/thermocast
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
       - run: python -m pip install -r requirements-core.txt
-      - run: python -m scripts.prospective
-      - uses: actions/upload-artifact@v4
-        with:
-          name: issuance-${{ github.run_id }}-${{ github.run_attempt }}
-          path: issuance.json
-          if-no-files-found: error
+      - run: |
+          python -m scripts.prospective reconcile --input "$STATE/history.csv" --ledger "$STATE/events.jsonl"
+          python -m scripts.prospective issue --input "$STATE/history.csv" --ledger "$STATE/events.jsonl"
