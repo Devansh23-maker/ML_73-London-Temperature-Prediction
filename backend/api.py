@@ -1,6 +1,5 @@
 """FastAPI service. uvicorn backend.api:app --port 8000"""
 from datetime import date
-from pathlib import Path
 from functools import lru_cache
 import os
 import pandas as pd

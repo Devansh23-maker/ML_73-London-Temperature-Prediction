@@ -1,6 +1,7 @@
 """Expanding-window evaluation; model templates remain unfitted."""
 import numpy as np
 import pandas as pd
+from scipy.stats import t
 from sklearn.base import clone
 from sklearn.ensemble import (
     RandomForestRegressor,
@@ -130,3 +131,23 @@ def evaluate_period(frame, fitted, name):
     baseline = result.loc[result.Model.eq('Persistence'), 'MAE'].item()
     result['Improvement_Percent'] = (baseline - result.MAE) / baseline * 100 if baseline > 0 else np.nan
     return result, pd.concat(all_preds, ignore_index=True)
+
+
+def dm(gains, bandwidth=14, *, horizon=1):
+    """Two-sided DM on consecutive daily absolute-loss differences, HLN correction."""
+    d = np.asarray(gains, dtype=float)
+    n = d.size
+    if (d.ndim != 1 or not np.isfinite(d).all()
+            or not isinstance(horizon, (int, np.integer))
+            or not isinstance(bandwidth, (int, np.integer))
+            or not 1 <= horizon < n or not horizon - 1 <= bandwidth < n):
+        raise ValueError("Invalid loss series or bandwidth")
+    z = d - d.mean()
+    variance = z @ z / n
+    for k in range(1, bandwidth + 1):
+        variance += 2 * (1 - k / (bandwidth + 1)) * (z[k:] @ z[:-k]) / n
+    if variance <= 0 or np.ptp(d) == 0:
+        return np.nan, np.nan
+    correction = (n - horizon) * (n - horizon + 1) / n
+    stat = d.mean() * np.sqrt(correction / variance)
+    return stat, 2 * t.sf(abs(stat), n - 1)

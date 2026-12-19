@@ -12,14 +12,14 @@ import pandas as pd
 from sklearn.base import clone
 from thermocast.data import load_snapshot, feature_frame, FEATURES, TRAIN_END, BENCHMARK_END
 from thermocast.predict import load_run
-from thermocast.evaluation import model_templates, walk_forward, summarize, select_champion, evaluate_period
+from thermocast.evaluation import dm, model_templates, walk_forward, summarize, select_champion, evaluate_period
 
 
 def write_json(path, value):
     path.write_text(json.dumps(value, indent=2, allow_nan=False, default=str) + '\n', encoding='utf-8')
 
 
-def train_run(history, fingerprint, output, advanced=False, track=False, explain=False, templates=None, benchmark=True):
+def train_run(history, fingerprint, output, advanced=False, track=False, explain=False, templates=None, benchmark=True, dm_test=False):
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
     if any(output.iterdir()):
@@ -37,6 +37,18 @@ def train_run(history, fingerprint, output, advanced=False, track=False, explain
     folds.to_csv(output / 'folds.csv', index=False)
     summary.to_csv(output / 'validation_summary.csv', index=False)
     improvements.to_csv(output / 'fold_improvement.csv')
+    if dm_test:
+        losses = predictions.assign(loss=(predictions.Actual - predictions.Predicted).abs())
+        daily = losses.pivot(index="Date", columns="Model", values="loss")
+        if not daily.index.to_series().diff().dropna().eq(pd.Timedelta(days=1)).all():
+            raise ValueError("DM requires consecutive days")
+        comparisons = []
+        for model in daily.columns.drop("Persistence"):
+            gain = daily.Persistence - daily[model]
+            stat, p = dm(gain)
+            comparisons.append(dict(model=model, baseline="Persistence", gain=gain.mean(),
+                                    dm=stat, p_value=p))
+        pd.DataFrame(comparisons).to_csv(output / 'dm.csv', index=False)
     # Record the exact fitted artifact and selection before touching benchmark targets.
     joblib.dump({'model': fitted, 'name': name, 'features': FEATURES}, output / 'model.joblib')
     versions = {p: md.version(p) for p in ['numpy', 'pandas', 'scikit-learn', 'joblib']}
@@ -82,7 +94,8 @@ def run_pipeline(
     track=False,
     explain=False,
     templates=None,
-    benchmark=True
+    benchmark=True,
+    dm_test=False
 ):
     """Execute and verify the complete training workflow."""
 
@@ -98,7 +111,8 @@ def run_pipeline(
         track=track,
         explain=explain,
         templates=templates,
-        benchmark=benchmark
+        benchmark=benchmark,
+        dm_test=dm_test
     )
 
     # Stage 3: Reload and verify the generated model artifact.
@@ -123,6 +137,7 @@ def main():
     action='store_true',
     help='Evaluate Ridge and Gradient Boosting configurations on development only.'
 )
+    p.add_argument('--dm', action='store_true', help='Compare development absolute losses with persistence.')
     p.add_argument('--track', action='store_true', help='Log run to MLflow (optional dependency).')
     p.add_argument('--explain', action='store_true', help='Save development SHAP summary (optional dependency).')
     p.add_argument('--no-benchmark', action='store_true', help='Skip historical scoring.')
@@ -134,6 +149,7 @@ def main():
         download=args.download,
         track=args.track,
         explain=args.explain,
+        dm_test=args.dm,
         benchmark=not args.no_benchmark
     )
     print(summary.round(4).to_string(index=False))

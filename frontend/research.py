@@ -8,6 +8,8 @@ from thermocast.research import REPORT
 def render():
     st.subheader("V3 research")
     st.caption("London · 2013–2022 development folds · historical simulation only")
+    regularization_panel()
+    st.markdown("#### V3 · One-day results")
     seasonal = pd.read_csv(REPORT / "seasonal.csv")
     overall = seasonal[seasonal.season == "all"].set_index("model")
     columns = st.columns(3)
@@ -95,7 +97,7 @@ def render():
     st.line_chart(
         chart,
         x_label="Assumed observation lag (days)",
-        y_label="MAE (?C)"
+        y_label="MAE (°C)"
     )
 
     table = selected.rename(columns={
@@ -120,3 +122,31 @@ def render():
         "At longer delays, Compact Ridge can outperform "
         "Weather Ridge. V2 remains the serving model."
     )
+
+def regularization_panel():
+    folder = REPORT.parent / "v3.2"
+    st.markdown("#### V3.2 · Does regularization help?")
+    st.caption("Direct forecasts on the same 3,650 targets per lead. "
+               "OLS is unregularized Linear Regression. Ridge uses the full alpha grid.")
+    summary = pd.read_csv(folder / "summary.csv")
+    mae = summary.pivot(index="horizon", columns="model", values="mae")
+    mae.index = [f"{h} day" if h == 1 else f"{h} days" for h in mae.index]
+    st.bar_chart(mae[["persistence", "ols", "ridge"]], stack=False, sort=False,
+                 y_label="MAE (°C)")
+    daily = pd.read_csv(folder / "forecasts.csv", parse_dates=["target"])
+    model = st.selectbox("Compare leads for", ["ols", "ridge", "tiny", "persistence"])
+    chart = daily.pivot(index="target", columns="horizon", values=model).tail(60)
+    chart.columns = [f"{h}-day" for h in chart.columns]
+    chart["Actual"] = daily[daily.horizon == 1].set_index("target").actual
+    st.line_chart(chart, y_label="Mean temperature (°C)")
+    st.caption("Final 60 target dates. Each line uses a different observation cutoff. "
+               "Tiny Ridge searches only penalties below 0.001 and nearly matches OLS.")
+    with st.expander("Paired errors and coefficient stability"):
+        st.dataframe(summary, hide_index=True, width="stretch")
+        st.caption("Positive gain means lower MAE than OLS. DM p-values are exploratory "
+                   "and unadjusted. Blank cells indicate unavailable comparisons.")
+        weights = pd.read_csv(folder / "coefficients.csv")
+        ranges = weights.groupby(["horizon", "model", "feature"]).per_unit.agg(["min", "max"])
+        st.dataframe(ranges.reset_index().round(4), hide_index=True, width="stretch")
+        st.caption("Range over five folds in °C per input unit, holding other features fixed. "
+                   "lag_1 is the latest observation at the origin. Correlated lags share information.")
