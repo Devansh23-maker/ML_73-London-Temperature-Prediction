@@ -198,7 +198,8 @@ def main():
                 "Model Evaluation",
                 "Feature Importance",
                 "Methodology",
-                "V3 research"
+                "V3 research",
+                "Prospective validation"
             ],
 
             label_visibility="collapsed"
@@ -291,7 +292,10 @@ def main():
     # 6. FORECAST PAGE
     # ============================================================
 
-    if page == "V3 research":
+    if page == "Prospective validation":
+        from frontend.prospective import render
+        render()
+    elif page == "V3 research":
         from frontend.research import render
         render()
 

@@ -17,3 +17,5 @@ artifacts/*
 
 data/*
 !data/london_temperature.csv
+
+*.sqlite*

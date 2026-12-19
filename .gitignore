@@ -24,3 +24,5 @@ data/*
 !data/london_temperature.csv
 !data/london_temperature_2026.csv
 !data/london_temperature_2026_source.json
+
+*.sqlite*

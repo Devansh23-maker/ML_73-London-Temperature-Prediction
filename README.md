@@ -1,4 +1,14 @@
-# ThermoCast V3.2 · London temperature research
+# ThermoCast V4 · Prospective forecast validation
+
+**Collection is disabled. No prospective results are included.** The Forecast page and API still use locked V2 Ridge. All V3 results below are historical experiments. Test fixtures are synthetic and temporary.
+
+[Frozen evaluation protocol](docs/v4-protocol.md) · [Source audit, recovery and activation](docs/v4-operations.md)
+
+Open **Prospective validation** in Streamlit to view a trusted read-only ledger. With no ledger connected the page stays empty. V4 measures forecast time to London midnight separately from days since the latest available observation. A completed yesterday cannot support a future one-day target today. The primary endpoint is seven-day paired MAE gain versus persistence.
+
+Run `python -m pytest -q` after installing requirements-dev.txt. CI exercises offline initialization without accessing the weather service. No scheduled job is active.
+
+## ThermoCast V3.2 · London temperature research
 
 [Research report](docs/v3.2-report.md) · [Results](reports/v3.2/summary.csv) · [Architecture](docs/architecture.md) · [Limitations](#limitations)
 
@@ -35,7 +45,7 @@ did not consistently improve performance at longer delays.
 The availability scenarios are simulations, not verified historical
 publication timestamps. V2 remains the serving model.
 
-**Engineering verification:** 55 automated tests passed locally,
+**V3.2 verification:** 55 automated tests passed locally,
 including concurrent ledger writes, delayed feature alignment,
 training-label boundaries and dashboard integration.
 

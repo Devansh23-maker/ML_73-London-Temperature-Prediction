@@ -1,0 +1,10 @@
+[Unit]
+Description=ThermoCast V4 UTC noon window
+
+[Timer]
+OnCalendar=*-*-* 12:15:00 UTC
+AccuracySec=1min
+Persistent=false
+
+[Install]
+WantedBy=timers.target
