@@ -338,6 +338,12 @@ Ridge Regression with alpha = 100 was selected because it achieved:
 Model parameters, feature order, dataset fingerprints and the fitted
 model artifact are saved in the selected run directory.
 
+> **Note on the run directory name:** the selected run lives in
+> `artifacts/advanced_gb_v2/`. Despite the `gb` in its name, it contains
+> the selected **Ridge Regression (alpha = 100)** model, produced by the
+> `--advanced` model comparison. The name is kept because the API,
+> Dockerfile, `compose.yaml` and CI workflow all reference this path.
+
 The selection record provides application-level reproducibility and
 integrity checks. It is not an independently timestamped audit trail.
 
@@ -486,7 +492,7 @@ Optional dependency configurations are maintained separately.
 ## Project Structure
 
 ```text
-ThermoCast-V2/
+ML_73-London-Temperature-Prediction/
 |
 |-- frontend/
 |   |-- dashboard.py
@@ -519,9 +525,18 @@ ThermoCast-V2/
 |   |-- download_2026.py
 |   |-- explain_ridge.py
 |   |-- check_api.py
+|   |-- prospective.py
+|   |-- weather_v3.py
 |
 |-- data/
 |-- artifacts/
+|   |-- advanced_gb_v2/        # selected Ridge run (see note above)
+|   |-- retrospective_2026/
+|
+|-- reports/
+|   |-- v3/
+|   |-- v3.1/
+|
 |-- tests/
 |   |-- test_thermocast.py
 |   |-- test_frontend.py
@@ -532,7 +547,11 @@ ThermoCast-V2/
 |
 |-- docs/
 |   |-- architecture.md
+|   |-- availability-report.md
+|   |-- v3-report.md
+|   |-- v3.1-report.md
 |   |-- screenshots/
+|   |-- workflows/             # disabled prospective workflow template
 |
 |-- legacy/
 |   |-- ML.ipynb
@@ -778,6 +797,26 @@ Alternatively, start the Streamlit dashboard in local inference mode:
 
 ```bash
 docker run --rm -p 127.0.0.1:8501:8501 thermocast:v2 python -m streamlit run app.py --server.address=0.0.0.0
+```
+
+### Docker Compose
+
+`compose.yaml` starts the API and the dashboard together. The dashboard
+waits until the API health check passes, then calls it at
+`http://api:8000`.
+
+```bash
+docker compose up --build
+```
+
+- API: http://127.0.0.1:8000/docs
+- Dashboard: http://127.0.0.1:8501
+
+To reproduce training into `artifacts/reproduction`, run the optional
+training profile:
+
+```bash
+docker compose --profile training run --rm train
 ```
 
 The container configuration includes pinned application dependencies,
