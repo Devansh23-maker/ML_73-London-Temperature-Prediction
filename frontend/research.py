@@ -38,7 +38,7 @@ def render():
     st.caption("Final 60 validation days. Coverage can change across seasons and future periods.")
 
     st.markdown("#### V3.1 · One-day comparisons")
-    st.warning("Historical simulations only. Archive release times and licensing remain unverified. "
+    st.warning("Historical simulations only. Archive release times at forecast issuance remain unverified. "
                "V2 continues to serve forecasts.")
     source = st.radio("Additional predictors", ["Original min/max", "Open-Meteo archive"], horizontal=True)
     folder = REPORT.parent / "v3.1" / ("core" if source == "Original min/max" else "weather")
@@ -53,3 +53,70 @@ def render():
     st.caption("MAE and RMSE in °C. Skill is the percentage reduction in MAE versus persistence. "
                "Daily and monthly use training climatology. Drop rows omit one archive group. "
                "The interval above covers all seasons.")
+
+
+    st.markdown("#### Observation availability sensitivity")
+
+    st.caption(
+        "Experimental results across 3,650 historical dates. "
+        "Observation delays are simulated, not verified release timestamps."
+    )
+
+    availability = pd.read_csv(
+        REPORT.parent / "v3.1" / "availability" / "summary.csv"
+    )
+
+    scenario = st.radio(
+        "Availability scenario",
+        [
+            "Only weather predictors delayed",
+            "All observations delayed"
+        ],
+        horizontal=True
+    )
+
+    if scenario == "Only weather predictors delayed":
+        selected = availability[
+            availability.temperature_lag == 1
+        ].copy()
+    else:
+        selected = availability[
+            availability.temperature_lag == availability.weather_lag
+        ].copy()
+
+    chart = selected.set_index("weather_lag")[
+        ["persistence", "compact", "weather_ridge"]
+    ].rename(columns={
+        "persistence": "Persistence",
+        "compact": "Compact Ridge",
+        "weather_ridge": "Weather Ridge"
+    })
+
+    st.line_chart(
+        chart,
+        x_label="Assumed observation lag (days)",
+        y_label="MAE (?C)"
+    )
+
+    table = selected.rename(columns={
+        "weather_lag": "Weather lag (days)",
+        "temperature_lag": "Temperature lag (days)",
+        "persistence": "Persistence MAE",
+        "compact": "Compact Ridge MAE",
+        "weather_ridge": "Weather Ridge MAE",
+        "weather_gain_pct": "Gain vs persistence (%)",
+        "gain_over_compact": "MAE gain vs compact"
+    })
+
+    st.dataframe(
+        table.round(4),
+        hide_index=True,
+        width="stretch"
+    )
+
+    st.info(
+        "Additional weather predictors provide their largest "
+        "historical benefit at a one-day lag. "
+        "At longer delays, Compact Ridge can outperform "
+        "Weather Ridge. V2 remains the serving model."
+    )

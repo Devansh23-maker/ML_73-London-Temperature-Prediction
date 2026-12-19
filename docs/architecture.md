@@ -95,4 +95,18 @@ Inner chronological splits choose regularization or tree depth. Outer errors fee
 
 ## Prospective ledger
 
-A trusted timestamped observation file feeds a separate Linux CLI. The CLI checks release times and complete London days, then fits direct Ridge models with fixed settings and a calibration holdout. A file lock serializes duplicate checks and append operations. Reconciliation appends observations and errors while preserving the original forecasts. The [disabled template](workflows/prospective.yml) lives outside GitHub workflow discovery and also sets the job condition to false. See the [protocol](v3.1-report.md#prospective-protocol) for storage assumptions.
+A trusted timestamped observation file feeds a separate cross-platform CLI. The CLI checks release times and complete London days, then fits direct Ridge models with fixed settings and a calibration holdout. A file lock serializes duplicate checks and append operations. Reconciliation appends observations and errors while preserving the original forecasts. The [disabled template](workflows/prospective.yml) lives outside GitHub workflow discovery and also sets the job condition to false. See the [protocol](v3.1-report.md#prospective-protocol) for storage assumptions.
+
+## Availability sensitivity research
+
+The thermocast/availability.py module evaluates simulated
+weather and temperature observation delays using the same five
+historical outer folds.
+
+Temperature availability determines the latest usable observation
+and the training-label exclusion gap.
+
+Aggregate reports feed the read-only Streamlit research page.
+No serving model replacement or live ingestion is involved.
+
+See [availability research](availability-report.md).

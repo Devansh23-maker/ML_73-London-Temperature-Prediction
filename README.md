@@ -2,9 +2,35 @@
 
 [Review the experiments](docs/v3-report.md) · [Architecture](docs/architecture.md) · [Daily results](reports/v3/) · [Limitations](#limitations)
 
-**The public application still runs V2.** This branch adds an interactive **V3 research** page to explore historical errors, uncertainty and direct 1-, 3- and 7-day forecasts. The API and Forecast page retain the locked V2 Ridge model.
+**The Forecast page retains the locked V2 serving model.** This branch adds an interactive **V3 research** page to explore historical errors, uncertainty and direct 1-, 3- and 7-day forecasts. The API and Forecast page retain the locked V2 Ridge model.
 
-**[V3.1 results and reproduction](docs/v3.1-report.md)** — On 3,650 historical targets, scaled Ridge reached 1.330°C MAE with lagged London minima and maxima and 1.258°C with additional Open-Meteo archive predictors. V2 scored 1.378°C. Archive availability at issuance and current terms remain unresolved. The prospective template stays disabled.
+**[V3.1 results and reproduction](docs/v3.1-report.md)** — On 3,650 historical targets, scaled Ridge reached 1.330°C MAE with lagged London minima and maxima and 1.258°C with additional Open-Meteo archive predictors. V2 scored 1.378°C. The historical improvement is sensitive to observation availability. Actual release timestamps remain unverified. The prospective template stays disabled.
+
+### Observation availability sensitivity
+
+Evaluated 11 availability scenarios across the same 3,650 historical
+targets using nested chronological validation.
+
+| Weather lag | Temperature lag | Weather Ridge MAE (C) |
+|---:|---:|---:|
+| 1 day | 1 day | 1.2582 |
+| 2 days | 1 day | 1.3590 |
+| 3 days | 1 day | 1.3718 |
+| 6 days | 1 day | 1.3693 |
+
+Compact Ridge achieved 1.3652 C when previous-day temperature
+observations were assumed available. The extra weather predictors
+did not consistently improve performance at longer delays.
+
+The availability scenarios are simulations, not verified historical
+publication timestamps. V2 remains the serving model.
+
+**Engineering verification:** 50 automated tests passed locally,
+including concurrent ledger writes, delayed feature alignment,
+training-label boundaries and dashboard integration.
+
+See the [availability research report](docs/availability-report.md)
+and [experiment summaries](reports/v3.1/availability/).
 
 Run `python -m thermocast.study` after installing the development requirements to reproduce the repository-only comparison. The dashboard reads [saved summaries](reports/v3.1/).
 
@@ -467,6 +493,7 @@ ThermoCast-V2/
 |   |-- client.py
 |   |-- charts.py
 |   |-- components.py
+|   |-- research.py
 |
 |-- backend/
 |   |-- api.py
@@ -480,6 +507,11 @@ ThermoCast-V2/
 |   |-- predict.py
 |   |-- explain.py
 |   |-- fresh.py
+|   |-- research.py
+|   |-- study.py
+|   |-- horizons.py
+|   |-- inference.py
+|   |-- availability.py
 |
 |-- scripts/
 |   |-- benchmark_ridge.py
@@ -494,6 +526,9 @@ ThermoCast-V2/
 |   |-- test_thermocast.py
 |   |-- test_frontend.py
 |   |-- test_pipeline.py
+|   |-- test_v3.py
+|   |-- test_study.py
+|   |-- test_availability.py
 |
 |-- docs/
 |   |-- architecture.md
@@ -778,7 +813,7 @@ See GitHub Actions for current automated test, Docker build and container artifa
 - Permutation importance does not establish causation.
 - V3 block tests describe development errors. Repeated exploration, seasonal dependence and shared training histories limit inference.
 - Intervals are empirically calibrated. Dependence and drift can change coverage.
-- The additional archive is restricted to historical research pending current licensing and release-time verification.
+- The additional archive is used for historical research only. Public licensing documentation was reviewed, but historical release timestamps remain unverified.
 - V3 direct forecasts assume complete observations through the stated origin. A one-day data lead may already be underway at issuance.
 - Forecasts do not include future atmospheric predictions.
 - Independent prospective evaluation remains pending.
