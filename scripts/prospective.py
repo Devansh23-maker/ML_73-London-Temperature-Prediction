@@ -1,4 +1,5 @@
 """Manual research ledger. Only issue for London dates strictly in the future."""
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from hashlib import sha256
 import json
@@ -64,14 +65,39 @@ def available(raw, now):
     return validate_history(frame)
 
 
+@contextmanager
+def ledger_lock(path):
+    """Cross-platform exclusive lock for the forecast ledger."""
+    lock_path = path.with_name(path.name + ".lock")
+
+    with lock_path.open("a+b") as lock:
+        lock.seek(0)
+
+        if os.name == "nt":
+            import msvcrt
+
+            msvcrt.locking(lock.fileno(), msvcrt.LK_LOCK, 1)
+            try:
+                yield
+            finally:
+                lock.seek(0)
+                msvcrt.locking(lock.fileno(), msvcrt.LK_UNLCK, 1)
+        else:
+            import fcntl
+
+            fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
+            try:
+                yield
+            finally:
+                fcntl.flock(lock.fileno(), fcntl.LOCK_UN)
+
+
 def record(raw, path, now, reconcile=False):
-    """One local Linux writer at a time. Append a whole batch under the lock."""
-    import fcntl
+    """Append a whole batch under a cross-platform lock."""
 
     history = available(raw, now)
     digest = sha256(raw).hexdigest()
-    with path.open("a+", encoding="utf8") as log:
-        fcntl.flock(log, fcntl.LOCK_EX)
+    with ledger_lock(path), path.open("a+", encoding="utf8") as log:
         log.seek(0)
         events = [json.loads(line) for line in log]
         issued = {e["origin"]: e for e in events if "forecasts" in e}
