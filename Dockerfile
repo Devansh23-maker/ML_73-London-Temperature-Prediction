@@ -10,7 +10,7 @@ COPY .streamlit/config.toml ./.streamlit/config.toml
 
 COPY data/london_temperature.csv ./data/london_temperature.csv
 
-COPY artifacts/advanced_gb_v2 ./artifacts/advanced_gb_v2
+COPY artifacts/ridge_v2 ./artifacts/ridge_v2
 COPY artifacts/retrospective_2026 ./artifacts/retrospective_2026
 
 FROM python:3.13-slim
@@ -19,7 +19,7 @@ WORKDIR /app
 
 ENV PYTHONUNBUFFERED=1 \
     PIP_NO_CACHE_DIR=1 \
-    THERMOCAST_RUN=artifacts/advanced_gb_v2 \
+    THERMOCAST_RUN=artifacts/ridge_v2 \
     THERMOCAST_DATA=data/london_temperature.csv
 
 COPY requirements-core.txt requirements.txt ./

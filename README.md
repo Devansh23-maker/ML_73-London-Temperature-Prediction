@@ -336,13 +336,8 @@ Ridge Regression with alpha = 100 was selected because it achieved:
 - Consistent configuration across subsequent evaluation stages.
 
 Model parameters, feature order, dataset fingerprints and the fitted
-model artifact are saved in the selected run directory.
-
-> **Note on the run directory name:** the selected run lives in
-> `artifacts/advanced_gb_v2/`. Despite the `gb` in its name, it contains
-> the selected **Ridge Regression (alpha = 100)** model, produced by the
-> `--advanced` model comparison. The name is kept because the API,
-> Dockerfile, `compose.yaml` and CI workflow all reference this path.
+model artifact are saved in the selected run directory,
+`artifacts/ridge_v2/`.
 
 The selection record provides application-level reproducibility and
 integrity checks. It is not an independently timestamped audit trail.
@@ -530,7 +525,7 @@ ML_73-London-Temperature-Prediction/
 |
 |-- data/
 |-- artifacts/
-|   |-- advanced_gb_v2/        # selected Ridge run (see note above)
+|   |-- ridge_v2/              # selected Ridge (alpha = 100) run
 |   |-- retrospective_2026/
 |
 |-- reports/
@@ -617,7 +612,7 @@ Only load trusted model artifacts.
 In PowerShell:
 
 ```powershell
-$env:THERMOCAST_RUN = "artifacts/advanced_gb_v2"
+$env:THERMOCAST_RUN = "artifacts/ridge_v2"
 
 .\.venv\Scripts\python.exe -m uvicorn backend.api:app --port 8000
 ```
@@ -632,7 +627,7 @@ Open:
 Open another PowerShell terminal in the project root.
 
 ```powershell
-$env:THERMOCAST_RUN = "artifacts/advanced_gb_v2"
+$env:THERMOCAST_RUN = "artifacts/ridge_v2"
 
 $env:THERMOCAST_API_URL = "http://127.0.0.1:8000"
 

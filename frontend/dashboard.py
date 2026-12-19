@@ -33,7 +33,7 @@ def main():
     RUN_DIR = Path(
         os.getenv(
             "THERMOCAST_RUN",
-            "artifacts/advanced_gb_v2"
+            "artifacts/ridge_v2"
         )
     )
 

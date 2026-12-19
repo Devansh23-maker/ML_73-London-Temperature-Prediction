@@ -62,7 +62,7 @@ jobs:
           from pathlib import Path
           from thermocast.predict import load_run
           from thermocast.data import load_snapshot
-          bundle, lock = load_run(Path('artifacts/advanced_gb_v2'))
+          bundle, lock = load_run(Path('artifacts/ridge_v2'))
           history, fingerprint = load_snapshot('data/london_temperature.csv')
           assert bundle['name'] == 'Ridge alpha=100.0'
           assert fingerprint == lock['dataset_sha256']

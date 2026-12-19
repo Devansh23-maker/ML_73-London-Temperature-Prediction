@@ -26,7 +26,7 @@ from thermocast.evaluation import evaluate_period
 # 1. DEFINE INPUT AND OUTPUT PATHS
 # ============================================================
 
-run_dir = Path("artifacts/advanced_gb_v2")
+run_dir = Path("artifacts/ridge_v2")
 
 output_dir = Path(
     "artifacts/retrospective_2026"

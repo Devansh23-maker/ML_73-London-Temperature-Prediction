@@ -18,7 +18,7 @@ from thermocast.evaluation import evaluate_period
 
 # 1. Load previously trained Ridge model
 
-run_dir = Path("artifacts/advanced_gb_v2")
+run_dir = Path("artifacts/ridge_v2")
 
 bundle, lock = load_run(run_dir)
 
