@@ -68,3 +68,14 @@ jobs:
           assert fingerprint == lock['dataset_sha256']
           print('PASS: Container model and dataset verified.')
           "
+
+      - name: Verify offline V4 initialization, reproducibility and backup
+        run: |
+          docker run --rm --network none -e OPENBLAS_NUM_THREADS=1 thermocast:ci sh -ec '
+            python -m thermocast.prospective init /tmp/first.sqlite > /tmp/first.json
+            python -m thermocast.prospective init /tmp/second.sqlite > /tmp/second.json
+            diff /tmp/first.json /tmp/second.json
+            python -m thermocast.prospective backup /tmp/first.sqlite --destination /tmp/backup.sqlite
+            python -m thermocast.prospective report /tmp/backup.sqlite > /tmp/restored.json
+            diff /tmp/first.json /tmp/restored.json
+          '

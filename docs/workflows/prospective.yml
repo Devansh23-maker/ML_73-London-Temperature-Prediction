@@ -1,3 +1,4 @@
+# Legacy manual V3 template. Do not activate for V4. See docs/v4-operations.md.
 # Disabled template outside .github/workflows. Requires a trusted persistent runner.
 name: London prospective research
 on:

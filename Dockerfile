@@ -1,6 +1,8 @@
 FROM scratch AS application
 WORKDIR /app
 COPY thermocast ./thermocast
+COPY scripts ./scripts
+COPY docs/v4-protocol.md ./docs/v4-protocol.md
 COPY backend ./backend
 COPY frontend ./frontend
 COPY reports/v3 ./reports/v3

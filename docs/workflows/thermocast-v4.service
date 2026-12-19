@@ -1,0 +1,28 @@
+[Unit]
+Description=ThermoCast V4 daily prospective cycle
+After=network-online.target time-sync.target
+Wants=network-online.target time-sync.target
+ConditionPathExists=/etc/thermocast/v4-approved
+
+[Service]
+Type=oneshot
+User=thermocast
+WorkingDirectory=/opt/thermocast
+StateDirectory=thermocast
+StateDirectoryMode=0700
+UMask=0077
+Environment=OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+ExecStartPre=/bin/sh -ec 'test "$(/usr/bin/timedatectl show -p NTPSynchronized --value)" = yes'
+ExecStart=/usr/bin/env /opt/thermocast/.venv/bin/python -m thermocast.prospective cycle /var/lib/thermocast/live.sqlite
+ExecStartPost=/bin/sh -ec 'exec /opt/thermocast/.venv/bin/python -m thermocast.prospective backup /var/lib/thermocast/live.sqlite --destination /var/lib/thermocast/$(date -u +%%F).sqlite'
+TimeoutStartSec=10min
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX

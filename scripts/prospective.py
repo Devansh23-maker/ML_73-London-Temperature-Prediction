@@ -16,7 +16,23 @@ from thermocast.horizons import HORIZONS, direct, partition, radius
 from thermocast.research import REFERENCE, development, estimator, GROUPS
 
 
-def issue(history, now):
+def frozen_models():
+    """Same development-only recipe for the manual and V4 ledgers."""
+    dev, digest = development()
+    models = {}
+    for h in HORIZONS:
+        fit, cal = partition(direct(dev, h), h)
+        group, scaled, alpha = REFERENCE
+        cols = GROUPS[group]
+        model = estimator(scaled, alpha).fit(fit[cols], fit.mean_temp)
+        q = float(radius(cal.mean_temp - model.predict(cal[cols])))
+        params = [h, cols, model.coef_.tolist(), float(model.intercept_), q]
+        model_id = sha256(json.dumps(params).encode()).hexdigest()
+        models[h] = model, cols, q, model_id
+    return models, digest
+
+
+def issue(history, now, *, frozen=None):
     if now.utcoffset() is None:
         raise ValueError("Timezone required")
     now = now.astimezone(timezone.utc)
@@ -25,7 +41,7 @@ def issue(history, now):
     origin = history.date.iloc[-1]
     if len(history) < 365 or origin >= today or origin < TRAIN_END:
         raise ValueError("Require at least 365 complete past London days")
-    dev, digest = development()
+    models, digest = frozen or frozen_models()
     records = []
     for h in HORIZONS:
         target = origin + pd.Timedelta(days=h)
@@ -34,14 +50,8 @@ def issue(history, now):
         # Placeholders supply calendar dates only. Shifted observations stop at origin.
         future = pd.DataFrame(dict(date=pd.date_range(origin, periods=h+1)[1:], mean_temp=0.0))
         inputs = direct(feature_frame(pd.concat([history.tail(365), future])), h).tail(1)
-        fit, cal = partition(direct(dev, h), h)
-        group, scaled, alpha = REFERENCE
-        cols = GROUPS[group]
-        model = estimator(scaled, alpha).fit(fit[cols], fit.mean_temp)
-        q = float(radius(cal.mean_temp - model.predict(cal[cols])))
+        model, cols, q, model_id = models[h]
         point = float(model.predict(inputs[cols])[0])
-        params = [h, cols, model.coef_.tolist(), float(model.intercept_), q]
-        model_id = sha256(json.dumps(params).encode()).hexdigest()
         records.append(dict(target=str(target.date()), lead_from_observation=h,
                             model_sha256=model_id, prediction=point, lower=point-q, upper=point+q,
                             persistence=float(history.mean_temp.iloc[-1])))
