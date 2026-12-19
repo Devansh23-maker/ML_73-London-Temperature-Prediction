@@ -1,5 +1,39 @@
+# ThermoCast V3 · London temperature research
 
-# ThermoCast V2
+[Review the experiments](docs/v3-report.md) · [Architecture](docs/architecture.md) · [Daily results](reports/v3/) · [Limitations](#limitations)
+
+**The public application still runs V2.** This branch adds an interactive **V3 research** page to explore historical errors, uncertainty and direct 1-, 3- and 7-day forecasts. The API and Forecast page retain the locked V2 Ridge model.
+
+| One-day development evaluation | MAE (°C) |
+|---|---:|
+| Training-only monthly climatology | 2.2928 |
+| Yesterday's temperature | 1.4372 |
+| V2 Ridge replay | 1.3785 |
+| Nested Ridge selection | 1.3676 |
+
+Each of five outer folds contains 730 daily targets. Nested selection beat persistence in five folds and V2 in two. The small pooled gain over V2 depends heavily on the earliest fold. No V3 model has been promoted. No prospective results exist.
+
+### Run the research branch
+
+From the repository root in a Python 3.13 virtual environment, install dependencies and open **V3 research** in the sidebar.
+
+~~~bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python -m streamlit run app.py
+~~~
+
+Regenerate the checked-in research CSVs offline in order. These commands write only under `reports/v3`.
+
+~~~bash
+python -m thermocast.research
+python -m thermocast.inference
+python -m thermocast.horizons
+~~~
+
+The sections below document the preserved V2 application and its historical evidence. See the [V3 review](docs/v3-report.md) for the separate experiments and reproduction checks.
+
+## V2 serving application
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B)](https://thermocast-v2.streamlit.app/)
 
@@ -46,7 +80,7 @@ Evaluation of the locked Ridge model on 334 daily observations from January to N
 
 ---
 
-## Project Highlights
+## V2 project highlights
 
 | Metric | Result |
 |---|---:|
@@ -80,7 +114,7 @@ available.
 
 ---
 
-## Final Model Performance
+## V2 model performance
 
 | Evaluation period | MAE (°C) | RMSE (°C) | R² | Improvement over persistence |
 |---|---:|---:|---:|---:|
@@ -88,7 +122,7 @@ available.
 | Historical benchmark (2023-2025) | 1.4238 | 1.8493 | 0.8892 | 7.37% |
 | Additional retrospective evaluation (Jan-Nov 2026) | 1.5092 | 1.9219 | 0.9152 | 5.23% |
 
-Development validation metrics are averages across five folds.
+Development validation metrics are averages across five folds. R² depends on target variance. Compare models within the same dates and avoid ranking performance across years by R².
 
 Historical and 2026 metrics are calculated across their respective
 evaluation periods.
@@ -674,7 +708,7 @@ Run:
 - Frontend-to-backend prediction integration.
 - Model Evaluation, Feature Importance and Methodology rendering.
 
-Latest local test result:
+Original V2 local test result
 
 ```text
 21 passed, 1 warning
@@ -738,7 +772,10 @@ See GitHub Actions for current automated test, Docker build and container artifa
 - The 2023-2025 benchmark was previously examined.
 - Prior exposure to 2026 data is uncertain.
 - Permutation importance does not establish causation.
-- No statistical significance claim is made.
+- V3 block tests describe development errors. Repeated exploration, seasonal dependence and shared training histories limit inference.
+- Intervals are empirically calibrated. Dependence and drift can change coverage.
+- The additional archive is isolated pending current licensing and release-time verification.
+- V3 direct forecasts assume complete observations through the stated origin. A one-day data lead may already be underway at issuance.
 - Forecasts do not include future atmospheric predictions.
 - Independent prospective evaluation remains pending.
 - The Streamlit dashboard is publicly deployed using direct model inference.
@@ -756,7 +793,7 @@ forecasts or public weather warnings.
 
 Weather data is provided by [Open-Meteo](https://open-meteo.com/).
 
-The weather data is distributed under
+The V2 record identifies the historical data licence as
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
 
 Source values were converted to tabular CSV format, validated,

@@ -18,7 +18,7 @@ def get_run(directory):
 
 def current_run():
     try:
-        return get_run(os.environ.get('THERMOCAST_RUN', 'artifacts/phase0'))
+        return get_run(os.environ.get('THERMOCAST_RUN', 'artifacts/advanced_gb_v2'))
     except (OSError, ValueError, KeyError) as e:
         raise HTTPException(status_code=503, detail='Model unavailable. Train a trusted local run first.') from e
 

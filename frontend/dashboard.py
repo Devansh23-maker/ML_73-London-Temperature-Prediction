@@ -197,7 +197,8 @@ def main():
                 "Forecast",
                 "Model Evaluation",
                 "Feature Importance",
-                "Methodology"
+                "Methodology",
+                "V3 research"
             ],
 
             label_visibility="collapsed"
@@ -205,7 +206,7 @@ def main():
 
         st.divider()
 
-        st.subheader("Model details")
+        st.subheader("Serving model · V2")
 
         st.write(display_name)
 
@@ -280,7 +281,7 @@ def main():
     )
 
     st.caption(
-        "One-day-ahead forecasting using historical observations."
+        "V2 one-day forecasts and V3 historical research."
     )
 
     st.divider()
@@ -290,7 +291,11 @@ def main():
     # 6. FORECAST PAGE
     # ============================================================
 
-    if page == "Forecast":
+    if page == "V3 research":
+        from frontend.research import render
+        render()
+
+    elif page == "Forecast":
 
         st.subheader("Model performance")
 
@@ -513,7 +518,7 @@ def main():
 
                             type="primary",
 
-                            use_container_width=True
+                            width="stretch"
                         )
 
                     with right:
@@ -662,7 +667,7 @@ def main():
 
                                 hide_index=True,
 
-                                use_container_width=True
+                                width="stretch"
                             )
 
                             st.caption(
@@ -802,7 +807,7 @@ def main():
 
                     hide_index=True,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             st.subheader("Improvement over persistence")
@@ -913,7 +918,7 @@ def main():
 
                     fold_chart,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             st.caption(
@@ -973,7 +978,7 @@ def main():
 
                     hide_index=True,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             predictions = read_report(
@@ -1096,7 +1101,7 @@ def main():
 
                         hide_index=True,
 
-                        use_container_width=True
+                        width="stretch"
                     )
 
                 fresh_predictions = read_report(
@@ -1323,7 +1328,7 @@ def main():
 
                     stage_chart,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
                 st.dataframe(
@@ -1338,7 +1343,7 @@ def main():
                         "2026"
                     ]).round(4),
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             st.caption(
@@ -1455,7 +1460,7 @@ def main():
 
                     hide_index=True,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             fold_importance = read_report(
@@ -1524,7 +1529,7 @@ def main():
 
                     chart,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
             st.info(
@@ -1636,7 +1641,7 @@ before the target date.
 
             hide_index=True,
 
-            use_container_width=True
+            width="stretch"
         )
 
         st.markdown("""
@@ -1727,7 +1732,7 @@ validation data from five chronological folds, with
 
     st.caption(
 
-        "ThermoCast V2 | Devansh Sharma | "
+        "ThermoCast V3 | Devansh Sharma | "
 
         "Historical temperature forecasting research"
     )

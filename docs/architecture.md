@@ -66,3 +66,25 @@ flowchart TD
 The public Streamlit deployment uses direct inference.
 FastAPI is locally verified but not independently hosted.
 Evaluation is retrospective rather than prospective.
+
+## V3 research path
+
+~~~mermaid
+flowchart LR
+    S[Verified snapshot] --> D[Through December 2022]
+    D --> R[Fold-local Ridge search]
+    R --> N[Outer daily predictions]
+    N --> B[Seasonal errors and paired blocks]
+    D --> H[Direct models and residual calibration]
+    H --> T[Daily intervals]
+    T --> U[Streamlit V3 research]
+    B --> U
+    L[Locked V2 bundle] --> A[Forecast page and API]
+    W[Weather archive] --> Q[Isolated alignment audit]
+~~~
+
+The research modules run offline. Streamlit reads the checked-in CSVs without fitting models. The verified source includes later dates, so development is sliced before feature construction. Inner splits see only outer training data. Observations advance daily during validation while coefficients stay fixed per fold.
+
+For a target date t and lead h, observed inputs shift by h−1 additional days. Lag 1 therefore refers to t−h. Calendar features describe t. Calibration and validation each have h−1 purged label dates immediately before them. Each direct model keeps the same coefficients through calibration and scoring.
+
+The weather script has no path into training. The manual issuance template remains in docs/workflows outside GitHub Actions discovery. See the [review](v3-report.md) for input requirements and limitations.

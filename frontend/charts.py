@@ -83,7 +83,7 @@ def horizontal_chart(
 
     st.altair_chart(
         chart,
-        use_container_width=True
+        width="stretch"
     )
 
 def temperature_chart(
@@ -159,5 +159,5 @@ def temperature_chart(
 
     st.altair_chart(
         chart,
-        use_container_width=True
+        width="stretch"
     )
