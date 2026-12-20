@@ -177,3 +177,12 @@ def test_availability_dashboard(monkeypatch):
         second["Weather lag (days)"] ==
         second["Temperature lag (days)"]
     ).all()
+
+
+def test_v41_serving_label_and_attribution(monkeypatch):
+    configure(monkeypatch)
+    at = AppTest.from_file(Path("app.py").resolve(), default_timeout=45).run()
+    assert_rendered(at)
+    assert at.title[0].value == "ThermoCast V4.1"
+    assert any("Serving model · V2" in item.value for item in at.caption)
+    assert any("Open-Meteo" in item.value and "CC BY 4.0" in item.value for item in at.caption)

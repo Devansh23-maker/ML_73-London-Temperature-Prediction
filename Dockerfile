@@ -3,6 +3,8 @@ WORKDIR /app
 COPY thermocast ./thermocast
 COPY scripts ./scripts
 COPY docs/v4-protocol.md ./docs/v4-protocol.md
+COPY docs/workflows/v4-manifest.json ./docs/workflows/v4-manifest.json
+COPY requirements-hosted.txt ./
 COPY backend ./backend
 COPY frontend ./frontend
 COPY reports/v3 ./reports/v3

@@ -1,0 +1,15 @@
+# Linux x86-64, CPython 3.13.5. Collector only, with transitive dependencies.
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.22
+joblib==1.5.3
+numpy==2.3.5
+pandas==2.2.3
+python-dateutil==4.0.0
+pytz==2026.6
+requests==2.34.2
+scikit-learn==1.8.0
+scipy==1.18.1
+threadpoolctl==3.8.0
+tzdata==2026.6
+urllib3==2.8.1

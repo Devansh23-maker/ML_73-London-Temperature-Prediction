@@ -1,5 +1,5 @@
 
-"""ThermoCast V2 - London temperature forecasting dashboard."""
+"""ThermoCast V4.1 - London temperature forecasting dashboard."""
 
 from datetime import date
 from pathlib import Path
@@ -25,7 +25,7 @@ from frontend.client import generate_prediction
 
 def main():
     st.set_page_config(
-        page_title="ThermoCast",
+        page_title="ThermoCast V4.1",
         layout="wide",
         initial_sidebar_state="expanded"
     )
@@ -183,7 +183,7 @@ def main():
 
     with st.sidebar:
 
-        st.header("ThermoCast")
+        st.header("ThermoCast V4.1")
 
         st.caption("London, United Kingdom")
 
@@ -275,14 +275,14 @@ def main():
     # 5. HEADER
     # ============================================================
 
-    st.title("ThermoCast")
+    st.title("ThermoCast V4.1")
 
     st.caption(
         "Daily temperature forecasting for London"
     )
 
     st.caption(
-        "V2 one-day forecasts and V3 historical research."
+        "V2 one-day serving model · V3 historical research · V4 prospective validation"
     )
 
     st.divider()
@@ -1736,7 +1736,11 @@ validation data from five chronological folds, with
 
     st.caption(
 
-        "ThermoCast V3 | Devansh Sharma | "
-
-        "Historical temperature forecasting research"
+        "ThermoCast V4.1 · Devansh Sharma · Serving model · V2"
+    )
+    st.caption(
+        "Weather data by [Open-Meteo](https://open-meteo.com/) · "
+        "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). "
+        "Includes ECMWF and Copernicus Climate Change Service data where applicable. "
+        "ThermoCast derives features, forecasts and evaluation metrics."
     )

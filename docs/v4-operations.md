@@ -2,6 +2,8 @@
 
 **Inactive.** No live ledger ships with this repository. Read the [frozen protocol](v4-protocol.md) before considering activation. V4 uses the V3 direct forecasting recipe and replaces the manual JSONL writer for this cohort. Leave the legacy CSV/JSONL files and [disabled manual template](workflows/prospective.yml) alone. Their timestamps and provenance cannot qualify them for V4.
 
+See the [V4.1 source review](v4.1-source-review.md) and [disabled hosted option](v4.1-hosted.md). Never operate both writers.
+
 ## What was verified
 
 A read-only source check at 2026-12-19 17:50:22.559458 UTC used [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api), with the exact request below. It created no issue or score. The raw diagnostic stayed outside Git.
