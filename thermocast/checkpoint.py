@@ -61,9 +61,12 @@ class Store:
                 raise ValueError("Expected exactly one new batch on the previous ledger")
         elif info["count"] != 1:
             raise ValueError("Bootstrap requires a manifest only")
+        return self.commit_files({"checkpoint.json": json.dumps(info, sort_keys=True).encode(),
+                                  "ledger.sqlite": path.read_bytes()}, info, parent)
+
+    def commit_files(self, files, info, parent):
         tree = b""
-        for name, content in [("checkpoint.json", json.dumps(info, sort_keys=True).encode()),
-                              ("ledger.sqlite", path.read_bytes())]:
+        for name, content in sorted(files.items()):
             blob = self.git("hash-object", "-w", "--stdin", data=content).strip()
             tree += b"100644 blob " + blob + b"\t" + name.encode() + b"\n"
         tree_id = self.git("mktree", data=tree).strip()
