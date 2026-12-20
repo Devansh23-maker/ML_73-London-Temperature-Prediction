@@ -1,6 +1,8 @@
 # ThermoCast Architecture
 
-## Training Workflow
+Three paths are deliberately separate: locked V2 serving, V3 historical research, and V4.2 prospective evaluation. None of the prospective results replace the serving model.
+
+## V2 Training Workflow
 
 The `thermocast/pipeline.py` module orchestrates the following workflow.
 
@@ -19,7 +21,7 @@ flowchart TD
     J --> K[Verified Training Run]
 ```
 
-## Inference Workflow
+## V2 Inference Workflow
 
 ```mermaid
 flowchart TD
@@ -55,7 +57,8 @@ flowchart TD
 
 ## Verification
 
-- 21 automated tests passed locally.
+- Current V4.2 baseline: [110 tests passed in CI, 20 December 2026](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/actions/runs/50619728539), including offline model fingerprints and Docker checks.
+- Original V2 verification: 21 automated tests passed locally.
 - Advanced training pipeline reproduced the original validation and historical benchmark metrics within numerical tolerance.
 - Both direct and API inference modes tested.
 - All four dashboard pages tested.
@@ -65,7 +68,7 @@ flowchart TD
 
 The public Streamlit deployment uses direct inference.
 FastAPI is locally verified but not independently hosted.
-Evaluation is retrospective rather than prospective.
+The V2/V3 evaluation remains retrospective. V4.2 collection is separately scheduled but first successful acquisition and prospective accuracy are unverified.
 
 ## V3 research path
 
@@ -93,7 +96,7 @@ The [study](../thermocast/study.py) joins the verified development frame by targ
 
 Inner chronological splits choose regularization or tree depth. Outer errors feed seasonal summaries, paired inference and fold scores. Only aggregate reports and model coefficients enter reports/v3.1. The research page reads these files. The API keeps the locked V2 bundle and has no dependency on archive availability.
 
-## Prospective ledger
+## Legacy V3.1 prospective ledger (disabled)
 
 A trusted timestamped observation file feeds a separate cross-platform CLI. The CLI checks release times and complete London days, then fits direct Ridge models with fixed settings and a calibration holdout. A file lock serializes duplicate checks and append operations. Reconciliation appends observations and errors while preserving the original forecasts. The [disabled template](workflows/prospective.yml) lives outside GitHub workflow discovery and also sets the job condition to false. See the [protocol](v3.1-report.md#prospective-protocol) for storage assumptions.
 
@@ -110,3 +113,39 @@ Aggregate reports feed the read-only Streamlit research page.
 No serving model replacement or live ingestion is involved.
 
 See [availability research](availability-report.md).
+
+## V4.2 scheduled prospective validation
+
+The [frozen protocol](v4-protocol.md) governs the separate prospective cohort. The [installed workflow](../.github/workflows/public-v4.yml) is schedule-only on main and gated by operator approval, first-attempt timing, fingerprints and storage checks. The [operational guide](v4.2-setup.md) is authoritative for this installation.
+
+~~~mermaid
+flowchart TD
+    A["GitHub Actions: daily 12:15 UTC"] --> B["Approval, timing, dependencies and manifest checks"]
+    B --> C["Verify matching primary and recovery tips"]
+    C --> D["Restore verified temporary SQLite ledger"]
+    E["Open-Meteo historical API"] --> F["Timestamped observation vintage"]
+    D --> F
+    F --> G["Frozen direct Ridge models and persistence"]
+    G --> H["Transactional cycle / first available scores"]
+    H --> I["Sign report and encrypt recovery record"]
+    I --> J["Recovery repository: publish first"]
+    J --> K["Primary repository: same child commit"]
+    J --> L["Read-only signature and equality verification"]
+    K --> L
+    L --> M["Streamlit prospective monitoring"]
+~~~
+
+If either storage copy diverges, the system stops rather than implicitly reseeding, merging or issuing a catch-up forecast. Private keys and writer credentials stay in the collection environment; only public report verification configuration is needed by the monitoring dashboard.
+
+| Module | Responsibility |
+| --- | --- |
+| `scripts/public_v4.py` | Scheduled public collector, seed, check and restore commands |
+| `scripts/hosted_v4.py` | Frozen runtime preflight and shared checkpoint collection |
+| `thermocast/prospective.py` | Fixed direct models, issuance window and scoring rules |
+| `thermocast/ledger.py` | Transactional SQLite event history and integrity checks |
+| `thermocast/checkpoint.py` | Verified checkpoint restoration and persistence |
+| `thermocast/public_store.py` | Signed aggregate reports and encrypted recovery history |
+| `thermocast/public_monitor.py` | Read-only report verification and stale-data handling |
+| `frontend/prospective.py` | User-facing prospective monitoring page |
+
+**Status at 20 December 2026:** both public repositories contain the matching empty seed. The workflow is installed; successful live collection and valid prospective error estimates remain to be demonstrated. The old manual V3.1, systemd V4 and private V4.1 designs are not concurrent collection paths.

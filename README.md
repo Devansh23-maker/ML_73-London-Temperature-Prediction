@@ -1,20 +1,47 @@
-# ThermoCast V4.2 · Independent daily validation
+# ThermoCast V4.2 — London temperature forecasting
 
-**Collection is disabled. No prospective results are included.** The Forecast page and API still use locked V2 Ridge. All V3 results below are historical experiments. Test fixtures are synthetic and temporary.
+An end-to-end time-series ML application combining a reproducible historical benchmark, a Streamlit dashboard, a FastAPI prediction service and a separate prospective research pipeline.
 
-[V4.2 setup, costs and recovery](docs/v4.2-setup.md) · [Disabled Actions template](docs/workflows/public-v4.yml)
+**[Live Streamlit demo](https://thermocast-v2.streamlit.app/)** · [CI results](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/actions) · [Architecture](docs/architecture.md) · [V4 evaluation protocol](docs/v4-protocol.md) · [Operational guide](docs/v4.2-setup.md)
 
-The proposed daily schedule is **12:15 UTC · 5:45 PM IST** on a standard GitHub-hosted runner. Two protected public repositories would hold signed aggregate reports and encrypted recovery records. The dashboard only needs a verification key. No OpenAI service, subscription or always-on personal computer is required. Confirm free-tier eligibility and publication rights before enabling.
+[Quick start](#quick-start) · [Verified results](#v2-model-performance) · [Research report](docs/v3.2-report.md) · [Prospective monitoring](#prospective-validation) · [Repository map](#project-structure) · [Limitations](#limitations)
 
-[Earlier private storage design](docs/v4.1-hosted.md) · [V4.1 source review](docs/v4.1-source-review.md)
+## Verified results at a glance
 
-Weather data by [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with ECMWF and Copernicus Climate Change Service inputs where applicable. ThermoCast derives features, forecasts and evaluation metrics. The free API has separate terms that require confirmation before collection.
+| Measure | Result |
+|---|---:|
+| Locked V2 model | Ridge, α = 100 |
+| Historical walk-forward MAE | 1.3785 °C |
+| Historical MAE improvement over persistence | 4.08% |
+| Historical mean fold R² | 0.8950 |
+| V3.2 historical horizon-date forecast targets | 10,950 (3,650 per lead) |
+| Automated tests | 110 passed, 1 dependency warning ([20 Dec 2026 CI](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/actions/runs/50619728539)) |
 
-[Frozen evaluation protocol](docs/v4-protocol.md) · [Source audit, recovery and activation](docs/v4-operations.md)
+These are **historical evaluation results**, not live forecasting accuracy. The 2023–2025 and 2026 retrospective benchmarks are not independent, untouched tests. V3 is exploratory research and does not replace the locked V2 serving model.
 
-Open **Prospective validation** in Streamlit to view a trusted read-only ledger. With no ledger connected the page stays empty. V4 measures forecast time to London midnight separately from days since the latest available observation. A completed yesterday cannot support a future one-day target today. The primary endpoint is seven-day paired MAE gain versus persistence.
+## Quick start
 
-Run `python -m pytest -q` after installing requirements-dev.txt. CI exercises offline initialization without accessing the weather service. No scheduled job is active.
+Use Python 3.13 and a fresh virtual environment ([Windows/Linux setup](#local-installation)). From the repository root:
+
+```bash
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+Or run the API and dashboard together with `docker compose up --build`. See [API documentation](#api-reference), [training reproduction](#training-reproduction) and [automated testing](#automated-testing). The public Streamlit application uses direct inference; FastAPI is verified locally, not independently hosted. See [application screenshots](#application-preview).
+
+## Prospective validation
+
+**Operational snapshot — 20 December 2026:** PR [#15](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/pull/15) installed the schedule-only V4.2 collector on main. Collection remains gated by `V42_APPROVED`, source and storage checks, and the frozen issuance window. Both public seed reports match and contain zero cycles, issued forecasts and scored forecasts at this check. Successful scheduled acquisition and prospective accuracy remain unverified.
+
+- **Schedule:** 12:15 UTC (5:45 PM IST), on a standard GitHub-hosted runner. The allowed window is 12:00–12:59 UTC; late or missed jobs are not backfilled.
+- **Storage:** [primary reports](https://github.com/Devansh23-maker/thermocast-results/tree/thermocast-v4-data) and [recovery copy](https://github.com/Devansh23-maker/thermocast-recovery/tree/thermocast-v4-data) hold signed aggregate reports and encrypted recovery records. The dashboard reads and verifies both copies; it never needs private keys or writer credentials.
+- **Interpretation:** V4's 1-, 3- and 7-day horizons are observation-relative; actual issuance lead time is recorded separately. A completed yesterday cannot support a future one-day target today. The primary endpoint is seven-day paired MAE gain over persistence.
+- **Costs:** no OpenAI service, paid server or always-on laptop is required by the design. Free-tier eligibility and provider conditions must continue to be checked; zero cost is not guaranteed.
+
+The [operational guide](docs/v4.2-setup.md) explains maintenance, recovery and monitoring. The [installed workflow](.github/workflows/public-v4.yml) is separate from the [inert template](docs/workflows/public-v4.yml). Earlier V4.1 private storage and systemd designs are not concurrent writers.
+
+Weather data by [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with ECMWF and Copernicus Climate Change Service inputs where applicable. ThermoCast derives features, forecasts and evaluation metrics. Data licensing and free-API eligibility are separate; see the [source review](docs/v4.1-source-review.md) for evidence and unresolved publication latency/revision questions.
 
 ## ThermoCast V3.2 · London temperature research
 
@@ -32,7 +59,7 @@ Open **V3 research** for comparative charts, paired errors and coefficient range
 
 ### Earlier research
 
-**[V3.1 results and reproduction](docs/v3.1-report.md)** — On 3,650 historical targets, scaled Ridge reached 1.330°C MAE with lagged London minima and maxima and 1.258°C with additional Open-Meteo archive predictors. V2 scored 1.378°C. The historical improvement is sensitive to observation availability. Actual release timestamps remain unverified. The prospective template stays disabled.
+**[V3.1 results and reproduction](docs/v3.1-report.md)** — On 3,650 historical targets, scaled Ridge reached 1.330°C MAE with lagged London minima and maxima and 1.258°C with additional Open-Meteo archive predictors. V2 scored 1.378°C. The historical improvement is sensitive to observation availability. Actual release timestamps remain unverified. The earlier V3.1 prospective template remains disabled; V4.2 is a separate cohort.
 
 ### Observation availability sensitivity
 
@@ -69,7 +96,7 @@ Run `python -m thermocast.study` after installing the development requirements t
 | V2 Ridge replay | 1.3785 |
 | Nested Ridge selection | 1.3676 |
 
-Each of five outer folds contains 730 daily targets. Nested selection beat persistence in five folds and V2 in two. The small pooled gain over V2 depends heavily on the earliest fold. No V3 model has been promoted. No prospective results exist.
+Each of five outer folds contains 730 daily targets. Nested selection beat persistence in five folds and V2 in two. The small pooled gain over V2 depends heavily on the earliest fold. No V3 model has been promoted. See the dated [prospective status](#prospective-validation) for V4.2.
 
 ### Run the research branch
 
@@ -150,7 +177,7 @@ Evaluation of the locked Ridge model on 334 daily observations from January to N
 | Forecasting methods compared | 11 |
 | Walk-forward validation folds | 5 |
 | Selected model | Ridge Regression (alpha = 100) |
-| Automated tests | 21/21 passed locally |
+| Original V2 test suite | 21/21 passed locally (historical) |
 
 ---
 
@@ -438,7 +465,7 @@ can influence individual importance estimates.
 
 ---
 
-## System Architecture
+## V2 System Architecture
 
 ```mermaid
 flowchart TD
@@ -505,7 +532,8 @@ flowchart TD
 | Visualization | Altair |
 | Testing | Pytest, HTTPX, Streamlit AppTest |
 | Container configuration | Docker |
-| CI configuration | GitHub Actions |
+| CI and scheduled collection | GitHub Actions |
+| Prospective persistence | SQLite, signed reports, encrypted Git checkpoints |
 
 XGBoost, SHAP and MLflow are not required by the verified application.
 Optional dependency configurations are maintained separately.
@@ -514,91 +542,42 @@ Optional dependency configurations are maintained separately.
 
 ## Project Structure
 
+Selected paths (documentation map, not a physical restructuring):
+
 ```text
 ML_73-London-Temperature-Prediction/
-|
-|-- frontend/
-|   |-- dashboard.py
-|   |-- client.py
-|   |-- charts.py
-|   |-- components.py
-|   |-- research.py
-|
-|-- backend/
-|   |-- api.py
-|   |-- schemas.py
-|
-|-- thermocast/
-|   |-- data.py
-|   |-- pipeline.py
-|   |-- train.py
-|   |-- evaluation.py
-|   |-- predict.py
-|   |-- explain.py
-|   |-- fresh.py
-|   |-- research.py
-|   |-- study.py
-|   |-- horizons.py
-|   |-- inference.py
-|   |-- availability.py
-|
-|-- scripts/
-|   |-- benchmark_ridge.py
-|   |-- benchmark_2026.py
-|   |-- download_2026.py
-|   |-- explain_ridge.py
-|   |-- check_api.py
-|   |-- prospective.py
-|   |-- weather_v3.py
-|
-|-- data/
-|-- artifacts/
-|   |-- ridge_v2/              # selected Ridge (alpha = 100) run
-|   |-- retrospective_2026/
-|
-|-- reports/
-|   |-- v3/
-|   |-- v3.1/
-|
-|-- tests/
-|   |-- test_thermocast.py
-|   |-- test_frontend.py
-|   |-- test_pipeline.py
-|   |-- test_v3.py
-|   |-- test_study.py
-|   |-- test_availability.py
-|
-|-- docs/
-|   |-- architecture.md
-|   |-- availability-report.md
-|   |-- v3-report.md
-|   |-- v3.1-report.md
-|   |-- screenshots/
-|   |-- workflows/             # disabled prospective workflow template
-|
-|-- legacy/
-|   |-- ML.ipynb
-|   |-- models/
-|   |-- outputs/
-|
-|-- .github/workflows/
-|-- .streamlit/
-|-- app.py
-|-- Dockerfile
-|-- compose.yaml
-|-- requirements.txt
-|-- requirements-core.txt
-|-- requirements-dev.txt
-|-- requirements-advanced.txt
-`-- README.md
+├── frontend/          # dashboard, forecast client, research and prospective pages
+├── backend/           # FastAPI endpoints and schemas
+├── thermocast/        # data, training, prediction, research and validation
+│   ├── pipeline.py
+│   ├── regularization.py
+│   ├── prospective.py
+│   ├── ledger.py
+│   ├── checkpoint.py
+│   ├── public_store.py
+│   └── public_monitor.py
+├── scripts/           # benchmark, source and collection CLIs
+│   ├── hosted_v4.py
+│   └── public_v4.py
+├── data/              # historical snapshots
+├── artifacts/         # locked Ridge run and retrospective results
+├── reports/           # historical V3, V3.1 and V3.2 research CSVs
+├── tests/             # correctness, integration and automation tests
+├── docs/              # research, operations, architecture, screenshots
+│   └── workflows/     # inert templates and frozen manifest
+├── legacy/            # original project archive
+├── .github/workflows/ # CI, readiness and schedule-only collection
+├── .streamlit/
+├── app.py
+├── Dockerfile
+├── compose.yaml
+├── requirements.txt
+├── requirements-dev.txt
+├── requirements-hosted.txt
+└── README.md
 ```
 
-See the [architecture documentation](docs/architecture.md)
-for training and inference workflow diagrams.
-
-The root app.py provides the stable Streamlit entry point.
-
-The original project is preserved in legacy/.
+See [architecture documentation](docs/architecture.md) for the separate V2 serving, historical research and V4.2 prospective paths. The code repository contains no live ledger or private credentials.
 
 ---
 
@@ -755,6 +734,8 @@ existing results.
 
 ## Automated Testing
 
+The latest verified V4.2 baseline CI run on 20 December 2026 passed 110 tests (one dependency deprecation warning), offline hosted model fingerprint checks, and Docker build/artifact verification. The V2 test count below is retained as historical evidence.
+
 Install development dependencies:
 
 ```powershell
@@ -881,10 +862,10 @@ See GitHub Actions for current automated test, Docker build and container artifa
 - The additional archive is used for historical research only. Public licensing documentation was reviewed, but historical release timestamps remain unverified.
 - V3 direct forecasts assume complete observations through the stated origin. A one-day data lead may already be underway at issuance.
 - Forecasts do not include future atmospheric predictions.
-- Independent prospective evaluation remains pending.
+- Independent prospective performance assessment remains pending; no superiority claim is made.
 - The Streamlit dashboard is publicly deployed using direct model inference.
 - FastAPI is locally tested but is not independently deployed.
-- Operational monitoring remains pending.
+- V4.2 prospective monitoring is implemented; first successful scheduled acquisition, scored outcomes and ongoing operational reliability are not yet verified.
 
 This application is a research and educational demonstration.
 
