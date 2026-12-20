@@ -57,7 +57,7 @@ jobs:
           python -m pip install --only-binary=:all: --no-deps -r requirements-hosted.txt
           python -m pip check
           python -m scripts.hosted_v4 --check
-          python -m scripts.hosted_v4 --check
+          python -m scripts.public_v4 check
 
   docker:
     name: Docker Build and Artifact Verification

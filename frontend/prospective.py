@@ -1,12 +1,42 @@
-"""Read-only V4 monitor. No live fetch or manual data upload."""
+"""Read-only V4 monitor. Optional signed public summaries. No weather requests or writes."""
 import os
 from pathlib import Path
 import sqlite3
 
 import pandas as pd
+import requests
 import streamlit as st
 
 from thermocast.prospective import report
+from thermocast.public_monitor import monitor
+
+
+@st.cache_data(ttl=300, show_spinner=False)
+def public_summary(primary, backup, key):
+    return monitor(primary, backup, key)
+
+
+def render_public(config):
+    try:
+        status = public_summary(*config)
+    except (requests.RequestException, OSError, ValueError, KeyError, TypeError):
+        st.error("Public copies unavailable or verification failed. Results withheld.")
+        return
+    if not status["cycles"]:
+        st.info("No prospective cycles recorded.")
+        return
+    if status["stale"]:
+        st.warning("This report is over 36 hours old. Check the scheduled workflow.")
+    st.write(f"Verified copies · {status['cycles']} cycles · {status['missed_cycles']} missed")
+    st.caption(f"Counts and errors as of {status['as_of']} UTC. Days from observation, "
+               "hours to target midnight. Errors in °C. Positive gain favors Ridge.")
+    table = pd.DataFrame(status["leads"])
+    st.dataframe(table, hide_index=True, width="stretch")
+    if not table.scored.sum():
+        st.info("No prospective outcomes scored yet.")
+    elif not status["review_ready"]:
+        st.warning("Monitoring only. Insufficient evidence for the first scheduled review.")
+    st.code(status["checkpoint"]["head"])
 
 
 def render():
@@ -14,6 +44,13 @@ def render():
     st.caption("V4 · Direct Ridge vs persistence · Open-Meteo London gridded daily mean "
                "temperature (°C). Historical V3 experiments and synthetic tests are excluded.")
     path = os.getenv("THERMOCAST_V4_DB")
+    config = tuple(os.getenv(k) for k in ("V42_PRIMARY", "V42_BACKUP", "V42_PUBLIC_KEY"))
+    if any(config):
+        if path or not all(config):
+            st.error("Configure exactly one complete monitoring source.")
+            return
+        render_public(config)
+        return
     if not path:
         st.info("No prospective ledger connected. No results to display.")
         return

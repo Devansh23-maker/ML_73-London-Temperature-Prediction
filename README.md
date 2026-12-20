@@ -1,8 +1,12 @@
-# ThermoCast V4.1 · Operational readiness
+# ThermoCast V4.2 · Independent daily validation
 
 **Collection is disabled. No prospective results are included.** The Forecast page and API still use locked V2 Ridge. All V3 results below are historical experiments. Test fixtures are synthetic and temporary.
 
-[Hosted runner design and recovery](docs/v4.1-hosted.md) · [V4.1 source review](docs/v4.1-source-review.md)
+[V4.2 setup, costs and recovery](docs/v4.2-setup.md) · [Disabled Actions template](docs/workflows/public-v4.yml)
+
+The proposed daily schedule is **12:15 UTC · 5:45 PM IST** on a standard GitHub-hosted runner. Two protected public repositories would hold signed aggregate reports and encrypted recovery records. The dashboard only needs a verification key. No OpenAI service, subscription or always-on personal computer is required. Confirm free-tier eligibility and publication rights before enabling.
+
+[Earlier private storage design](docs/v4.1-hosted.md) · [V4.1 source review](docs/v4.1-source-review.md)
 
 Weather data by [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with ECMWF and Copernicus Climate Change Service inputs where applicable. ThermoCast derives features, forecasts and evaluation metrics. The free API has separate terms that require confirmation before collection.
 
