@@ -1,0 +1,51 @@
+# Scheduled collection remains gated by the v42-public V42_APPROVED variable.
+name: ThermoCast V4.2 protected public research
+on:
+  schedule:
+    - cron: '15 12 * * *'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: thermocast-v4-single-writer
+  cancel-in-progress: false
+jobs:
+  record:
+    if: ${{ github.event_name == 'schedule' && github.ref == 'refs/heads/main' }}
+    environment: v42-public
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_CORETYPE: Haswell
+      OMP_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Check clock and freeze dependencies
+        run: |
+          test "$(timedatectl show -p NTPSynchronized --value)" = yes
+          python -m pip install --only-binary=:all: --no-deps -r requirements-hosted.txt
+          python -m pip check
+          python -m scripts.public_v4 check
+      - name: Record original GitHub run time
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          created=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          echo "RUN_CREATED_UTC=$created" >> "$GITHUB_ENV"
+      - name: Verify both protected public branches and record at most one batch
+        env:
+          V42_APPROVED: ${{ vars.V42_APPROVED }}
+          V42_KEYS: ${{ secrets.V42_KEYS }}
+          V42_PUBLIC_KEY: ${{ vars.V42_PUBLIC_KEY }}
+          PRIMARY_REPO: ${{ vars.PRIMARY_REPO }}
+          BACKUP_REPO: ${{ vars.BACKUP_REPO }}
+          PRIMARY_TOKEN: ${{ secrets.PRIMARY_TOKEN }}
+          BACKUP_TOKEN: ${{ secrets.BACKUP_TOKEN }}
+        run: python -m scripts.public_v4 scheduled
