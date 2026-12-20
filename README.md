@@ -1,6 +1,10 @@
-# ThermoCast V4 · Prospective forecast validation
+# ThermoCast V4.1 · Operational readiness
 
 **Collection is disabled. No prospective results are included.** The Forecast page and API still use locked V2 Ridge. All V3 results below are historical experiments. Test fixtures are synthetic and temporary.
+
+[Hosted runner design and recovery](docs/v4.1-hosted.md) · [V4.1 source review](docs/v4.1-source-review.md)
+
+Weather data by [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with ECMWF and Copernicus Climate Change Service inputs where applicable. ThermoCast derives features, forecasts and evaluation metrics. The free API has separate terms that require confirmation before collection.
 
 [Frozen evaluation protocol](docs/v4-protocol.md) · [Source audit, recovery and activation](docs/v4-operations.md)
 

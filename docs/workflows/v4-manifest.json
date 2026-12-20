@@ -1,0 +1,12 @@
+{
+  "code_sha256": "578b32870abcca998a12f8c56a626582c02a6b5b2253dbbf5e306e4e07b609f7",
+  "day": "manifest",
+  "cohort": "V4.0-live",
+  "development_sha256": "4eadd74fa63dd898fdc3da1a7ab3feec9141a9bd2155f9cab6fb0877a7db4668",
+  "protocol_sha256": "ea4528a0482fa6d880518f40107f2746915a9e4e48e2f3766bfd3d0f1961a64f",
+  "models": {
+    "1": "df74a007bb4e4d3ddf6a00ce315aac19731bb15def391d04786802664f1e0312",
+    "3": "a1fe1d228fa57348d94df48aa126896bbaab8909d3033b6650eb13369a77167e",
+    "7": "503925ecb94597f6ae4a9fbd24c945b4e40b6245d724f92f789584ddef22c9d5"
+  }
+}
