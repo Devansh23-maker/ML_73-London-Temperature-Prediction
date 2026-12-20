@@ -151,11 +151,32 @@ def test_disabled_and_scheduled_utc(monkeypatch):
     assert "cron: '15 12 * * *'" in template
     assert NOW.astimezone(ZoneInfo("Asia/Kolkata")).strftime("%H:%M") == "17:45"
     assert "if: ${{ false }}" in template and "workflow_dispatch" not in template
-    assert not any("scripts.public_v4 scheduled" in f.read_text()
-                   for f in Path(".github/workflows").glob("*.y*ml"))
-    monkeypatch.delenv("V42_APPROVED", raising=False)
-    with pytest.raises(SystemExit):
-        cli.scheduled(None, None, None)
+    workflows = Path(".github/workflows")
+    writers = [f for f in workflows.glob("*.y*ml")
+               if "scripts.public_v4 scheduled" in f.read_text()]
+    assert writers == [workflows / "public-v4.yml"]
+    expected = template.replace(
+        "# Inert template outside Actions discovery. Do not install without approval.",
+        "# Scheduled collection remains gated by the v42-public V42_APPROVED variable."
+    ).replace(
+        'if: ${{ false }}',
+        "if: ${{ github.event_name == 'schedule' && github.ref == 'refs/heads/main' }}"
+    )
+    assert writers[0].read_text() == expected
+    assert "workflow_dispatch" not in expected
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "schedule")
+    monkeypatch.setenv("GITHUB_RUN_ATTEMPT", "1")
+    monkeypatch.setenv("GITHUB_REF", "refs/heads/main")
+    monkeypatch.setenv("V42_PUBLIC_KEY", "pinned")
+    monkeypatch.setattr(cli, "protected", lambda *_: pytest.fail("Unexpected network request"))
+    store = type("Store", (), {"public_key": "pinned"})()
+    for approval in (None, "false"):
+        if approval is None:
+            monkeypatch.delenv("V42_APPROVED", raising=False)
+        else:
+            monkeypatch.setenv("V42_APPROVED", approval)
+        with pytest.raises(SystemExit, match="Public collection disabled"):
+            cli.scheduled(store, None, None)
 
 
 def test_dashboard_read_only_empty(setup, tmp_path, monkeypatch):
@@ -172,7 +193,7 @@ def test_dashboard_read_only_empty(setup, tmp_path, monkeypatch):
     assert not at.exception and any("No prospective cycles" in item.value for item in at.info)
 
 
-@pytest.mark.parametrize("case", ["same_key", "same_repo", "code_repo", "wrong_ref", "retry"])
+@pytest.mark.parametrize("case", ["same_key", "same_repo", "code_repo", "wrong_ref", "retry", "manual"])
 def test_scheduled_configuration_must_be_independent(monkeypatch, case):
     config = dict(GITHUB_EVENT_NAME="schedule", GITHUB_RUN_ATTEMPT="1", GITHUB_REF="refs/heads/main",
                   V42_APPROVED="true", V42_PUBLIC_KEY="pinned", GITHUB_REPOSITORY="org/code",
@@ -180,7 +201,8 @@ def test_scheduled_configuration_must_be_independent(monkeypatch, case):
                   PRIMARY_TOKEN="one", BACKUP_TOKEN="two")
     config.update({"same_key": dict(BACKUP_TOKEN="one"), "same_repo": dict(BACKUP_REPO="ORG/DATA"),
                    "code_repo": dict(PRIMARY_REPO="org/code"), "wrong_ref": dict(GITHUB_REF="refs/heads/pr"),
-                   "retry": dict(GITHUB_RUN_ATTEMPT="2")}[case])
+                   "retry": dict(GITHUB_RUN_ATTEMPT="2"),
+                   "manual": dict(GITHUB_EVENT_NAME="workflow_dispatch")}[case])
     for name, value in config.items():
         monkeypatch.setenv(name, value)
     monkeypatch.setattr(cli, "protected", lambda *_: pytest.fail("Unexpected network request"))
