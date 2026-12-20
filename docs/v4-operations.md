@@ -1,6 +1,6 @@
 # V4 operations and source review
 
-**Inactive.** No live ledger ships with this repository. Read the [frozen protocol](v4-protocol.md) before considering activation. V4 uses the V3 direct forecasting recipe and replaces the manual JSONL writer for this cohort. Leave the legacy CSV/JSONL files and [disabled manual template](workflows/prospective.yml) alone. Their timestamps and provenance cannot qualify them for V4.
+**Original V4 operations and source evidence (local/systemd design, not the installed writer).** No live ledger ships with this repository. For current V4.2 schedule-only operation see [the V4.2 guide](v4.2-setup.md). Do not activate this older writer alongside V4.2. Read the [frozen protocol](v4-protocol.md) before considering activation. V4 uses the V3 direct forecasting recipe and replaces the manual JSONL writer for this cohort. Leave the legacy CSV/JSONL files and [disabled manual template](workflows/prospective.yml) alone. Their timestamps and provenance cannot qualify them for V4.
 
 See the [V4.1 source review](v4.1-source-review.md) and [disabled hosted option](v4.1-hosted.md). Never operate both writers.
 
