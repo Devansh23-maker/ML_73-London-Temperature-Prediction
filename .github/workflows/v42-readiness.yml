@@ -26,7 +26,7 @@ jobs:
           python-version: '3.13.5'
       - name: Check clock and frozen dependencies
         run: |
-          test "$(timedatectl show -p NTPSynchronized --value)" = yes
+          python -m scripts.v42_clock check
           python -m pip install --only-binary=:all: --no-deps -r requirements-hosted.txt
           python -m pip check
           python -m scripts.public_v4 check

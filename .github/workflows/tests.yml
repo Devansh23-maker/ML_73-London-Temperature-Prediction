@@ -58,6 +58,8 @@ jobs:
           python -m pip check
           python -m scripts.hosted_v4 --check
           python -m scripts.public_v4 check
+      - name: Read-only hosted clock diagnostic (no collection credentials)
+        run: python -m scripts.v42_clock check
 
   docker:
     name: Docker Build and Artifact Verification
