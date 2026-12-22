@@ -3,6 +3,8 @@ name: ThermoCast V4.2 protected public research
 on:
   schedule:
     - cron: '15 12 * * *'
+    - cron: '31 12 * * *'
+    - cron: '47 12 * * *'
 permissions:
   contents: read
   actions: read

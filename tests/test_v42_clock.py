@@ -69,6 +69,9 @@ class ClockTests(unittest.TestCase):
             ("2026-12-20T17:21:00Z", "1", "false"),
             ("2026-12-20T12:15:00Z", "2", "false"),
             ("2026-12-20T12:15:00Z", "1", "true"),
+            ("2026-12-20T12:31:00Z", "1", "true"),
+            ("2026-12-20T12:47:00Z", "1", "true"),
+            ("2026-12-20T13:00:00Z", "1", "false"),
         ]:
             with self.subTest(stamp=stamp, attempt=attempt), tempfile.TemporaryDirectory() as directory:
                 output = Path(directory) / "output"
@@ -99,7 +102,13 @@ class ClockTests(unittest.TestCase):
 
     def test_workflow_keeps_secrets_behind_both_checks(self):
         workflow = Path(".github/workflows/public-v4.yml").read_text()
-        self.assertIn("cron: '15 12 * * *'", workflow)
+        self.assertEqual(
+            [line.strip() for line in workflow.splitlines() if line.strip().startswith("- cron:")],
+            ["- cron: '15 12 * * *'", "- cron: '31 12 * * *'", "- cron: '47 12 * * *'"],
+        )
+        self.assertIn("group: thermocast-v4-single-writer", workflow)
+        self.assertIn("cancel-in-progress: false", workflow)
+        self.assertIn("timeout-minutes: 15", workflow)
         self.assertNotIn("workflow_dispatch", workflow)
         writer = workflow.split("      - name: Verify both protected public branches")[1]
         self.assertIn("if: steps.final_window.outputs.eligible == 'true'", writer)

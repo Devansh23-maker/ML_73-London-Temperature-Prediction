@@ -120,7 +120,7 @@ The [frozen protocol](v4-protocol.md) governs the separate prospective cohort. T
 
 ~~~mermaid
 flowchart TD
-    A["GitHub Actions: daily 12:15 UTC"] --> B["Approval, timing, dependencies and manifest checks"]
+    A["GitHub Actions: daily 12:15, 12:31, 12:47 UTC"] --> B["Approval, timing, dependencies and manifest checks"]
     B --> C["Verify matching primary and recovery tips"]
     C --> D["Restore verified temporary SQLite ledger"]
     E["Open-Meteo historical API"] --> F["Timestamped observation vintage"]

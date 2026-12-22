@@ -81,6 +81,33 @@ def test_two_copies_restore_and_duplicate(setup, tmp_path, monkeypatch):
     assert monitor.monitor("owner/a", "owner/b", store.public_key)["stale"]
 
 
+@pytest.mark.parametrize("first_minute", [15, 31, 47])
+def test_daily_schedule_opportunities_commit_only_once(setup, tmp_path, monkeypatch, first_minute):
+    secret, remotes = setup
+    store = PublicStore(tmp_path/"attempts", secret)
+    seed = store.fetch(*remotes[0])
+    assert seed == store.fetch(*remotes[1])
+    for minute in (15, 31, 47):
+        if minute < first_minute:
+            continue  # No eligible dispatch arrived.
+        now = NOW.replace(minute=minute)
+        monkeypatch.setattr(hosted_v4.v4, "utcnow", lambda: now)
+        result = hosted_v4.collect(store, tmp_path/f"run-{minute}", HEADER, *remotes, now)
+        assert result == ("Committed" if minute == first_minute else "Day already committed")
+        tip = store.fetch(*remotes[0])
+        assert tip != seed and tip == store.fetch(*remotes[1])
+        if minute == first_minute:
+            committed = tip
+        assert tip == committed
+    monkeypatch.setattr(hosted_v4.v4, "utcnow", lambda: NOW.replace(hour=13, minute=0))
+    assert hosted_v4.collect(store, tmp_path/"late", HEADER, *remotes, NOW) == "Missed window, no catch-up"
+    assert committed == store.fetch(*remotes[0]) == store.fetch(*remotes[1])
+    path = tmp_path/"final"
+    store.restore(committed, path, HEADER)
+    with ledger.connect(path) as db:
+        assert len(ledger.verify(db)) == 2
+
+
 def test_crash_after_first_push_and_operator_repair(setup, tmp_path, monkeypatch):
     secret, remotes = setup
     store = PublicStore(tmp_path/"run", secret)
@@ -148,8 +175,11 @@ def test_public_protection_gate(monkeypatch, case):
 def test_disabled_and_scheduled_utc(monkeypatch):
     from zoneinfo import ZoneInfo
     template = Path("docs/workflows/public-v4.yml").read_text()
-    assert "cron: '15 12 * * *'" in template
-    assert NOW.astimezone(ZoneInfo("Asia/Kolkata")).strftime("%H:%M") == "17:45"
+    assert [line.strip() for line in template.splitlines() if line.strip().startswith("- cron:")] == [
+        "- cron: '15 12 * * *'", "- cron: '31 12 * * *'", "- cron: '47 12 * * *'"
+    ]
+    assert [NOW.replace(minute=m).astimezone(ZoneInfo("Asia/Kolkata")).strftime("%H:%M")
+            for m in (15, 31, 47)] == ["17:45", "18:01", "18:17"]
     assert "if: ${{ false }}" in template and "workflow_dispatch" not in template
     workflows = Path(".github/workflows")
     writers = [f for f in workflows.glob("*.y*ml")
