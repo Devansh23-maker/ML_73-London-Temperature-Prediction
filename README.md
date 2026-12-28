@@ -32,14 +32,9 @@ Or run the API and dashboard together with `docker compose up --build`. See [API
 
 ## Prospective validation
 
-**Operational snapshot — 20 December 2026:** PR [#15](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/pull/15) installed the schedule-only V4.2 collector on main. Collection remains gated by `V42_APPROVED`, source and storage checks, and the frozen issuance window. Both public seed reports match and contain zero cycles, issued forecasts and scored forecasts at this check. Successful scheduled acquisition and prospective accuracy remain unverified.
+**Experimental infrastructure, not an operational forecast service.** The separate V4.2 research collector and monitoring interface are prototypes. As checked on 28 December 2026, both public reports match and contain zero collection cycles, zero issued forecasts and zero scored forecasts. The latest scheduled runs on 27 December arrived outside the frozen issuance window and skipped collection. No live forecasting accuracy or reliable recurring acquisition is claimed.
 
-- **Schedule:** 12:15, 12:31 and 12:47 UTC (5:45, 6:01 and 6:17 PM IST), on standard GitHub-hosted runners. Three opportunities allow at most one committed daily cycle. The frozen window is 12:00–12:59 UTC; late or missed jobs are not backfilled. GitHub dispatch times are not guaranteed.
-- **Storage:** [primary reports](https://github.com/Devansh23-maker/thermocast-results/tree/thermocast-v4-data) and [recovery copy](https://github.com/Devansh23-maker/thermocast-recovery/tree/thermocast-v4-data) hold signed aggregate reports and encrypted recovery records. The dashboard reads and verifies both copies; it never needs private keys or writer credentials.
-- **Interpretation:** V4's 1-, 3- and 7-day horizons are observation-relative; actual issuance lead time is recorded separately. A completed yesterday cannot support a future one-day target today. The primary endpoint is seven-day paired MAE gain over persistence.
-- **Costs:** no OpenAI service, paid server or always-on laptop is required by the design. Free-tier eligibility and provider conditions must continue to be checked; zero cost is not guaranteed.
-
-The [operational guide](docs/v4.2-setup.md) explains maintenance, recovery and monitoring. The [installed workflow](.github/workflows/public-v4.yml) is separate from the [inert template](docs/workflows/public-v4.yml). Earlier V4.1 private storage and systemd designs are not concurrent writers.
+The [frozen protocol](docs/v4-protocol.md), [technical setup and recovery guide](docs/v4.2-setup.md), [primary report](https://github.com/Devansh23-maker/thermocast-results/tree/thermocast-v4-data) and [recovery report](https://github.com/Devansh23-maker/thermocast-recovery/tree/thermocast-v4-data) are retained for research transparency. The locked V2 serving application and verified historical studies are independent of this prototype.
 
 Weather data by [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with ECMWF and Copernicus Climate Change Service inputs where applicable. ThermoCast derives features, forecasts and evaluation metrics. Data licensing and free-API eligibility are separate; see the [source review](docs/v4.1-source-review.md) for evidence and unresolved publication latency/revision questions.
 
@@ -865,7 +860,7 @@ See GitHub Actions for current automated test, Docker build and container artifa
 - Independent prospective performance assessment remains pending; no superiority claim is made.
 - The Streamlit dashboard is publicly deployed using direct model inference.
 - FastAPI is locally tested but is not independently deployed.
-- V4.2 prospective monitoring is implemented; first successful scheduled acquisition, scored outcomes and ongoing operational reliability are not yet verified.
+- V4.2 prospective infrastructure is experimental and has not completed a live collection cycle (28 December 2026 check). No prospective accuracy or reliable daily operation is claimed.
 
 This application is a research and educational demonstration.
 
